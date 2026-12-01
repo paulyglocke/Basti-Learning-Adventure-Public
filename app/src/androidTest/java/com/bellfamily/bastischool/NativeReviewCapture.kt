@@ -1,12 +1,18 @@
 package com.bellfamily.bastischool
 
 import android.graphics.Bitmap
+import android.os.Build
+import android.view.View
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.test.platform.app.InstrumentationRegistry
+import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
+import androidx.test.runner.lifecycle.Stage
 import java.io.File
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
 
 /** Genuine renderer/capture artifacts on this disposable emulator, retained through test APK uninstall. */
 internal fun saveNativeReviewBitmap(name:String,bitmap:Bitmap) {
@@ -23,11 +29,50 @@ internal fun captureNativeReview(name:String,compose:ComposeTestRule) {
     try{saveNativeReviewBitmap(name,bitmap)}finally{bitmap.recycle()}
 }
 
-/** Genuine display capture shared by new native review suites; avoids PixelCopy callback timeouts. */
-internal fun captureNativeDisplayReview(name:String,compose:ComposeTestRule) {
+/** Semantics/idleness can precede rendering. Require real window frame commits before display capture. */
+internal fun captureNativeDisplayReview(name:String,compose:ComposeTestRule,assertExpected:()->Unit = {}) {
     compose.waitForIdle()
+    assertExpected()
     val instrumentation=InstrumentationRegistry.getInstrumentation()
     instrumentation.waitForIdleSync()
+    var decor:View?=null
+    instrumentation.runOnMainSync {
+        decor=ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED)
+            .map{it.window.decorView}.singleOrNull{it.isAttachedToWindow&&it.hasWindowFocus()}
+    }
+    val window=checkNotNull(decor) { "No single resumed, focused window for $name" }
+    awaitNativeReviewFrames(name,window)
+    assertExpected()
     val bitmap=checkNotNull(instrumentation.uiAutomation.takeScreenshot()) { "Missing emulator screenshot" }
-    try { saveNativeReviewBitmap(name,bitmap) } finally { bitmap.recycle() }
+    try {
+        assertExpected()
+        saveNativeReviewBitmap(name,bitmap)
+    } finally { bitmap.recycle() }
+}
+
+/** API 29+ hardware-rendered review hosts only; unsupported/no-frame capture fails explicitly. */
+private fun awaitNativeReviewFrames(name:String,decor:View) {
+    check(Build.VERSION.SDK_INT>=29) { "Frame-verified review capture requires API 29+: $name" }
+    val instrumentation=InstrumentationRegistry.getInstrumentation()
+    // Two submissions give the compositor a following frame as well as the first
+    // updated buffer. Unlike postOnAnimation, these callbacks require actual drawing.
+    repeat(2) {
+        val committed=CountDownLatch(1)
+        val callback=Runnable{committed.countDown()}
+        val observer=decor.viewTreeObserver
+        try {
+            instrumentation.runOnMainSync {
+                check(decor.isAttachedToWindow&&decor.hasWindowFocus()&&decor.isHardwareAccelerated) {
+                    "Review window detached, unfocused or not hardware rendered: $name"
+                }
+                observer.registerFrameCommitCallback(callback)
+                decor.invalidate()
+            }
+            check(committed.await(5,TimeUnit.SECONDS)) { "No rendered frame committed for $name" }
+        } finally {
+            instrumentation.runOnMainSync {
+                if(observer.isAlive)observer.unregisterFrameCommitCallback(callback)
+            }
+        }
+    }
 }

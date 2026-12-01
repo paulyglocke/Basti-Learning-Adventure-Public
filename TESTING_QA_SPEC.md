@@ -6,26 +6,29 @@ This document defines verification and feature completion gates. [NATIVE_ARCHITE
 
 **A feature is not done only because it builds.** Record evidence for its behavior and relevant device risks. A code-complete slice awaiting required hardware checks must be labelled as such, not fully verified or eligible for legacy removal.
 
-## Current consolidation status — 2026-11-27
+## Current consolidation status — 2026-11-30
 
-[Checkpoint 1](docs/consolidation-2026-11-26/README.md) preserves the current hosted
-reports: run 212 Android 33/34 (Same Amount final chooser artwork wait), run 213
-Android 35/36 (Wash Hands German portrait artwork wait); build/browser passed both.
-The Android gate remains OPEN. These timeouts are distinct from the older
-unreproduced Compose disposal crash. A local five-case attempt at hosted display/
-animation settings was interrupted by Espresso idling/teardown failures and an
-emulator system-process crash; it is not a completed pass or reproduction of either
-hosted artwork wait. That initial attempt did not establish a correction.
+[Hosted run 214](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365)
+passed for `340a191`: build, Android instrumentation and browser jobs succeeded;
+distribution was skipped. This confirms the published artwork correction's hosted
+gate. Its fail-before/pass-after evidence, local 40/40 and JVM 751/751 remain in the
+[artwork review](docs/artwork-ci-diagnostics-2026-11-27/README.md). Historical failed
+runs 212/213 and the separate failed emulator-system attempt remain preserved in
+[initial triage](docs/consolidation-2026-11-26/README.md); the older Compose disposal
+cause remains open. A passing run does not attribute every historical failure.
 
-The subsequent [artwork investigation](docs/artwork-ci-diagnostics-2026-11-27/README.md)
-reproduced real missing pictures with diagnostic-only tests, identified worker-thread
-state publication, and added explicit IO-decode/main-publication confinement. The
-controlled regression fails before and passes after (2/2); affected cases pass 5/5
-and the complete configured selection passes 40/40 locally. Full JVM 751/751, both
-APKs/lint and Python runner checks 7/7 pass. Original readiness bounds, predicates
-and learning assertions remain; first-error evidence is collected before teardown.
-The Android hosted gate stays OPEN pending publication and execution of this
-candidate. The historical Compose crash and physical acceptance remain separate.
+The [test-only screenshot follow-up](docs/review-capture-2026-11-30/README.md)
+reproduces stale saved pixels despite current semantics, then waits for actual frame
+commits and checks caller-owned expected screen phases. Pixel regressions 2/2 and
+the Same Amount production route 1/1 pass locally; the full configured selection
+passes 42/42 (245.594s, zero failures/errors/skips). These counts overlap. Original artwork bounds/counts/learning assertions remain. Runtime
+APK bytes match the preceding checkpoint; no new JVM/browser result is claimed.
+Review captures require API 29+ hardware-rendered hosts; app minimum API is unchanged.
+Fresh PNGs require artifact identity, actual pixel review and device hash verification;
+filenames and semantics alone are insufficient evidence of the captured screen.
+The review retains 23 device-hash-verified genuine PNGs; nine were visually reviewed.
+Original 88 app files/settings were restored and the owned emulator closed. The
+new capture helper is locally verified; its hosted confirmation awaits publication.
 
 Use the [current inventory](docs/ACTIVITY_ACCEPTANCE.md) for source-reconciled entry
 counts/evidence layers and [device batch](docs/DEVICE_ACCEPTANCE_BATCH.md) for pending

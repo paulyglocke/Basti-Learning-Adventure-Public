@@ -46,13 +46,11 @@ Already implemented and not active implementation backlog unless a regression is
 
 ## P0 — trusted daily build
 
-- Publish the locally verified artwork-publication candidate when authorized and
-  inspect the complete hosted Android result and first-error reports. The main-thread
-  publication regression fails before/passes after; local configured selection is
-  40/40 with unchanged readiness bounds/assertions. Hosted gate remains OPEN. See
-  [review](docs/artwork-ci-diagnostics-2026-11-27/README.md). Also correct the existing
-  screenshot helper's capture timing before accepting another gallery: one English
-  chooser filename contains Home despite passing semantic assertions.
+- Inspect hosted screenshot frame/phase synchronization after publication is
+  requested; local configured Android selection passed 42/42. Original helper reproduced a stale
+  saved frame; the correction preserves genuine full-display PNGs and existing
+  learning assertions. [Review](docs/review-capture-2026-11-30/README.md). The preceding
+  artwork-publication checkpoint passed hosted run 214 at `340a191`.
 
 - Capture and isolate the next Compose SlotTable disposal recurrence, including the first exception before teardown. The historical replay and new EN/DE actual lifecycle cases did not reproduce it; Wash Hands disposal/restoration now has a focused CI guard. Keep the cause open and separate from passed Home verification; no runtime fix is established. See [investigation](docs/compose-disposal-2026-11-24/README.md).
 
@@ -74,7 +72,7 @@ Already implemented and not active implementation backlog unless a regression is
 
 ## P1 — shared native experience
 
-- CI includes explicit Android-test assembly/compilation, catalogue drift checks, startup, sweep navigation, Vocabulary/Prepositions/Wash Hands and the new native verb/number-bond production routes. Hosted build/browser passed at `8e3407f`, but the Android gate is open after two separate artwork-readiness failures across runs 212/213; see [current evidence](docs/consolidation-2026-11-26/README.md). Local scoped passes do not close that gate. Wider automated and physical S24/Fire acceptance remain tracked separately in the QA ledger.
+- CI includes explicit Android-test assembly/compilation, catalogue drift checks, startup, sweep navigation, Vocabulary/Prepositions/Wash Hands and the new native verb/number-bond production routes. Hosted build/Android/browser passed run 214 at `340a191` after the artwork-publication correction; see [current evidence](docs/review-capture-2026-11-30/README.md). The test-only capture follow-up needs its own hosted result after publication. Wider automated and physical S24/Fire acceptance remain tracked separately in the QA ledger.
 
 - Lightweight shared visual-system baseline (initial rollout 2026-10-04; also reused by the native Maths activities):
   - primary, secondary/replay/help and navigation actions: shared NativeActionButton

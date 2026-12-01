@@ -107,7 +107,9 @@ consolidation checkpoints. Current hosted Android failures, device-review prepar
 and exact work status are in [the checkpoint review](docs/consolidation-2026-11-26/README.md).
 The [artwork follow-up](docs/artwork-ci-diagnostics-2026-11-27/README.md) adds explicit
 main-thread image publication and first-error CI evidence. Its complete configured
-Android selection passes 40/40 locally; hosted confirmation is the next gate.
+Android selection passed 40/40 locally and hosted run 214 passed at `340a191`.
+The [test-only screenshot follow-up](docs/review-capture-2026-11-30/README.md) addresses
+stale review frames; physical acceptance remains separate.
 
 ## 7. Number learning
 

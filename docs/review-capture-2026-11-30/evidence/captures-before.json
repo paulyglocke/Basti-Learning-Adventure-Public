@@ -1,0 +1,20 @@
+[
+  {
+    "file": "captures/before/capture-before-transition.png",
+    "devicePath": "/sdcard/Download/basti-native-verbs-bonds-20261107/capture-before-transition.png",
+    "sha256": "d491a8b2fbe93816fdc9c70bbfff980670352c2b83e2bb940da90de2f1b4ecdc",
+    "deviceMtime": "1796051990"
+  },
+  {
+    "file": "captures/before/capture-after-delayed-draw.png",
+    "devicePath": "/sdcard/Download/basti-native-verbs-bonds-20261107/capture-after-delayed-draw.png",
+    "sha256": "197cdd42879b84c60276a1686df7145412249fb23ae7a90b0ee26b4ed0bb8af0",
+    "deviceMtime": "1796051991"
+  },
+  {
+    "file": "captures/before/capture-transition-0.png",
+    "devicePath": "/sdcard/Download/basti-native-verbs-bonds-20261107/capture-transition-0.png",
+    "sha256": "e43a41a216f2d77fb5af41804b5aa658db3be2b024f9619fc68af1ca7619b19b",
+    "deviceMtime": "1796051992"
+  }
+]

@@ -29,15 +29,16 @@ Numbers, Easy Maths and Mixed Adventure remain local WebView destinations. Histo
 WEB verb checkpoints remain compatible. Retain legacy content, recovery and browser
 coverage until tested native parity and physical retirement gates are satisfied.
 
-Recent local evidence: 751/751 JVM, app/test assemblies and lint passed; scoped
-phone 15 and tablet 4 cases passed. Hosted build/browser jobs also passed on this
-baseline, but the Android gate is **OPEN** after an artwork-readiness timeout.
-[Current investigation](docs/consolidation-2026-11-26/README.md).
+Baseline `340a191` passed [hosted run 214](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365):
+build, Android instrumentation and browser jobs are green. Its local runtime evidence
+includes JVM 751/751, Android 40/40, both APK assemblies and lint.
+[Artwork correction and diagnosis](docs/artwork-ci-diagnostics-2026-11-27/README.md).
 
-The [artwork publication correction](docs/artwork-ci-diagnostics-2026-11-27/README.md)
-now passes the complete configured Android selection locally (40/40), full JVM
-(751/751), both APK assemblies and lint. Hosted confirmation is pending publication;
-historical Compose disposal and physical acceptance remain separate.
+The current [screenshot timing follow-up](docs/review-capture-2026-11-30/README.md)
+is test-only: genuine captures wait for rendered frames and expected screen phases.
+Local Android selection passes 42/42; builds/lint pass. Hosted run 214 applies to
+the preceding checkpoint; the capture change awaits publication.
+Historical Compose disposal and physical acceptance remain separate.
 
 The owner-approved [consolidation plan](docs/CONSOLIDATION_PLAN.md) prioritizes a
 trusted baseline, refinement of existing experiences, maintainability and then a

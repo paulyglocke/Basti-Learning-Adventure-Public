@@ -1,3 +1,55 @@
+# Session handoff — 2026-11-30
+
+## Review capture timing (local verification complete)
+
+Owner requested “next task” after the proposed screenshot-timing repair. Baseline
+`340a1912bc5a5b1ec1ed34fafe55edb9ca1c270f`, initially clean main. Owner requested
+commit and push on 2026-12-01 after local verification; hosted confirmation remains
+pending. No agents. [Review](docs/review-capture-2026-11-30/README.md),
+[gallery](docs/review-capture-2026-11-30/index.html).
+
+The original shared display helper reproduced stale saved pixels despite current
+fixture semantics: two cases, one passed/one failed (pale old frame instead of red).
+Before-correction runner/source/APK identities and genuine PNGs are retained. The
+separate delayed-draw case happened to pass before; do not claim both originally
+failed. Final helper waits for two actual window frame commits (5s each), checks a
+single resumed/focused attached hardware-rendered window and removes callbacks.
+API 29+ applies to this test-only capture path; app minimum/runtime are unchanged.
+Same Amount supplies chooser/active-art/completion phase assertions around capture.
+Existing artwork bounds/counts/learning assertions remain; no sleeps or retries.
+
+Final verification: pixel regressions 2/2; actual Same Amount route 1/1; complete
+configured selection 42/42, zero failures/errors/skips, 245.594s. Focused cases repeat
+part of the full selection. Both debug APK assemblies/lint pass (0 errors, 7 warnings,
+2 information). Production APK is unchanged:
+fa0b72de989893050dcc8327ecbfae7c5cddd744760754ee845f8a66fb52ed33.
+Final test APK:
+7015e2476fc88037f3822892f5e1181b7caac2b6beff5dd553a705d7df0cf21c.
+Built and installed hashes match. No new JVM/browser run claimed for this test-only
+change; preceding runtime's 751 JVM remain baseline evidence. Future CI adds one
+2-case class, keeping previous 26 classes in order: 27 classes / 42 expected cases.
+
+23 original PNGs (3 before + 20 final) device-hash verified; nine visually reviewed.
+English/German final chooser images now show their intended screens and three
+dinosaurs. Actual scroll positions remain, with partial offscreen prompts/controls
+in board captures; no new blanket layout/physical acceptance. Old wrong PNG remains
+in its historical review. Final diagnostic pulls accumulate older reports plus the
+intentional self-test fault; no new production failures in the 42/42 run.
+
+Only owned Basti_Pattern_20261111/API35 arm64, headless SwiftShader, explicit
+emulator-5554, 1080×1920/density420/animations disabled. No wipe/uninstall/data clear.
+All 88 original app-file paths/bytes/settings restored/hash-verified, null animator
+scale restored, Medium Phone config hash unchanged. Generated task directories
+retained intact at cache/review-capture-20261130-generated. Owned emulator closed
+gracefully; process/serial absent. No active validation or stable/physical data access.
+
+Previous checkpoint `340a191` passed hosted run 214 (build, Android, browser;
+distribution skipped), now recorded in QA/inventory/plan. The current uncommitted
+capture helper needs its own hosted confirmation after publication is requested.
+Then Home/Maths learning-path clarity is the next refinement package. Historical
+Compose disposal remains open; physical/child/assistive/audible-voice work remains
+owner-managed/pending. Historical handoffs below retain their original scope.
+
 # Session handoff — 2026-11-27
 
 ## Artwork publication candidate (local verification complete)

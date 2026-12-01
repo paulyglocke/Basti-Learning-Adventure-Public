@@ -1,0 +1,11 @@
+{
+  "source": "local-regression-before.txt",
+  "format": "Derived from direct AndroidJUnitRunner raw text; not Gradle XML",
+  "tests": 2,
+  "passed": 1,
+  "failures": 1,
+  "instrumentationCode": -1,
+  "failedCase": "repeatedTransitionsCaptureTheCurrentPixels",
+  "expectedCenterArgb": -65536,
+  "actualCenterArgb": -328966
+}

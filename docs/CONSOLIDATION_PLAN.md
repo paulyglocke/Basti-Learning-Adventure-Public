@@ -57,11 +57,15 @@ Current investigation/evidence and exact progress are recorded in
   publication confinement. The candidate correction passed the affected 5/5, full
   configured Android 40/40, JVM 751/751, assemblies/lint and seven wrapper checks.
   Original bounds/assertions remain. [Diagnosis and evidence](artwork-ci-diagnostics-2026-11-27/README.md).
-- Open: hosted confirmation of the candidate after an authorized push. Earlier
-  emulator-system failure and historical Compose disposal remain separate; no claim
-  that every previous timeout shares this cause. Review existing screenshot-capture
-  timing before accepting future galleries (one passing-run English chooser file
-  actually shows Home). No new curriculum work before this reliability gate.
+- Hosted confirmation: [run 214](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365)
+  passed build/Android/browser at published `340a191`. Earlier emulator-system
+  failure and historical Compose disposal remain separate; no claim that every
+  previous timeout shares this cause.
+- Locally verified follow-up, 2026-11-30: [screenshot frame/phase synchronization](review-capture-2026-11-30/README.md)
+  reproduced actual stale PNG pixels and corrects capture readiness before future
+  galleries. Two pixel regressions, the real Same Amount route and full 42-case
+  selection pass locally; 23 genuine PNGs are device-hash verified, nine visually reviewed. Its hosted result remains pending publication. Home/Maths
+  learning-path clarity follows this evidence repair, within checkpoint 2.
 - Pending owner-managed work: signed-candidate physical/audio/accessibility/child batch.
 
 ## Existing-product refinement priorities

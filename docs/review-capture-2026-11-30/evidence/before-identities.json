@@ -1,0 +1,18 @@
+[
+  {
+    "path": "app/build/outputs/apk/debug/app-debug.apk",
+    "sha256": "fa0b72de989893050dcc8327ecbfae7c5cddd744760754ee845f8a66fb52ed33"
+  },
+  {
+    "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+    "sha256": "40416f7398884c41e4ee83cc5f652e3f1e09a861ea777073491d28bb6db4ab37"
+  },
+  {
+    "path": "app/src/androidTest/java/com/bellfamily/bastischool/NativeReviewCapture.kt",
+    "sha256": "2940d2aa3a56fdbdd743f5741fbb66074cb1deb14b2475adc34022810b01ea17"
+  },
+  {
+    "path": "app/src/androidTest/java/com/bellfamily/bastischool/NativeReviewCaptureTest.kt",
+    "sha256": "0089998e30268ad1ce9238687875ea3647ea5ea2d44e9d7d395188992eee4b6d"
+  }
+]

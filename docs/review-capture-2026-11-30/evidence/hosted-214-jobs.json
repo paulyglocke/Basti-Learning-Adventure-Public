@@ -1,0 +1,26 @@
+[
+  {
+    "id": 140563269409,
+    "name": "build",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  {
+    "id": 140563269811,
+    "name": "android-instrumentation",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  {
+    "id": 140563269898,
+    "name": "browser-tests",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  {
+    "id": 140568218610,
+    "name": "distribution",
+    "status": "completed",
+    "conclusion": "skipped"
+  }
+]

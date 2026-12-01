@@ -15,5 +15,12 @@ internal fun captureConservationReview(name:String,compose:ComposeTestRule,state
         waitForNativeArtwork(compose, "conservation-chooser-$name",
             "bundled-art-Animals/canonical/dinosaur.png", expectedCount=3, exactCount=true)
     }
-    captureNativeDisplayReview(name,compose)
+    val expectedTag=when {
+        name.contains("chooser")->"conservation-chooser"
+        state?.completed==true->"completion-celebration"
+        else->"conservation-art-ready"
+    }
+    captureNativeDisplayReview(name,compose) {
+        compose.onNodeWithTag(expectedTag).assertExists()
+    }
 }

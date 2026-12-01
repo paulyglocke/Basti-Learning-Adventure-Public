@@ -1,0 +1,17 @@
+{
+  "testedSourceHashesMatch": true,
+  "installedApkHashesMatch": true,
+  "runtimeSourceAndApkUnchanged": true,
+  "configuredAndroidTests": 42,
+  "failures": 0,
+  "deviceVerifiedPngs": 23,
+  "visuallyReviewedPngs": 9,
+  "restoredFiles": 88,
+  "originalSettingsMatch": true,
+  "ownedEmulatorStopped": true,
+  "historicalEvidenceHashesVerified": 112,
+  "documentationLinksVerified": 174,
+  "priorHostedRun214": "success at 340a191",
+  "currentHostedResult": "pending publication",
+  "newJvmOrBrowserRun": false
+}

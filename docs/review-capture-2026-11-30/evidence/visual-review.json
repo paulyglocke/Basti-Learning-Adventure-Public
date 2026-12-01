@@ -1,0 +1,41 @@
+{
+  "reviewedFiles": [
+    {
+      "file": "captures/before/capture-transition-0.png",
+      "observation": "Before correction: pale old frame saved although red fixture semantics were displayed."
+    },
+    {
+      "file": "captures/final/capture-transition-0.png",
+      "observation": "After correction: red pixels saved for the red fixture."
+    },
+    {
+      "file": "captures/final/conservation-chooser-en.png",
+      "observation": "English Same Amount chooser, three dinosaurs, both range controls; no Home catalogue."
+    },
+    {
+      "file": "captures/final/conservation-chooser-de.png",
+      "observation": "German Gleich viele chooser, three dinosaurs, both range controls."
+    },
+    {
+      "file": "captures/final/conservation-five-moved-en.png",
+      "observation": "English up-to-five active board, moved objects; the visible scroll position is preserved."
+    },
+    {
+      "file": "captures/final/conservation-five-retry.png",
+      "observation": "English changed-answer/retry feedback and choices; some lower controls are outside this viewport."
+    },
+    {
+      "file": "captures/final/conservation-five-solved-de.png",
+      "observation": "German solved feedback with Weiter enabled; scroll position preserved, upper prompt partly outside viewport."
+    },
+    {
+      "file": "captures/final/conservation-five-complete-de.png",
+      "observation": "German completion with one revealed whale and remaining balloons; completion controls visible."
+    },
+    {
+      "file": "captures/final/conservation-ten-moved-de.png",
+      "observation": "German up-to-ten active board; lower row/actions extend beyond this viewport."
+    }
+  ],
+  "scope": "Screen/phase identity and genuine pixel comparison; not blanket layout/physical acceptance"
+}

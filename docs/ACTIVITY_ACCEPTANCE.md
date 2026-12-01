@@ -62,7 +62,8 @@ The table was reconciled against all three; no content or identity change is imp
 | Full JVM, app/test APKs, lint | 751/751; lint 0 errors/7 warnings/2 information in [Order by Length review](length-order-2026-11-25/README.md) | Domain/storage/content coverage; not physical or full-screen acceptance. |
 | All Home entry dispatch/recreation | EN36 + DE36, 72 actual framework recreations in the same review | Entry navigation and declared legacy question restoration; not every mode or full round. |
 | Scoped latest phone/tablet | New route/owner/layout 6, comparison/Home/startup 9; tablet layouts 4 in the same review | Component and production captures are separate; tablet repeats four phone cases. |
-| Hosted run 213 / 8e3407f | Build/browser passed; Android 35/36, Wash Hands German portrait artwork wait failed | Hosted Android gate OPEN. Same Amount passed this run; earlier failure remains under diagnosis. [Investigation](consolidation-2026-11-26/README.md). |
+| Hosted run 214 / 340a191 | Build, Android instrumentation and browser jobs passed; distribution skipped | Published artwork candidate confirmed on hosted CI. [Run](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365); physical acceptance remains separate. |
+| Hosted run 213 / 8e3407f | Build/browser passed; Android 35/36, Wash Hands German portrait artwork wait failed | Historical failure; candidate `340a191` later passed run 214. Same Amount passed run 213. [Investigation](consolidation-2026-11-26/README.md). |
 | Hosted run 212 / 8703c4e | Build/browser passed; Android 33/34, Same Amount final chooser artwork wait failed | Historical failure is not closed by a later pass. |
 | S24 physical | Prior selected Seasons/Wilma flows, celebration-art review and same-key upgrade are recorded in [QA](../TESTING_QA_SPEC.md#stable-apk-upgrade-acceptance-2026-09-23) | Preserve those passes; current-baseline broader modes/audio/accessibility remain pending. |
 | Fire Max physical | Acceptance remains owner-managed/pending | Emulator tablet layouts and dependency inspection do not establish Fire compatibility. |
@@ -74,7 +75,7 @@ Follow-up candidate (2026-11-27): [artwork publication and diagnostics](artwork-
 passed JVM 751/751 and the full configured Android selection 40/40 locally, including
 Same Amount, four Wash Hands layouts, lifecycle and neighboring route/owner cases.
 This supplements the baseline table; it does not replace hosted or physical evidence.
-Hosted confirmation remains pending publication.
+Published candidate `340a191` passed hosted run 214. The subsequent [test-only capture follow-up](review-capture-2026-11-30/README.md) requires its own hosted result.
 
 These links identify scoped/historical reviews, not a claim every current mode has
 just been rerun. New current-baseline hardware results must record exact mode,

@@ -1,0 +1,8 @@
+{
+  "lint": {
+    "Warning": 7,
+    "Information": 2
+  },
+  "runtimeBytesUnchanged": true,
+  "newJvmRun": false
+}
