@@ -1,0 +1,41 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NativeReviewCaptureTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.NativeReviewCaptureTest:
+INSTRUMENTATION_STATUS: test=captureWaitsForTransientWindowFocusHandoff
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NativeReviewCaptureTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.IllegalStateException: No single resumed, focused window for capture-after-focus-handoff
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:43)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)
+	at com.bellfamily.bastischool.NativeReviewCaptureTest.captureWaitsForTransientWindowFocusHandoff(NativeReviewCaptureTest.kt:43)
+
+INSTRUMENTATION_STATUS: stream=
+Error in captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest):
+java.lang.IllegalStateException: No single resumed, focused window for capture-after-focus-handoff
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:43)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)
+	at com.bellfamily.bastischool.NativeReviewCaptureTest.captureWaitsForTransientWindowFocusHandoff(NativeReviewCaptureTest.kt:43)
+
+INSTRUMENTATION_STATUS: test=captureWaitsForTransientWindowFocusHandoff
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 1.951
+There was 1 failure:
+1) captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+java.lang.IllegalStateException: No single resumed, focused window for capture-after-focus-handoff
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:43)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)
+	at com.bellfamily.bastischool.NativeReviewCaptureTest.captureWaitsForTransientWindowFocusHandoff(NativeReviewCaptureTest.kt:43)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

@@ -13,8 +13,8 @@ authority; specialist specifications retain their existing contracts.
 
 | Checkpoint | Work | Completion condition |
 | --- | --- | --- |
-| 1. Trusted baseline — active | Diagnose hosted Android failures, reconcile implementation/acceptance records, define current regression coverage, prepare one batched device review. Keep first-error evidence for the separate unresolved Compose disposal crash. | Reliable hosted checks at the candidate revision; a concise inventory distinguishes implementation, automated evidence, physical acceptance and blocked checks. |
-| 2. Refined daily experience | Clarify Home learning paths, especially the 20 Maths entries; improve first-use instructions and optional demonstrations; extend the established visual foundation into Options and selected learning screens; refine recovery. | Basti can choose, understand, resume and leave representative activities comfortably. Findings from the signed-candidate device review are recorded and prioritized. |
+| 1. Trusted baseline — hosted confirmed | Diagnose hosted Android failures, reconcile implementation/acceptance records, define current regression coverage, prepare one batched device review. Keep first-error evidence for the separate unresolved Compose disposal crash. | Reliable hosted checks at the candidate revision; a concise inventory distinguishes implementation, automated evidence, physical acceptance and blocked checks. |
+| 2. Refined daily experience — active | Clarify Home learning paths, especially the 20 Maths entries; improve first-use instructions and optional demonstrations; extend the established visual foundation into Options and selected learning screens; refine recovery. | Basti can choose, understand, resume and leave representative activities comfortably. Findings from the signed-candidate device review are recorded and prioritized. |
 | 3. Sustainable engineering | Extract shell route/lifecycle wiring incrementally; review repeated owner/journal operations; automate recurring validation/evidence steps; budget assets/performance; define progress-history capacity/recovery and local export. | Changes need less repeated wiring/manual administration; measured budgets and recovery behavior are documented and tested. |
 | 4. Connected learning | Bring forward a small curated Today’s Adventure using existing confidence, communication and manipulation activities. Select later curriculum additions from observed needs. | A short understandable journey is validated in use. Progress-informed recommendations wait for trustworthy evidence and explicit rules. |
 
@@ -64,9 +64,23 @@ Current investigation/evidence and exact progress are recorded in
 - Locally verified follow-up, 2026-11-30: [screenshot frame/phase synchronization](review-capture-2026-11-30/README.md)
   reproduced actual stale PNG pixels and corrects capture readiness before future
   galleries. Two pixel regressions, the real Same Amount route and full 42-case
-  selection pass locally; 23 genuine PNGs are device-hash verified, nine visually reviewed. Its hosted result remains pending publication. Home/Maths
-  learning-path clarity follows this evidence repair, within checkpoint 2.
+  selection pass locally; 23 genuine PNGs are device-hash verified, nine visually reviewed.
+  Published `69cbe3e` then passed hosted run 215. Home/Maths learning-path clarity
+  now starts checkpoint 2.
 - Pending owner-managed work: signed-candidate physical/audio/accessibility/child batch.
+
+## Checkpoint 2 progress — 2026-12-01–03
+
+[Hosted run 215](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46645638042)
+confirmed the screenshot checkpoint at `69cbe3e` (build, Android, browser). The
+[Maths browsing package](home-maths-2026-12-01/README.md) introduces four illustrated
+EN/DE sections on the existing category page, preserving all 20 cards, their routes,
+saved rounds and the flat All Activities list. It adds no prerequisites or adaptive
+ranking. Local full JVM 752/752, assemblies/lint, four layout cases, two actual
+navigation/restoration cases and retained Numbers compatibility pass; the full
+configured selection passed 49/49, including the additional focus-handoff guard. Publication/hosted confirmation and
+child/physical acceptance remain separate. Existing historical Compose disposal
+follow-up remains open; it does not become an attributed or fixed crash here.
 
 ## Existing-product refinement priorities
 

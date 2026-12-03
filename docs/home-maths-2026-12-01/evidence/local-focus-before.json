@@ -1,0 +1,6 @@
+{
+  "source": "local-focus-before.txt",
+  "tests": 1,
+  "failures": 1,
+  "scope": "Controlled asynchronous window-focus handoff reproduces the unchanged old guard failure"
+}

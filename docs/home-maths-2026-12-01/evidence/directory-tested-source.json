@@ -1,0 +1,26 @@
+[
+  {
+    "path": "app/src/main/java/com/bellfamily/bastischool/ui/home/HomeBrowseScreen.kt",
+    "sha256": "7d86e4feb46004c08507e535bfc7d9ecf4e1ea3aeafa7b64f5ae3909399954b5"
+  },
+  {
+    "path": "app/src/main/java/com/bellfamily/bastischool/ui/home/HomeMathsSection.kt",
+    "sha256": "dce0207d638dabb5e2609211a8b63a2a7112aafc90c72da298814395e3b1a501"
+  },
+  {
+    "path": "app/src/test/java/com/bellfamily/bastischool/HomeMathsSectionTest.kt",
+    "sha256": "5c8937621e253afbe9bce445b1eaa8375b780b5a319d481b61bd28086f8afd8c"
+  },
+  {
+    "path": "app/src/androidTest/java/com/bellfamily/bastischool/HomeMathsBrowseTest.kt",
+    "sha256": "93eec7ce684aaf6bdfa9091a66fc2e9143b78d8739746f997e142d171e22560b"
+  },
+  {
+    "path": "app/src/androidTest/java/com/bellfamily/bastischool/HomeMathsNavigationTest.kt",
+    "sha256": "a4b655c606fe2528fa7ac4f46f89dd08f2e4eeaf86c3eb6bb20f9cd44c5de646"
+  },
+  {
+    "path": ".github/workflows/build-apk.yml",
+    "sha256": "a88f5600818f1524c8492b6e9e679e0a3f2b3046edcacb33d9f4059e76b2b60d"
+  }
+]

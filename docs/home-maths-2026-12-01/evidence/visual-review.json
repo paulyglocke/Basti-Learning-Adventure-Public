@@ -1,0 +1,61 @@
+{
+  "reviewedFiles": [
+    {
+      "file": "captures/final/maths-route-en-entry.png",
+      "observation": "Production English Maths entry: illustrated Count and compare heading, original Numbers and How many cards, existing shell insets.",
+      "sha256": "f50e4447c4faa3a2977f8d823bafa8d1123bfacb88d8d3b2663bfba725ef39b5"
+    },
+    {
+      "file": "captures/final/maths-route-de-entry.png",
+      "observation": "Production German Maths entry: Z\u00e4hlen und vergleichen wraps; original Zahlen card remains directly selectable.",
+      "sha256": "d6e792584ed0a207f76c965969615b30e17fa17b8a38529ba8e37c0ec2eb5ea9"
+    },
+    {
+      "file": "captures/final/maths-route-from-en-to-de-build.png",
+      "observation": "Production English-to-German switch: Mengen legen und ver\u00e4ndern section, original card artwork; actual scroll position clips neighboring cards.",
+      "sha256": "2460a1ca79da2a02d5333c32ac996bbef20ff930f3fc81c20db5d66f2ccc3910"
+    },
+    {
+      "file": "captures/final/maths-route-from-de-to-en-build.png",
+      "observation": "Production German-to-English switch: Build and change groups with original Dinosaur Group card.",
+      "sha256": "d88416a76b76ac0f90490b1bd13b1dc6637777f0beb28be14edb2501859934fc"
+    },
+    {
+      "file": "captures/final/maths-layout-phone-en-10-stories.png",
+      "observation": "Isolated 360\u00d7800, EN 1\u00d7 fixture: Add and take away heading and picture-story/sum description.",
+      "sha256": "06c739ac17fb2cb766331eb3f0958f5334a8804563907b96409b7486887866e6"
+    },
+    {
+      "file": "captures/final/maths-layout-phone-en-10-patterns.png",
+      "observation": "Isolated 360\u00d7800, EN 1\u00d7 fixture: Patterns and length heading/description after existing operation cards.",
+      "sha256": "4d5c89d1da44c3c0aec33c704c7b53e390707e78c85b319a44e18a84edde6873"
+    },
+    {
+      "file": "captures/final/maths-layout-phone-de-20-build.png",
+      "observation": "Isolated 360\u00d7800, DE 2\u00d7 fixture: new section heading/description wrap. Existing Zahlenfolge card breaks within the word; further card-layout polish is separate.",
+      "sha256": "ab221c413c8090841c36fc9af706cf7b532c6acfd3fd0e03c0b131974e62c2f4"
+    },
+    {
+      "file": "captures/final/maths-layout-tablet-de-20-patterns.png",
+      "observation": "Isolated 1100\u00d7800 landscape, DE 2\u00d7 fixture: inline artwork/heading/description and original operation cards.",
+      "sha256": "3e03344d232944dd1a0f4edf87827bffcc637ab2180139a023a7b3c05dfc4e3d"
+    },
+    {
+      "file": "captures/final/capture-after-focus-handoff.png",
+      "observation": "Controlled focus regression: genuine blue display pixels after transient Dialog focus is released.",
+      "sha256": "bb944936e5158c65becb91723f8c4079a3dc8ad27ea91b6b845183fc822c7671"
+    }
+  ],
+  "scope": "Final-build capture bytes: four production, four isolated component, one focus fixture; not blanket layout/child/hardware acceptance.",
+  "fixtureLimit": "Layout fixtures use explicit local density and omit the production host insets; status-bar/chrome overlap there is not production inset evidence.",
+  "captureArtifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "76a8d87f1553e3f03e7c1f62ba2512404cf1ab514f6f517d2a917a456c6f873e"
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "d194cc5582f1f07427dfcea2679ba258db897246ba050b2ac8c0be6b820e0430"
+    }
+  ]
+}

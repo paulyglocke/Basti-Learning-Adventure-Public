@@ -29,16 +29,16 @@ Numbers, Easy Maths and Mixed Adventure remain local WebView destinations. Histo
 WEB verb checkpoints remain compatible. Retain legacy content, recovery and browser
 coverage until tested native parity and physical retirement gates are satisfied.
 
-Baseline `340a191` passed [hosted run 214](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365):
-build, Android instrumentation and browser jobs are green. Its local runtime evidence
-includes JVM 751/751, Android 40/40, both APK assemblies and lint.
-[Artwork correction and diagnosis](docs/artwork-ci-diagnostics-2026-11-27/README.md).
+Baseline `69cbe3e` passed [hosted run 215](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46645638042):
+build, Android instrumentation and browser jobs are green. Its screenshot correction
+has [genuine capture evidence](docs/review-capture-2026-11-30/README.md).
 
-The current [screenshot timing follow-up](docs/review-capture-2026-11-30/README.md)
-is test-only: genuine captures wait for rendered frames and expected screen phases.
-Local Android selection passes 42/42; builds/lint pass. Hosted run 214 applies to
-the preceding checkpoint; the capture change awaits publication.
-Historical Compose disposal and physical acceptance remain separate.
+The current [Maths browsing refinement](docs/home-maths-2026-12-01/README.md) groups
+all 20 existing Maths activities into four bilingual illustrated sections. All
+Activities, activity identities and saved rounds retain their existing contracts.
+JVM 752/752, builds/lint, four layouts, two navigation cases and the retained Numbers
+check pass locally; the complete configured Android selection passes 49/49. This change
+needs its own hosted result after publication. Physical acceptance remains separate.
 
 The owner-approved [consolidation plan](docs/CONSOLIDATION_PLAN.md) prioritizes a
 trusted baseline, refinement of existing experiences, maintainability and then a

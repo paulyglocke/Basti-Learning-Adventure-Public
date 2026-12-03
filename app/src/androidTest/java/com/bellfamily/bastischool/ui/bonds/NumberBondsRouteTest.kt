@@ -24,7 +24,11 @@ class NumberBondsRouteTest {
                     fun vm(activity:MainActivity):NumberBondsViewModel=if(level==BondLevel.FIVE)ViewModelProvider(activity)[BuildFiveViewModel::class.java]else ViewModelProvider(activity)[BuildTenViewModel::class.java]
                     fun state():NumberBonds.State {var s:NumberBonds.State?=null;scenario.onActivity{s=vm(it).state};return s!!}
                     fun settled(){compose.waitUntil(20_000){var ready=false;scenario.onActivity{ready=vm(it).state!=null&&!vm(it).busy&&!vm(it).saveFailed};ready}}
-                    fun click(tag:String){compose.onNodeWithTag(tag).performScrollTo().performClick();settled()}
+                    fun click(tag:String){
+                        val node=compose.onNodeWithTag(tag)
+                        if(compose.onAllNodes(hasTestTag(tag) and hasAnyAncestor(hasScrollAction())).fetchSemanticsNodes().isNotEmpty())node.performScrollTo()
+                        node.assertIsDisplayed().performClick();settled()
+                    }
                     compose.openHomeActivity("Build ${level.total}");settled()
                     if(state().completed)click("number-bonds-${level.key}-again")
                     compose.onNodeWithTag("number-bonds-slot-0").assertIsNotEnabled()

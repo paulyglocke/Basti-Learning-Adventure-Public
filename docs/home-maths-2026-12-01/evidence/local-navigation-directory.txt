@@ -1,0 +1,101 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.HomeMathsNavigationTest:
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stack=java.io.FileNotFoundException: /data/user/0/com.bellfamily.bastischool/no_backup/counting-tray-session: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+	at kotlin.io.FilesKt__FileReadWriteKt.readBytes(FileReadWrite.kt:69)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:60)
+	... 59 trimmed
+Caused by: android.system.ErrnoException: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:564)
+	... 63 more
+
+INSTRUMENTATION_STATUS: stream=
+Error in groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en](com.bellfamily.bastischool.HomeMathsNavigationTest):
+java.io.FileNotFoundException: /data/user/0/com.bellfamily.bastischool/no_backup/counting-tray-session: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+	at kotlin.io.FilesKt__FileReadWriteKt.readBytes(FileReadWrite.kt:69)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:60)
+	... 59 trimmed
+Caused by: android.system.ErrnoException: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:564)
+	... 63 more
+
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stack=java.io.FileNotFoundException: /data/user/0/com.bellfamily.bastischool/no_backup/counting-tray-session: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+	at kotlin.io.FilesKt__FileReadWriteKt.readBytes(FileReadWrite.kt:69)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:60)
+	... 59 trimmed
+Caused by: android.system.ErrnoException: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:564)
+	... 63 more
+
+INSTRUMENTATION_STATUS: stream=
+Error in groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de](com.bellfamily.bastischool.HomeMathsNavigationTest):
+java.io.FileNotFoundException: /data/user/0/com.bellfamily.bastischool/no_backup/counting-tray-session: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+	at kotlin.io.FilesKt__FileReadWriteKt.readBytes(FileReadWrite.kt:69)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:60)
+	... 59 trimmed
+Caused by: android.system.ErrnoException: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:564)
+	... 63 more
+
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 8.467
+There were 2 failures:
+1) groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en](com.bellfamily.bastischool.HomeMathsNavigationTest)
+java.io.FileNotFoundException: /data/user/0/com.bellfamily.bastischool/no_backup/counting-tray-session: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+	at kotlin.io.FilesKt__FileReadWriteKt.readBytes(FileReadWrite.kt:69)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:60)
+	... 59 trimmed
+Caused by: android.system.ErrnoException: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:564)
+	... 63 more
+2) groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de](com.bellfamily.bastischool.HomeMathsNavigationTest)
+java.io.FileNotFoundException: /data/user/0/com.bellfamily.bastischool/no_backup/counting-tray-session: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:574)
+	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+	at kotlin.io.FilesKt__FileReadWriteKt.readBytes(FileReadWrite.kt:69)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:60)
+	... 59 trimmed
+Caused by: android.system.ErrnoException: open failed: EISDIR (Is a directory)
+	at libcore.io.IoBridge.open(IoBridge.java:564)
+	... 63 more
+
+FAILURES!!!
+Tests run: 2,  Failures: 2
+
+
+INSTRUMENTATION_CODE: -1

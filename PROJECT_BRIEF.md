@@ -103,13 +103,20 @@ hybrid during this incremental migration.
 The owner approved [consolidation and release readiness](docs/CONSOLIDATION_PLAN.md):
 trusted baseline → refined daily experience → sustainable engineering → connected
 learning. The small curated Today’s Adventure is brought forward after the initial
-consolidation checkpoints. Current hosted Android failures, device-review preparation
-and exact work status are in [the checkpoint review](docs/consolidation-2026-11-26/README.md).
+consolidation checkpoints. Original hosted Android failures and device-review
+preparation remain in [the checkpoint review](docs/consolidation-2026-11-26/README.md);
+the plan and current Maths review record subsequent progress.
 The [artwork follow-up](docs/artwork-ci-diagnostics-2026-11-27/README.md) adds explicit
 main-thread image publication and first-error CI evidence. Its complete configured
 Android selection passed 40/40 locally and hosted run 214 passed at `340a191`.
 The [test-only screenshot follow-up](docs/review-capture-2026-11-30/README.md) addresses
 stale review frames; physical acceptance remains separate.
+
+Maths browsing refinement (2026-12-01–03): the existing 20 Maths choices are
+presented in four bilingual illustrated sections for counting/comparing,
+building/changing groups, operations/stories and patterns/length. These are browse
+hints, not new skills or prerequisites. Card labels, destinations, journals and the
+flat All Activities list remain intact. [Review and acceptance](docs/home-maths-2026-12-01/README.md).
 
 ## 7. Number learning
 

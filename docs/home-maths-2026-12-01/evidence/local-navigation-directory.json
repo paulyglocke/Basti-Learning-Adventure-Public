@@ -1,0 +1,8 @@
+{
+  "source": "local-navigation-directory.txt",
+  "format": "Derived from direct AndroidJUnitRunner raw text; not Gradle XML",
+  "tests": 2,
+  "failures": 2,
+  "scope": "New test fixture; no production defect attributed",
+  "reason": "The fixture tried to read the directory-backed journal as one file."
+}

@@ -1,0 +1,10 @@
+{
+  "source": "local-configured-window-focus.txt",
+  "tests": 48,
+  "passed": 47,
+  "failures": 1,
+  "failedClass": "NativeReviewCaptureTest",
+  "failedCase": "captureWaitsForDrawAfterSemanticsAlreadyChanged",
+  "firstError": "No single resumed, focused window for capture-before-transition",
+  "scope": "Screenshot window-readiness guard; all six new Maths cases passed"
+}

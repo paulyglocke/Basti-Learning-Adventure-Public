@@ -1,0 +1,10 @@
+[
+  {
+    "path": "app/build/outputs/apk/debug/app-debug.apk",
+    "sha256": "76a8d87f1553e3f03e7c1f62ba2512404cf1ab514f6f517d2a917a456c6f873e"
+  },
+  {
+    "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+    "sha256": "d8cd18687b65a55d50811f6e27debbe5376b094d3cdd7745623c1de727faeb55"
+  }
+]

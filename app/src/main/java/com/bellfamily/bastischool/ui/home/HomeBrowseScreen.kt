@@ -80,7 +80,14 @@ internal fun HomeBrowseScreen(page: String, german: Boolean, onOpen: (String) ->
                                     HomeCategoryIntro(category, german)
                                     Text(t("Choose an activity.", "Wähle eine Aktivität."),
                                         Modifier.fillMaxWidth(), style = BastiTypography.parentInformation)
-                                    HomeActivityGrid(category.activityIds.map(::homeActivity), german) {
+                                    if (category == HomeCategory.MATHS) {
+                                        HomeMathsSection.entries.forEach { section ->
+                                            HomeMathsSectionIntro(section, german)
+                                            HomeActivityGrid(section.activityIds.map(::homeActivity), german) {
+                                                onActivity(homeActivity(it.substringAfter(':')))
+                                            }
+                                        }
+                                    } else HomeActivityGrid(category.activityIds.map(::homeActivity), german) {
                                         onActivity(homeActivity(it.substringAfter(':')))
                                     }
                                 }
@@ -233,6 +240,32 @@ internal fun HomeCategoryIntro(category: HomeCategory, german: Boolean) {
                 Image(homeCategoryArt(category), null, Modifier.size(64.dp), contentScale = ContentScale.Fit)
                 BastiSectionHeading(category.label(german))
             }
+        }
+    }
+}
+
+@Composable
+private fun HomeMathsSectionIntro(section: HomeMathsSection, german: Boolean) {
+    BoxWithConstraints(Modifier.fillMaxWidth().padding(top = BastiSpacing.medium)
+        .testTag("home-maths-section-${section.name}")) {
+        val illustration = @Composable {
+            HomeActivityThumbnail(section.activityIds.first(), Modifier.size(64.dp))
+        }
+        val copy = @Composable {
+            Column(verticalArrangement = Arrangement.spacedBy(BastiSpacing.small)) {
+                BastiSectionHeading(section.label(german), Modifier.testTag("home-maths-title-${section.name}"))
+                Text(section.description(german), Modifier.fillMaxWidth()
+                    .testTag("home-maths-description-${section.name}"), style = BastiTypography.parentInformation)
+            }
+        }
+        if (maxWidth >= 320.dp * LocalDensity.current.fontScale) {
+            Row(verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(BastiSpacing.medium)) {
+                illustration()
+                Box(Modifier.weight(1f)) { copy() }
+            }
+        } else Column(verticalArrangement = Arrangement.spacedBy(BastiSpacing.small)) {
+            illustration(); copy()
         }
     }
 }

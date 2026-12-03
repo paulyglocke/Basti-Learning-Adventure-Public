@@ -1,0 +1,8 @@
+{
+  "source": "local-navigation-initial.txt",
+  "format": "Derived from direct AndroidJUnitRunner raw text; not Gradle XML",
+  "tests": 2,
+  "failures": 2,
+  "scope": "New test fixture; no production defect attributed",
+  "reason": "Keyboard request was made while the fixture remained in touch mode."
+}

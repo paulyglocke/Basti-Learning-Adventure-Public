@@ -1,0 +1,12 @@
+{
+  "jvm": {
+    "tests": 752,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 7,
+    "Information": 2
+  }
+}

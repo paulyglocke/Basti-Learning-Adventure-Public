@@ -36,9 +36,13 @@ internal fun captureNativeDisplayReview(name:String,compose:ComposeTestRule,asse
     val instrumentation=InstrumentationRegistry.getInstrumentation()
     instrumentation.waitForIdleSync()
     var decor:View?=null
-    instrumentation.runOnMainSync {
-        decor=ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED)
-            .map{it.window.decorView}.singleOrNull{it.isAttachedToWindow&&it.hasWindowFocus()}
+    // Lifecycle/semantics may be ready before WindowManager finishes a focus handoff.
+    compose.waitUntil(5_000) {
+        instrumentation.runOnMainSync {
+            decor=ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED)
+                .map{it.window.decorView}.singleOrNull{it.isAttachedToWindow&&it.hasWindowFocus()}
+        }
+        decor!=null
     }
     val window=checkNotNull(decor) { "No single resumed, focused window for $name" }
     awaitNativeReviewFrames(name,window)

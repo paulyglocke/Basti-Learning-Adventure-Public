@@ -1,0 +1,24 @@
+{
+  "testedSourceHashesMatch": 10,
+  "installedApkHashesMatch": true,
+  "learningAudioAssetsRoutesAndCanonicalCatalogueUnchanged": true,
+  "jvm": {
+    "tests": 752,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "configuredAndroidTests": 49,
+  "failures": 0,
+  "configuredClasses": 29,
+  "deviceVerifiedPngs": 21,
+  "visuallyReviewedPngs": 9,
+  "restoredFiles": 88,
+  "originalSettingsMatch": true,
+  "ownedEmulatorStopped": true,
+  "historicalEvidenceHashesVerified": 189,
+  "documentationLinksVerified": 197,
+  "priorHostedRun215": "success at 69cbe3e",
+  "currentHostedResult": "pending publication",
+  "newBrowserRun": false
+}

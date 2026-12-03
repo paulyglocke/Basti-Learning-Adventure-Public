@@ -1,0 +1,12 @@
+{
+  "source": "local-configured-completed-controls.txt",
+  "tests": 49,
+  "passed": 47,
+  "failures": 2,
+  "failedClasses": [
+    "VerbsRouteTest",
+    "NumberBondsRouteTest"
+  ],
+  "firstError": "Semantic Node has no parent layout with a Scroll SemanticsAction",
+  "scope": "Existing completed-round restart controls; test click helper incorrectly assumed every target was scrollable"
+}

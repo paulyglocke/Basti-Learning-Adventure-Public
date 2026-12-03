@@ -6,33 +6,43 @@ This document defines verification and feature completion gates. [NATIVE_ARCHITE
 
 **A feature is not done only because it builds.** Record evidence for its behavior and relevant device risks. A code-complete slice awaiting required hardware checks must be labelled as such, not fully verified or eligible for legacy removal.
 
-## Current consolidation status — 2026-11-30
+## Current consolidation status — 2026-12-03
 
-[Hosted run 214](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365)
-passed for `340a191`: build, Android instrumentation and browser jobs succeeded;
-distribution was skipped. This confirms the published artwork correction's hosted
-gate. Its fail-before/pass-after evidence, local 40/40 and JVM 751/751 remain in the
-[artwork review](docs/artwork-ci-diagnostics-2026-11-27/README.md). Historical failed
-runs 212/213 and the separate failed emulator-system attempt remain preserved in
-[initial triage](docs/consolidation-2026-11-26/README.md); the older Compose disposal
-cause remains open. A passing run does not attribute every historical failure.
+[Hosted run 215](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46645638042)
+passed for `69cbe3e`: build, Android instrumentation and browser jobs; distribution
+skipped. This confirms the published [capture correction](docs/review-capture-2026-11-30/README.md).
+The earlier [artwork correction](docs/artwork-ci-diagnostics-2026-11-27/README.md)
+and original failed runs retain their recorded scope. Historical Compose disposal
+remains open; a green run does not attribute every previous failure.
 
-The [test-only screenshot follow-up](docs/review-capture-2026-11-30/README.md)
-reproduces stale saved pixels despite current semantics, then waits for actual frame
-commits and checks caller-owned expected screen phases. Pixel regressions 2/2 and
-the Same Amount production route 1/1 pass locally; the full configured selection
-passes 42/42 (245.594s, zero failures/errors/skips). These counts overlap. Original artwork bounds/counts/learning assertions remain. Runtime
-APK bytes match the preceding checkpoint; no new JVM/browser result is claimed.
-Review captures require API 29+ hardware-rendered hosts; app minimum API is unchanged.
-Fresh PNGs require artifact identity, actual pixel review and device hash verification;
-filenames and semantics alone are insufficient evidence of the captured screen.
-The review retains 23 device-hash-verified genuine PNGs; nine were visually reviewed.
-Original 88 app files/settings were restored and the owned emulator closed. The
-new capture helper is locally verified; its hosted confirmation awaits publication.
+[Maths browse sections](docs/home-maths-2026-12-01/README.md) preserve all 20 existing
+IDs/routes, learning journals/progress and the flat 36-entry All Activities list.
+Full JVM 752/752, both debug APKs/lint, four component layout cases, two production
+EN/DE keyboard/partial-round/language/Options/recreation cases and retained Numbers
+DOM/question restoration pass locally. The final configured Android selection
+passes 49/49 (233.227s, zero failures/errors/skips); focused cases overlap it, while
+the retained Numbers check is separate. New test-fixture failures
+(keyboard-mode setup, then reading a directory journal as a file) remain preserved;
+corrected checks retain actual focus/Enter and path/byte comparisons. No production
+bug or weakened learning assertion is attributed to those fixture corrections.
+The full run also exposed immediate screenshot focus checking after a handoff, then
+unconditional scrolling of fixed completed-round restart controls. Fail-before
+focus evidence and both failed selections are preserved; bounded window readiness
+and conditional scrolling retain the focused-window, actual-pixel, displayed/click
+and original learning assertions. The controlled focus test and repeated completed
+Verbs/Build 5/10 routes pass separately and in the final selection.
 
-Use the [current inventory](docs/ACTIVITY_ACCEPTANCE.md) for source-reconciled entry
-counts/evidence layers and [device batch](docs/DEVICE_ACCEPTANCE_BATCH.md) for pending
-owner-managed physical work. Historical passes below retain their original scope.
+Component captures use explicit window/density/font overrides; production captures
+use MainActivity. Current-version browse position is checked across Options and
+recreation, while old pixel offsets may land on a different card after regrouping.
+Twenty-one final genuine PNGs are device-hash verified; nine visually reviewed.
+Component fixture hosts omit production insets and existing 2× card-word wrapping
+still needs separate polish. Original 88 file paths/bytes/settings were restored,
+generated data retained, owned emulator closed. The Maths candidate needs its own
+hosted result after publication. No new browser
+suite, full all-Home route matrix, physical/child/TalkBack/switch or audible offline
+voice result is claimed. [Current inventory](docs/ACTIVITY_ACCEPTANCE.md) and
+[device batch](docs/DEVICE_ACCEPTANCE_BATCH.md) retain those acceptance distinctions.
 
 ## One More / One Less starter (2026-11-12, locally verified)
 

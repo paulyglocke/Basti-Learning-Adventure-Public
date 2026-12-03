@@ -2,6 +2,10 @@ package com.bellfamily.bastischool
 
 import android.graphics.BitmapFactory
 import android.graphics.Color as AndroidColor
+import android.app.Dialog
+import android.os.Handler
+import android.os.Looper
+import android.widget.TextView
 import android.view.ViewTreeObserver
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -21,6 +25,26 @@ import java.io.File
 
 class NativeReviewCaptureTest {
     @get:Rule val compose = createAndroidComposeRule<LayoutTestActivity>()
+
+    @Test fun captureWaitsForTransientWindowFocusHandoff() {
+        compose.setContent { Box(Modifier.fillMaxSize().background(Color.Blue)) }
+        compose.waitUntil(5_000) { compose.activity.window.decorView.hasWindowFocus() }
+        lateinit var dialog:Dialog
+        compose.runOnUiThread {
+            dialog=Dialog(compose.activity).apply {
+                setContentView(TextView(context).apply{text="Transient focus owner"})
+                show()
+            }
+        }
+        try {
+            compose.waitUntil(5_000) { !compose.activity.window.decorView.hasWindowFocus() }
+            // A controlled asynchronous focus handoff, not a delay in the capture helper.
+            Handler(Looper.getMainLooper()).postDelayed({dialog.dismiss()},500)
+            captureNativeDisplayReview("capture-after-focus-handoff",compose)
+            compose.runOnUiThread { assertEquals(false,dialog.isShowing) }
+            assertCapturedCenter("capture-after-focus-handoff",AndroidColor.BLUE)
+        } finally { compose.runOnUiThread { dialog.dismiss() } }
+    }
 
     @Test fun captureWaitsForDrawAfterSemanticsAlreadyChanged() {
         val phase = mutableIntStateOf(0)

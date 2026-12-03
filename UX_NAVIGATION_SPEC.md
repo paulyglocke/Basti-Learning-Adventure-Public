@@ -35,6 +35,28 @@ an 8 MiB bounded background decode cache. See the
 
 Category/All Activities Back returns to illustrated Home. Options returns to the exact browsing page; language changes retain that page. Activity-root Back deliberately retains its existing safe Home destination, not a new category parent. Nested learning Back and explicit Home contracts remain unchanged. Browsing pages and supported scroll state survive recreation; no learning checkpoint or progress identity changes.
 
+### Maths browsing refinement — 2026-12-01–03
+
+The current 20-entry Numbers & Maths category groups existing activity cards under
+four bilingual illustrated headings: Count and compare; Build and change groups;
+Add and take away; Patterns and length. Brief descriptions distinguish recognising
+quantities, building/missing parts, operations/stories and pattern/length work.
+All 20 choices remain on the same scrollable page without prerequisites, recommended
+grades, mandatory sequence or a new saved-page key. All Activities retains its flat
+36-entry catalogue; other category pages retain their existing layouts.
+
+Section headings reuse decorative activity artwork and normal heading semantics;
+large-text/narrow windows stack illustration and copy. Existing card titles,
+descriptions, tags and dispatch remain authoritative. Make 5 stays choice-based;
+Build 5/10, Counting Tray, One More/Less and Number Stories retain distinct mechanics,
+journals and progress. Browse grouping is not a new learning taxonomy.
+
+Options/language/recreation use the existing `category:MATHS` page and scroll state.
+The grouped visual order changes where an older pixel scroll offset lands; no
+per-activity scroll-anchor migration is implied. Existing learning Back/Home,
+saved rounds and retained Numbers/Easy Maths routes remain unchanged.
+[Implementation and scoped acceptance](docs/home-maths-2026-12-01/README.md).
+
 ## Home and progressive disclosure
 
 Long-term organisation:

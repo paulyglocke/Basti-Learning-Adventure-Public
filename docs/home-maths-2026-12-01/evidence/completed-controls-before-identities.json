@@ -1,0 +1,10 @@
+[
+  {
+    "path": "app/src/androidTest/java/com/bellfamily/bastischool/ui/verbs/VerbsRouteTest.kt",
+    "sha256": "5420a3f7ea277ad1f22d37ddbc18c7f6e5d166e8b8187bf0a762d0efb620a9a0"
+  },
+  {
+    "path": "app/src/androidTest/java/com/bellfamily/bastischool/ui/bonds/NumberBondsRouteTest.kt",
+    "sha256": "27daa40b3d9a30c1b79f8a219947b8ea7c1c0fdcde250c59739a2b9f54ee9d5f"
+  }
+]

@@ -62,12 +62,23 @@ The table was reconciled against all three; no content or identity change is imp
 | Full JVM, app/test APKs, lint | 751/751; lint 0 errors/7 warnings/2 information in [Order by Length review](length-order-2026-11-25/README.md) | Domain/storage/content coverage; not physical or full-screen acceptance. |
 | All Home entry dispatch/recreation | EN36 + DE36, 72 actual framework recreations in the same review | Entry navigation and declared legacy question restoration; not every mode or full round. |
 | Scoped latest phone/tablet | New route/owner/layout 6, comparison/Home/startup 9; tablet layouts 4 in the same review | Component and production captures are separate; tablet repeats four phone cases. |
+| Hosted run 215 / 69cbe3e | Build, Android instrumentation and browser jobs passed; distribution skipped | Published screenshot candidate confirmed on hosted CI. [Run](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46645638042); current Maths refinement needs its own hosted result. |
 | Hosted run 214 / 340a191 | Build, Android instrumentation and browser jobs passed; distribution skipped | Published artwork candidate confirmed on hosted CI. [Run](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46016034365); physical acceptance remains separate. |
 | Hosted run 213 / 8e3407f | Build/browser passed; Android 35/36, Wash Hands German portrait artwork wait failed | Historical failure; candidate `340a191` later passed run 214. Same Amount passed run 213. [Investigation](consolidation-2026-11-26/README.md). |
 | Hosted run 212 / 8703c4e | Build/browser passed; Android 33/34, Same Amount final chooser artwork wait failed | Historical failure is not closed by a later pass. |
 | S24 physical | Prior selected Seasons/Wilma flows, celebration-art review and same-key upgrade are recorded in [QA](../TESTING_QA_SPEC.md#stable-apk-upgrade-acceptance-2026-09-23) | Preserve those passes; current-baseline broader modes/audio/accessibility remain pending. |
 | Fire Max physical | Acceptance remains owner-managed/pending | Emulator tablet layouts and dependency inspection do not establish Fire compatibility. |
 | Child / actual TalkBack/switch / offline audible voices | Partial historical owner observations only; no blanket current-baseline pass | Review per activity/mode/language in [the device batch](DEVICE_ACCEPTANCE_BATCH.md). |
+
+## Maths browsing follow-up — 2026-12-01–03
+
+The [new presentation](home-maths-2026-12-01/README.md) partitions the same 20 Maths
+entries into four illustrated EN/DE browse sections. Entry counts, IDs, runtime
+mapping and All Activities remain unchanged. Local layout, navigation/journal and
+retained Numbers checks pass; the final configured selection passed 49/49.
+These are presentation/navigation checks, not mastery or physical/child acceptance.
+Baseline `69cbe3e` already passed hosted run 215; the new Maths candidate awaits its
+own publication/hosted result.
 
 ## Deeper family evidence and refinements
 

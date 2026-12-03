@@ -6,13 +6,15 @@ Completed implementation history and validation evidence belong in [BUILD_NOTES.
 
 ## Active delivery sequence — 2026-11-26
 
-Follow [the approved consolidation plan](docs/CONSOLIDATION_PLAN.md), beginning with
-checkpoint 1: diagnose the two hosted Android timeouts, reconcile the
-[current inventory](docs/ACTIVITY_ACCEPTANCE.md), repair stale summaries and prepare
-[one batched device review](docs/DEVICE_ACCEPTANCE_BATCH.md). Exact progress and
-remaining investigations are in [the checkpoint review](docs/consolidation-2026-11-26/README.md).
-Subsequent checkpoints refine the daily experience, improve maintainability and then
-introduce a small curated Today’s Adventure using existing content.
+Follow [the approved consolidation plan](docs/CONSOLIDATION_PLAN.md). The published
+reliability/screenshot checkpoints passed hosted run 215 at `69cbe3e`; the inventory
+and owner-managed device-review batch are prepared. Checkpoint 2 now refines the
+daily experience, starting with [Maths browsing clarity](docs/home-maths-2026-12-01/README.md).
+Local JVM 752/752 and configured Android 49/49 pass; hosted confirmation of this
+Maths candidate and child/physical acceptance remain separate.
+Next refinements cover first-use instructions/optional models, Options presentation
+and recovery. Later checkpoints improve maintainability and introduce a small
+curated Today’s Adventure using existing content.
 
 ## Established baseline
 
@@ -46,12 +48,6 @@ Already implemented and not active implementation backlog unless a regression is
 
 ## P0 — trusted daily build
 
-- Inspect hosted screenshot frame/phase synchronization after publication is
-  requested; local configured Android selection passed 42/42. Original helper reproduced a stale
-  saved frame; the correction preserves genuine full-display PNGs and existing
-  learning assertions. [Review](docs/review-capture-2026-11-30/README.md). The preceding
-  artwork-publication checkpoint passed hosted run 214 at `340a191`.
-
 - Capture and isolate the next Compose SlotTable disposal recurrence, including the first exception before teardown. The historical replay and new EN/DE actual lifecycle cases did not reproduce it; Wash Hands disposal/restoration now has a focused CI guard. Keep the cause open and separate from passed Home verification; no runtime fix is established. See [investigation](docs/compose-disposal-2026-11-24/README.md).
 
 - Physically accept the implemented shared native completion celebration: five balloons, one-time pop, canonical animal reveal, brief local confetti, Sound Off-aware SFX, immediate Continue/Home, no progress/session coupling. Cleaned celebration artwork is physically verified on S24 (`a8877b5`); do not repeat transparency cleanup. Remaining motion/audio/accessibility checks and Fire Max acceptance are separate.
@@ -72,7 +68,7 @@ Already implemented and not active implementation backlog unless a regression is
 
 ## P1 — shared native experience
 
-- CI includes explicit Android-test assembly/compilation, catalogue drift checks, startup, sweep navigation, Vocabulary/Prepositions/Wash Hands and the new native verb/number-bond production routes. Hosted build/Android/browser passed run 214 at `340a191` after the artwork-publication correction; see [current evidence](docs/review-capture-2026-11-30/README.md). The test-only capture follow-up needs its own hosted result after publication. Wider automated and physical S24/Fire acceptance remain tracked separately in the QA ledger.
+- CI includes explicit Android-test assembly/compilation, catalogue drift checks, startup, sweep navigation, Vocabulary/Prepositions/Wash Hands and the new native verb/number-bond production routes. Hosted build/Android/browser passed run 215 at `69cbe3e`, including the screenshot correction; see [current evidence](docs/home-maths-2026-12-01/README.md). The Maths browsing refinement needs its own hosted result after publication. Wider automated and physical S24/Fire acceptance remain tracked separately in the QA ledger.
 
 - Lightweight shared visual-system baseline (initial rollout 2026-10-04; also reused by the native Maths activities):
   - primary, secondary/replay/help and navigation actions: shared NativeActionButton

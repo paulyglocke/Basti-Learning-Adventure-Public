@@ -1,0 +1,15 @@
+{
+  "helperSha256": "6635504c6bcdbbac4e0da7d282efb37d5954678ec1dc8f00cab302f6d5fd7676",
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "sha256": "76a8d87f1553e3f03e7c1f62ba2512404cf1ab514f6f517d2a917a456c6f873e"
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "sha256": "0f1e5dfc610f468dd203f77e039ed12b694c51e11a56763750dd76ab038b1de4"
+    }
+  ],
+  "regressionSourceSha256": "6adcdd3a5a7b398bc4e2567eb1704aac6aaedb3c7038d2e0cfbfa244d1bfc39f",
+  "regressionTestApkSha256": "74a59a6de11adc441e8e5bbe665f6a63825780e621c51e1baad5450e4e0b3556"
+}

@@ -1,3 +1,69 @@
+# Session handoff — 2026-12-03
+
+## Maths browse sections (local verification complete)
+
+Owner requested “next job” after publishing screenshot checkpoint `69cbe3e`.
+Initially clean main; owner requested commit and push on 2026-12-03 after local
+verification. No agents. Work began 2026-12-01,
+resumed after the server interruption with build/backup state checked first.
+[Review](docs/home-maths-2026-12-01/README.md), [gallery](docs/home-maths-2026-12-01/index.html).
+
+Maths category now has four illustrated EN/DE browse sections: Count and compare;
+Build and change groups; Add and take away; Patterns and length. All 20 existing
+choices remain directly available on category:MATHS; no prerequisites/ranking/new
+page key. All Activities remains flat with 36 entries, card labels/descriptions and dispatch IDs
+remain unchanged. HomeMathsSection is UI metadata; learning mechanics, journals,
+progress, audio and navigation parents are preserved. New headings adapt artwork/
+copy arrangement to width/font and reuse existing artwork. Grouping adds scroll
+height; child comprehension and large-text card polish remain separate acceptance.
+
+Final verification: full JVM 752/752 (build 2); both APK assemblies/lint pass (0 errors,
+7 warnings, 2 information). Four layouts (EN 1× phone, DE 2× phone, DE 1.5× short landscape,
+DE 2× tablet landscape), production navigation 2 (keyboard entry, partial counting tray,
+recreation/language/Options/Home/re-entry, exact browse journal/progress bytes),
+retained Numbers DOM/question Options/recreation1, focus handoff 1, completed-round
+Verbs/Build 5/10 routes 2 all pass. Final configured selection 49/49, 233.227s, zero
+failures/errors/skips. Focused new cases/routes overlap the 49 cases; Numbers is separate.
+No new browser/full all-Home route/physical/child/assistive/audible-voice pass claimed.
+Future CI: 29 classes / 49 cases preserves prior 27 classes' order, adds two Maths classes
+(six cases) and one focus case in the existing capture class.
+
+Original fixture failures are retained: keyboard focus requested in touch mode 0/2;
+then directory-backed journal read as one file 0/2. Tests corrected without runtime
+changes. First full 48-case run was47/48 at old immediate focused-window guard. Controlled
+Dialog focus handoff fails before 0/1 and passes after 1/1; capture helper now waits
+up to 5s for the same single resumed/attached/focused-window predicate before its
+existing two frame commits/expected-phase checks. No screenshot retries/fallback.
+Next full 49-case run was47/49 because old Verbs/Bonds helpers unconditionally scrolled fixed
+restart buttons from completed saved rounds. Conditional scroll plus displayed/click
+assertions fixes repeatability; affected 2/2 and final 49/49 pass. No tests dropped or
+learning assertions relaxed. Historical Compose disposal remains separate/open.
+
+Build7-completed-controls.log is final build; later builds changed Android tests only,
+production APK remained identical to full-JVM-tested build 2. App SHA:
+76a8d87f1553e3f03e7c1f62ba2512404cf1ab514f6f517d2a917a456c6f873e.
+Test SHA:
+d194cc5582f1f07427dfcea2679ba258db897246ba050b2ac8c0be6b820e0430.
+Installed/built hashes match; ten final source hashes, strict runner summaries and
+original JVM XML/lint retained. 21 final genuine PNGs device-hash verified; nine
+visually reviewed. Production and bounded/inset-free component evidence distinguished.
+Intermediate successful capture bytes retained in a temporary archive, not used as
+final-artifact acceptance. Final diagnostic pulls accumulate old/induced reports.
+
+Only owned Basti_Pattern_20261111/API35 arm64, headless SwiftShader, explicit
+emulator-5554, 1080×1920/density420/animations 0. No wipe/uninstall/app clear or stable/
+physical data access. Original 88 files and settings restored/hash-verified, null
+animator scale restored, Medium Phone config hash unchanged. Generated task dirs
+retained intact at cache/home-maths-20261201-generated. Owned emulator gracefully
+closed; process/serial absence verified. No active validation remains.
+
+Baseline `69cbe3e` passed hosted run 215 (build/Android/browser; distribution skipped).
+The Maths/test correction candidate is authorized for publication and needs its own
+hosted result after the push. Next roadmap refinements: first-use guidance/
+optional models and Options presentation; large-text card stacking is a further
+specific finding. Owner-managed physical/audio/child/assistive review remains pending.
+Historical records below retain original scope and may describe superseded next steps.
+
 # Session handoff — 2026-11-30
 
 ## Review capture timing (local verification complete)

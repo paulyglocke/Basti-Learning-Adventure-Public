@@ -22,7 +22,11 @@ class VerbsRouteTest {
             ActivityScenario.launch(MainActivity::class.java).use {scenario->
                 fun state():SessionState {var s:SessionState?=null;scenario.onActivity{s=ViewModelProvider(it)[VerbsQuizViewModel::class.java].state};return s!!}
                 fun settled(){compose.waitUntil(20_000){var ready=false;scenario.onActivity{val v=ViewModelProvider(it)[VerbsQuizViewModel::class.java];ready=v.state!=null&&!v.busy&&!v.saveFailed};ready}}
-                fun click(tag:String){compose.onNodeWithTag(tag).performScrollTo().performClick();settled()}
+                fun click(tag:String){
+                    val node=compose.onNodeWithTag(tag)
+                    if(compose.onAllNodes(hasTestTag(tag) and hasAnyAncestor(hasScrollAction())).fetchSemanticsNodes().isNotEmpty())node.performScrollTo()
+                    node.assertIsDisplayed().performClick();settled()
+                }
                 compose.openHomeActivity("Animal Actions");settled()
                 if(state().phase==SessionPhase.COMPLETED)click("native-verbs-again")
                 val task=state().task;val chosen=state().current
