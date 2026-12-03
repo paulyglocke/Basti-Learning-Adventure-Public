@@ -1,0 +1,639 @@
+--------- beginning of system
+12-03 11:35:58.431   557   557 I ActivityManager: Memory class: 192
+12-03 11:35:59.192   557   593 I ActivityManager: Connection with lmkd established
+12-03 11:35:59.848   557   557 W ActivityManager: Unable to start service Intent { act=android.service.notification.NotificationListenerService cmp=com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener } U=0: not found
+12-03 11:35:59.848   557   557 W ActivityManager: Unable to start service Intent { act=android.service.notification.NotificationListenerService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService } U=0: not found
+12-03 11:35:59.848   557   557 W ActivityManager: Unable to start service Intent { act=android.service.notification.NotificationAssistantService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationAssistantService } U=0: not found
+12-03 11:36:00.357   557   557 I ActivityManager: System now ready
+12-03 11:36:00.372   557   557 W ActivityManager: Too early to start/bind service in system_server: Phase=550 ComponentInfo{com.android.server.telecom/com.android.server.telecom.components.TelecomService}
+12-03 11:36:00.373   557   557 W ActivityManager: Too early to start/bind service in system_server: Phase=550 ComponentInfo{com.android.server.telecom/com.android.server.telecom.components.TelecomService}
+12-03 11:36:00.431   557   592 I ActivityManager: Start proc 798:com.android.systemui/u0a174 for service {com.android.systemui/com.android.systemui.wallpapers.ImageWallpaper}
+12-03 11:36:00.464   557   592 I ActivityManager: Start proc 817:WebViewLoader-arm64-v8a/1037 [android.webkit.WebViewLibraryLoader$RelroFileCreator] for 
+12-03 11:36:00.593   557   592 I ActivityManager: Start proc 841:com.android.networkstack.process/1073 for service {com.google.android.networkstack/com.android.server.NetworkStackService}
+12-03 11:36:00.596   557   557 I ActivityManager: Current user:0
+12-03 11:36:00.622   557   626 I ActivityManager: Process WebViewLoader-arm64-v8a (pid 817) has died: psvc PER 
+12-03 11:36:00.709   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: done updating battery stats
+12-03 11:36:00.709   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: building log message
+12-03 11:36:00.709   557   592 I ActivityManager: Start proc 881:com.android.se/1068 for added application com.android.se
+12-03 11:36:00.709   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: starting to update pids map
+12-03 11:36:00.709   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: done updating pids map
+12-03 11:36:00.709   557   592 W ActivityManager: Slow operation: 65ms so far, now at startProcess: asking zygote to start proc
+12-03 11:36:00.718   557   592 W ActivityManager: Slow operation: 74ms so far, now at startProcess: returned from zygote!
+12-03 11:36:00.718   557   592 W ActivityManager: Slow operation: 74ms so far, now at startProcess: done updating battery stats
+12-03 11:36:00.718   557   592 W ActivityManager: Slow operation: 74ms so far, now at startProcess: building log message
+12-03 11:36:00.719   557   592 I ActivityManager: Start proc 902:com.android.phone/1001 for added application com.android.phone
+12-03 11:36:00.719   557   592 W ActivityManager: Slow operation: 75ms so far, now at startProcess: starting to update pids map
+12-03 11:36:00.719   557   592 W ActivityManager: Slow operation: 75ms so far, now at startProcess: done updating pids map
+12-03 11:36:00.741   557   592 I ActivityManager: Start proc 915:com.android.settings/1000 for top-activity {com.android.settings/com.android.settings.FallbackHome}
+12-03 11:36:00.774   557   592 I ActivityManager: Start proc 936:com.google.android.ext.services/u0a196 for service {com.google.android.ext.services/android.ext.services.autofill.InlineSuggestionRenderServiceImpl}
+12-03 11:36:01.079   557   592 I ActivityManager: Start proc 1005:com.google.android.cellbroadcastreceiver/u0a179 for broadcast {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}
+12-03 11:36:01.084   557   557 W ActivityManager: Unable to start service Intent { act=android.service.notification.NotificationListenerService cmp=com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener } U=0: not found
+12-03 11:36:01.089   557   557 W ActivityManager: Unable to start service Intent { act=android.service.notification.NotificationListenerService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService } U=0: not found
+12-03 11:36:01.091   557   557 W ActivityManager: Unable to start service Intent { act=android.service.notification.NotificationAssistantService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationAssistantService } U=0: not found
+12-03 11:36:01.109   557   557 W ActivityManager: Unable to start service Intent { act=android.service.contentcapture.ContentCaptureService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService } U=0: not found
+12-03 11:36:01.147   557   557 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@b35af23
+12-03 11:36:01.147   557   557 W ActivityManager: Unable to start service Intent { act=android.service.contentcapture.ContentCaptureService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiContentCaptureService } U=0: not found
+12-03 11:36:01.148   557   557 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@4adaf9e
+12-03 11:36:01.253   557   623 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+12-03 11:36:01.255   557   557 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@b4ff06f
+12-03 11:36:01.255   557   623 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+12-03 11:36:01.262   557   623 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+12-03 11:36:01.262   557   557 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@710fcf1
+12-03 11:36:01.268   557   623 W ActivityManager: Unable to start service Intent { act=android.service.smartspace.SmartspaceService cmp=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService } U=0: not found
+12-03 11:36:01.268   557   557 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@26ba462
+12-03 11:36:01.268   557   557 W ActivityManager: Unbind failed: could not find connection for android.app.LoadedApk$ServiceDispatcher$InnerConnection@9b709f3
+12-03 11:36:01.379   557   592 I ActivityManager: Start proc 1042:com.google.android.gms.persistent/u0a136 for broadcast {com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService$PersistentTrustedReceiver}
+12-03 11:36:01.596   557   842 W ActivityManager: pid 902 com.android.phone sent binder code 54 with flags 2 to frozen apps and got error -74
+12-03 11:36:01.824   557   592 I ActivityManager: Start proc 1087:com.google.android.permissioncontroller/u0a193 for broadcast {com.google.android.permissioncontroller/com.android.permissioncontroller.privacysources.SafetyCenterReceiver}
+12-03 11:36:01.859   557   922 W ActivityManager: Unable to start service Intent { act=com.google.android.chimera.BoundService.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService } U=0: not found
+12-03 11:36:01.867   557   625 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@bf29b0a
+12-03 11:36:06.992   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: returned from zygote!
+12-03 11:36:06.996   557   592 W ActivityManager: Slow operation: 65ms so far, now at startProcess: done updating battery stats
+12-03 11:36:06.996   557   592 W ActivityManager: Slow operation: 65ms so far, now at startProcess: building log message
+12-03 11:36:06.997   557   592 I ActivityManager: Start proc 1126:com.google.android.apps.nexuslauncher/u0a169 for service {com.google.android.apps.nexuslauncher/com.android.quickstep.TouchInteractionService}
+12-03 11:36:06.997   557   592 W ActivityManager: Slow operation: 66ms so far, now at startProcess: starting to update pids map
+12-03 11:36:06.997   557   592 W ActivityManager: Slow operation: 66ms so far, now at startProcess: done updating pids map
+12-03 11:36:06.997   557   584 I ActivityManager: About to commit checkpoint
+12-03 11:36:07.064   557   592 I ActivityManager: Start proc 1144:com.google.android.inputmethod.latin/u0a149 for service {com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME}
+12-03 11:36:07.155   557   584 I ActivityManager: User 0 state changed from BOOTING to RUNNING_LOCKED
+12-03 11:36:07.272   557   592 W ActivityManager: Slow operation: 133ms so far, now at startProcess: done updating battery stats
+12-03 11:36:07.272   557   592 W ActivityManager: Slow operation: 133ms so far, now at startProcess: building log message
+12-03 11:36:07.273   557   592 I ActivityManager: Start proc 1163:com.google.android.apps.wellbeing/u0a135 for on-hold
+12-03 11:36:07.273   557   592 W ActivityManager: Slow operation: 133ms so far, now at startProcess: starting to update pids map
+12-03 11:36:07.273   557   592 W ActivityManager: Slow operation: 133ms so far, now at startProcess: done updating pids map
+12-03 11:36:07.577   557   581 I ActivityManager: User 0 state changed from RUNNING_LOCKED to RUNNING_UNLOCKING
+12-03 11:36:07.728   557   592 I ActivityManager: Start proc 1209:com.google.android.providers.media.module/u0a198 for service {com.google.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}
+12-03 11:36:07.831   557   625 W ActivityManager: Slow operation: 91ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-03 11:36:07.832   557   625 W ActivityManager: Slow operation: 92ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-03 11:36:07.832   557   625 W ActivityManager: Slow operation: 92ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-03 11:36:07.834   557   625 W ActivityManager: Slow operation: 94ms so far, now at attachApplicationLocked: after updateOomAdjLocked
+12-03 11:36:07.867   557   592 I ActivityManager: Start proc 1227:com.google.android.as/u0a130 for service {com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSmartspaceService}
+12-03 11:36:07.877   557   577 W ActivityManager: Slow operation: 51ms so far, now at finishAttachApplicationInner: after mServices.attachApplicationLocked
+12-03 11:36:07.877   557   577 W ActivityManager: Slow operation: 51ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-03 11:36:08.061   557   592 I ActivityManager: Start proc 1246:com.google.android.googlequicksearchbox:interactor/u0a137 for service {com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService}
+12-03 11:36:08.105   557   592 I ActivityManager: Start proc 1263:com.google.android.apps.messaging:rcs/u0a134 for service {com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService}
+12-03 11:36:08.123   557   592 I ActivityManager: Start proc 1264:com.android.printspooler/u0a117 for service {com.android.printspooler/com.android.printspooler.model.PrintSpoolerService}
+12-03 11:36:08.127   557   591 I ActivityManager: User 0 state changed from RUNNING_UNLOCKING to RUNNING_UNLOCKED
+12-03 11:36:08.196   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: returned from zygote!
+12-03 11:36:08.261   557   578 W ActivityManager: Slow operation: 61ms so far, now at attachApplicationLocked: before bindApplication
+12-03 11:36:08.264   557   578 W ActivityManager: Slow operation: 91ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-03 11:36:08.275   557   578 W ActivityManager: Slow operation: 95ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-03 11:36:08.292   557   578 W ActivityManager: Slow operation: 102ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-03 11:36:08.299   557   578 W ActivityManager: Slow operation: 126ms so far, now at attachApplicationLocked: after updateOomAdjLocked
+12-03 11:36:08.305   557   592 W ActivityManager: Slow operation: 176ms so far, now at startProcess: done updating battery stats
+12-03 11:36:08.305   557   592 W ActivityManager: Slow operation: 176ms so far, now at startProcess: building log message
+12-03 11:36:08.305   557   592 I ActivityManager: Start proc 1298:com.android.emulator.multidisplay/1000 for added application com.android.emulator.multidisplay
+12-03 11:36:08.305   557   592 W ActivityManager: Slow operation: 176ms so far, now at startProcess: starting to update pids map
+12-03 11:36:08.305   557   592 W ActivityManager: Slow operation: 176ms so far, now at startProcess: done updating pids map
+12-03 11:36:08.316   557   591 I ActivityManager: Posting BOOT_COMPLETED user #0
+12-03 11:36:08.495   557   592 I ActivityManager: Start proc 1317:com.android.traceur/u0a120 for broadcast {com.android.traceur/com.android.traceur.Receiver}
+12-03 11:36:08.731   557   644 W ActivityManager: Slow operation: 75ms so far, now at startProcess: done starting proc!
+12-03 11:36:08.743   557   625 W ActivityManager: Slow operation: 159ms so far, now at finishAttachApplicationInner: after mServices.attachApplicationLocked
+12-03 11:36:08.743   557   625 W ActivityManager: Slow operation: 159ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-03 11:36:08.768   557  1297 W ActivityManager: Slow operation: 69ms so far, now at finishAttachApplicationInner: after mServices.attachApplicationLocked
+12-03 11:36:08.768   557  1297 W ActivityManager: Slow operation: 69ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-03 11:36:08.768   557  1297 W ActivityManager: Slow operation: 69ms so far, now at finishAttachApplicationInner: after updateOomAdjLocked
+12-03 11:36:08.768   557   592 W ActivityManager: Slow operation: 73ms so far, now at startProcess: done updating battery stats
+12-03 11:36:08.768   557   592 W ActivityManager: Slow operation: 74ms so far, now at startProcess: building log message
+12-03 11:36:08.768   557   592 I ActivityManager: Start proc 1347:com.google.android.googlequicksearchbox:search/u0a137 for service {com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService}
+12-03 11:36:08.768   557   592 W ActivityManager: Slow operation: 74ms so far, now at startProcess: starting to update pids map
+12-03 11:36:08.768   557   592 W ActivityManager: Slow operation: 74ms so far, now at startProcess: done updating pids map
+12-03 11:36:08.832   557   592 I ActivityManager: Start proc 1362:com.google.android.gms/u0a136 for content provider {com.google.android.gms/com.google.android.gms.core.providersettings.GoogleSettingsProvider}
+12-03 11:36:09.058   557   592 W ActivityManager: Slow operation: 63ms so far, now at startProcess: asking zygote to start proc
+12-03 11:36:09.094   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: returned from zygote!
+12-03 11:36:09.094   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: done updating battery stats
+12-03 11:36:09.094   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: building log message
+12-03 11:36:09.094   557   592 I ActivityManager: Start proc 1400:com.android.keychain/1000 for service {com.android.keychain/com.android.keychain.KeyChainService}
+12-03 11:36:09.094   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: starting to update pids map
+12-03 11:36:09.094   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: done updating pids map
+12-03 11:36:09.113   557   592 W ActivityManager: Slow operation: 54ms so far, now at startProcess: returned from zygote!
+12-03 11:36:09.113   557   592 W ActivityManager: Slow operation: 54ms so far, now at startProcess: done updating battery stats
+12-03 11:36:09.113   557   592 W ActivityManager: Slow operation: 54ms so far, now at startProcess: building log message
+12-03 11:36:09.113   557   592 I ActivityManager: Start proc 1413:com.android.vending/u0a133 for broadcast {com.android.vending/com.google.android.finsky.simhandler.SimStateReceiver}
+12-03 11:36:09.113   557   592 W ActivityManager: Slow operation: 54ms so far, now at startProcess: starting to update pids map
+12-03 11:36:09.113   557   592 W ActivityManager: Slow operation: 54ms so far, now at startProcess: done updating pids map
+12-03 11:36:09.356   557   592 W ActivityManager: Slow operation: 132ms so far, now at startProcess: asking zygote to start proc
+12-03 11:36:09.404   557   592 W ActivityManager: Slow operation: 179ms so far, now at startProcess: returned from zygote!
+12-03 11:36:09.404   557   592 W ActivityManager: Slow operation: 179ms so far, now at startProcess: done updating battery stats
+12-03 11:36:09.404   557   592 W ActivityManager: Slow operation: 179ms so far, now at startProcess: building log message
+12-03 11:36:09.404   557   592 I ActivityManager: Start proc 1458:android.process.acore/u0a84 for content provider {com.android.providers.contacts/com.android.providers.contacts.ContactsProvider2}
+12-03 11:36:09.404   557   592 W ActivityManager: Slow operation: 179ms so far, now at startProcess: starting to update pids map
+12-03 11:36:09.404   557   592 W ActivityManager: Slow operation: 179ms so far, now at startProcess: done updating pids map
+--------- beginning of main
+12-03 11:36:09.678   557  1296 I ActivityManager: Broadcasting: Intent { act=com.android.emulator.multidisplay.START flg=0x400000 cmp=com.android.emulator.multidisplay/.MultiDisplayServiceReceiver }
+12-03 11:36:09.684   557  1296 I ActivityManager: Enqueued broadcast Intent { act=com.android.emulator.multidisplay.START flg=0x400000 cmp=com.android.emulator.multidisplay/.MultiDisplayServiceReceiver }: 0
+12-03 11:36:09.902   557   581 I ActivityManager: Broadcast completed: result=0
+12-03 11:36:10.184   557   592 I ActivityManager: Start proc 1587:com.google.android.as.oss/u0a122 for service {com.google.android.as.oss/com.google.android.apps.miphone.astrea.grpc.AstreaGrpcService}
+12-03 11:36:10.275   557  1296 W ActivityManager: Slow operation: 58ms so far, now at attachApplicationLocked: after updateOomAdjLocked
+12-03 11:36:10.563   557   591 W ActivityManager: Slow operation: 116ms so far, now at startProcess: done creating new process record
+12-03 11:36:10.563   557   591 W ActivityManager: Slow operation: 116ms so far, now at startProcess: stepping in to startProcess
+12-03 11:36:10.564   557   591 W ActivityManager: Slow operation: 117ms so far, now at startProcess: done starting proc!
+12-03 11:36:10.625   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: done updating battery stats
+12-03 11:36:10.625   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: building log message
+12-03 11:36:10.625   557   592 I ActivityManager: Start proc 1654:com.google.android.apps.messaging/u0a134 for broadcast {com.google.android.apps.messaging/com.google.android.apps.messaging.shared.simstatetracker.AsyncTelephonySimStateReceiver}
+12-03 11:36:10.625   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: starting to update pids map
+12-03 11:36:10.625   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: done updating pids map
+12-03 11:36:11.211   557   592 I ActivityManager: Start proc 1715:com.google.android.partnersetup/u0a129 for broadcast {com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}
+12-03 11:36:11.217   557   592 W ActivityManager: Slow operation: 51ms so far, now at startProcess: done updating pids map
+12-03 11:36:11.283   557   592 I ActivityManager: Start proc 1730:com.android.localtransport/1000 for service {com.android.localtransport/com.android.localtransport.LocalTransportService}
+12-03 11:36:11.711   557   592 W ActivityManager: Slow operation: 69ms so far, now at startProcess: done updating battery stats
+12-03 11:36:11.711   557   592 W ActivityManager: Slow operation: 69ms so far, now at startProcess: building log message
+12-03 11:36:11.711   557   592 I ActivityManager: Start proc 1772:com.android.vending:background/u0a133 for service {com.android.vending/com.google.frameworks.client.data.android.server.play.BackgroundProcessEndpointService}
+12-03 11:36:11.711   557   592 W ActivityManager: Slow operation: 69ms so far, now at startProcess: starting to update pids map
+12-03 11:36:11.721   557   592 W ActivityManager: Slow operation: 78ms so far, now at startProcess: done updating pids map
+12-03 11:36:11.758   557   592 I ActivityManager: Start proc 1786:com.google.android.onetimeinitializer/u0a124 for broadcast {com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}
+12-03 11:36:12.458   557   592 W ActivityManager: Slow operation: 63ms so far, now at startProcess: returned from zygote!
+12-03 11:36:12.458   557   592 W ActivityManager: Slow operation: 64ms so far, now at startProcess: done updating battery stats
+12-03 11:36:12.459   557   592 W ActivityManager: Slow operation: 64ms so far, now at startProcess: building log message
+12-03 11:36:12.459   557   592 I ActivityManager: Start proc 1858:com.google.android.settings.intelligence/u0a132 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.PruneDatabaseJobService}
+12-03 11:36:12.459   557   592 W ActivityManager: Slow operation: 64ms so far, now at startProcess: starting to update pids map
+12-03 11:36:12.459   557   592 W ActivityManager: Slow operation: 64ms so far, now at startProcess: done updating pids map
+12-03 11:36:13.124   557   592 I ActivityManager: Start proc 1921:com.android.externalstorage/u0a91 for broadcast {com.android.externalstorage/com.android.externalstorage.MountReceiver}
+12-03 11:36:13.463   557   591 I ActivityManager: reportOnUserCompletedEvent(0): stored=10, eligible=111
+12-03 11:36:14.186   557  1340 W ActivityManager: Slow operation: 249ms so far, now at startProcess: done updating battery stats
+12-03 11:36:14.186   557  1340 W ActivityManager: Slow operation: 249ms so far, now at startProcess: building log message
+12-03 11:36:14.186   557  1340 I ActivityManager: Start proc 1997:android.process.media/u0a90 for content provider {com.android.providers.downloads/com.android.providers.downloads.DownloadProvider}
+12-03 11:36:14.186   557  1340 W ActivityManager: Slow operation: 249ms so far, now at startProcess: starting to update pids map
+12-03 11:36:14.186   557  1340 W ActivityManager: Slow operation: 249ms so far, now at startProcess: done updating pids map
+12-03 11:36:14.625   557   592 I ActivityManager: Start proc 2037:com.google.android.gms.unstable/u0a136 for service {com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}
+12-03 11:36:15.510   557  1335 W ActivityManager: Slow operation: 437ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-03 11:36:15.510   557  1335 W ActivityManager: Slow operation: 437ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-03 11:36:15.526   557  1335 W ActivityManager: Slow operation: 454ms so far, now at attachApplicationLocked: after updateOomAdjLocked
+12-03 11:36:15.813   557  1336 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: from pid 2071
+12-03 11:36:16.080   557   592 W ActivityManager: Slow operation: 57ms so far, now at startProcess: done updating battery stats
+12-03 11:36:16.080   557   592 W ActivityManager: Slow operation: 58ms so far, now at startProcess: building log message
+12-03 11:36:16.080   557   592 I ActivityManager: Start proc 2092:com.google.android.deskclock/u0a152 for broadcast {com.google.android.deskclock/com.android.deskclock.AlarmInitReceiver}
+12-03 11:36:16.080   557   592 W ActivityManager: Slow operation: 58ms so far, now at startProcess: starting to update pids map
+12-03 11:36:16.081   557   592 W ActivityManager: Slow operation: 58ms so far, now at startProcess: done updating pids map
+12-03 11:36:16.124   557   592 I ActivityManager: Start proc 2103:com.android.vending:quick_launch/u0a133 for service {com.android.vending/com.google.frameworks.client.data.android.server.play.QuickLaunchProcessEndpointService}
+12-03 11:36:16.671   557   592 W ActivityManager: Slow operation: 146ms so far, now at startProcess: done updating battery stats
+12-03 11:36:16.671   557   592 W ActivityManager: Slow operation: 146ms so far, now at startProcess: building log message
+12-03 11:36:16.671   557   592 I ActivityManager: Start proc 2177:com.google.android.apps.wallpaper/u0a173 for content provider {com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}
+12-03 11:36:16.671   557   592 W ActivityManager: Slow operation: 146ms so far, now at startProcess: starting to update pids map
+12-03 11:36:16.671   557   592 W ActivityManager: Slow operation: 146ms so far, now at startProcess: done updating pids map
+12-03 11:36:17.020   557  1297 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-03 11:36:17.865   557   592 I ActivityManager: Start proc 2381:com.google.android.tts/u0a140 for service {com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}
+12-03 11:36:18.063   557   591 W ActivityManager: Slow operation: 93ms so far, now at startProcess: done starting proc!
+12-03 11:36:18.066   557   592 W ActivityManager: Slow operation: 94ms so far, now at startProcess: asking zygote to start proc
+12-03 11:36:18.071   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: returned from zygote!
+12-03 11:36:18.071   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: done updating battery stats
+12-03 11:36:18.071   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: building log message
+12-03 11:36:18.071   557   592 I ActivityManager: Start proc 2424:com.android.camera2/u0a139 for broadcast {com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}
+12-03 11:36:18.071   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: starting to update pids map
+12-03 11:36:18.071   557   592 W ActivityManager: Slow operation: 99ms so far, now at startProcess: done updating pids map
+12-03 11:36:18.340   557  1340 W ActivityManager: Slow operation: 107ms so far, now at finishAttachApplicationInner: after mServices.attachApplicationLocked
+12-03 11:36:18.340   557  1340 W ActivityManager: Slow operation: 108ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-03 11:36:18.640   557   592 W ActivityManager: Slow operation: 90ms so far, now at startProcess: returned from zygote!
+12-03 11:36:18.646   557   592 W ActivityManager: Slow operation: 96ms so far, now at startProcess: done updating battery stats
+12-03 11:36:18.646   557   592 W ActivityManager: Slow operation: 96ms so far, now at startProcess: building log message
+12-03 11:36:18.646   557   592 I ActivityManager: Start proc 2513:com.android.dynsystem/1000 for broadcast {com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}
+12-03 11:36:18.646   557   592 W ActivityManager: Slow operation: 96ms so far, now at startProcess: starting to update pids map
+12-03 11:36:18.646   557   592 W ActivityManager: Slow operation: 96ms so far, now at startProcess: done updating pids map
+12-03 11:36:18.676   557   592 I ActivityManager: Start proc 2514:com.google.android.rkpdapp/u0a181 for service {com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}
+12-03 11:36:18.765   557  1335 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.credential.manager.tasks.PasswordSharingSubscriptionTaskBoundService.ACTION_TASK_READY pkg=com.google.android.gms } U=0: not found
+12-03 11:36:18.796   557  1340 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10134; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:PROC_STATE_BFGS; tempAllowListReason:<a3d213f android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-03 11:36:18.839   557  1696 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-03 11:36:18.925   557   592 I ActivityManager: Start proc 2545:com.google.android.webview:webview_service/u0a154 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-03 11:36:19.148   557   592 I ActivityManager: Start proc 2572:com.android.dynsystem:dynsystem/1000 for service {com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}
+12-03 11:36:19.161   557   592 I ActivityManager: Start proc 2586:com.android.imsserviceentitlement/u0a125 for broadcast {com.android.imsserviceentitlement/com.android.imsserviceentitlement.fcm.FcmRegistrationReceiver}
+12-03 11:36:19.351   557   592 I ActivityManager: Start proc 2625:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.google.android.googlequicksearchbox/org.chromium.content.app.SandboxedProcessService0:0}
+12-03 11:36:19.563   557   625 I ActivityManager: Start proc 2650:com.android.managedprovisioning/u0a97 for broadcast {com.android.managedprovisioning/com.android.managedprovisioning.BootReminder}
+12-03 11:36:19.951   557   592 W ActivityManager: Slow operation: 55ms so far, now at startProcess: returned from zygote!
+12-03 11:36:19.952   557   592 W ActivityManager: Slow operation: 56ms so far, now at startProcess: done updating battery stats
+12-03 11:36:19.954   557   592 W ActivityManager: Slow operation: 58ms so far, now at startProcess: building log message
+12-03 11:36:19.954   557   592 I ActivityManager: Start proc 2696:com.android.providers.calendar/u0a86 for broadcast {com.android.providers.calendar/com.android.providers.calendar.CalendarReceiver}
+12-03 11:36:19.954   557   592 W ActivityManager: Slow operation: 58ms so far, now at startProcess: starting to update pids map
+12-03 11:36:19.954   557   592 W ActivityManager: Slow operation: 59ms so far, now at startProcess: done updating pids map
+12-03 11:36:20.110   557   592 I ActivityManager: Start proc 2722:com.android.shell/2000 for broadcast {com.android.shell/com.android.shell.HeapDumpReceiver}
+12-03 11:36:20.374   557   592 I ActivityManager: Start proc 2750:com.google.android.apps.restore/u0a128 for broadcast {com.google.android.apps.restore/androidx.work.impl.background.systemalarm.RescheduleReceiver}
+12-03 11:36:20.742   557   592 I ActivityManager: Start proc 2788:com.google.android.configupdater/u0a121 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+12-03 11:36:20.982   557   592 I ActivityManager: Start proc 2817:com.google.android.federatedcompute/u0a195 for broadcast {com.google.android.federatedcompute/com.android.federatedcompute.services.FederatedComputeBroadcastReceiver}
+12-03 11:36:21.161   557   592 I ActivityManager: Start proc 2833:com.google.android.healthconnect.controller/u0a182 for broadcast {com.google.android.healthconnect.controller/com.android.healthconnect.controller.safetycenter.SafetySourceBroadcastReceiver}
+12-03 11:36:21.338   557   592 I ActivityManager: Start proc 2848:com.google.android.ondevicepersonalization.services/u0a194 for broadcast {com.google.android.ondevicepersonalization.services/com.android.ondevicepersonalization.services.OnDevicePersonalizationBroadcastReceiver}
+12-03 11:36:21.431   557   592 I ActivityManager: Start proc 2861:com.google.android.packageinstaller/u0a95 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.common.TemporaryFileManager}
+12-03 11:36:21.488   557   581 I ActivityManager: Finished processing BOOT_COMPLETED for u0
+12-03 11:36:21.492   557   592 I ActivityManager: Start proc 2872:com.android.chrome/u0a138 for broadcast {com.android.chrome/com.google.android.apps.chrome.rlz.RevenueStatsConfigurationUpdateReceiver}
+12-03 11:36:21.587   557   592 I ActivityManager: Start proc 2893:com.android.emergency/u0a168 for content provider {com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}
+12-03 11:36:21.767   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: returned from zygote!
+12-03 11:36:21.767   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: done updating battery stats
+12-03 11:36:21.767   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: building log message
+12-03 11:36:21.767   557   592 I ActivityManager: Start proc 2926:com.google.android.gms.ui/u0a136 for content provider {com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}
+12-03 11:36:21.767   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: starting to update pids map
+12-03 11:36:21.767   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: done updating pids map
+12-03 11:36:21.838   557   592 I ActivityManager: Start proc 2956:com.google.android.marvin.talkback/u0a160 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+12-03 11:36:23.068   557   685 W ActivityManager: pid 1362 com.google.android.gms sent binder code 1 with flags 2 to frozen apps and got error -2147483646
+12-03 11:37:33.920   557   842 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 11:37:33.992   557   592 I ActivityManager: Start proc 3327:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 11:37:34.849  3327  3341 I TestRunner: run started: 3 tests
+12-03 11:37:34.851  3327  3341 I TestRunner: started: captureWaitsForDrawAfterSemanticsAlreadyChanged(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:36.579   557   592 I ActivityManager: Start proc 3373:com.bellfamily.bastischool.test/u0a200 for next-top-activity {com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}
+12-03 11:37:37.292  3327  3341 I TestRunner: finished: captureWaitsForDrawAfterSemanticsAlreadyChanged(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:37.311  3327  3341 I TestRunner: started: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:39.368  3327  3341 I TestRunner: finished: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:39.390  3327  3341 I TestRunner: started: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:39.610   557   584 I ActivityManager: updateOomAdj start time is before than pendingPid added, don't delete it
+12-03 11:37:40.672  3327  3341 E TestRunner: failed: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:40.685  3327  3341 E TestRunner: ----- begin exception -----
+12-03 11:37:40.685  3327  3341 E TestRunner: java.lang.AssertionError: Saved display pixels must belong to capture-transition-0 expected:<-65536> but was:<-328966>
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.Assert.fail(Assert.java:89)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.Assert.failNotEquals(Assert.java:835)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.Assert.assertEquals(Assert.java:120)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at com.bellfamily.bastischool.NativeReviewCaptureTest.assertCapturedCenter(NativeReviewCaptureTest.kt:100)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at com.bellfamily.bastischool.NativeReviewCaptureTest.repeatedTransitionsCaptureTheCurrentPixels(NativeReviewCaptureTest.kt:93)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:272)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:271)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.withDisposableContent(ComposeUiTest.android.kt:505)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1$1.invoke(ComposeUiTest.android.kt:333)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withComposeIdlingResource(ComposeUiTest.android.kt:385)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withComposeIdlingResource(ComposeUiTest.android.kt:219)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt:332)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withWindowRecomposer(ComposeUiTest.android.kt:359)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withWindowRecomposer(ComposeUiTest.android.kt:219)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(ComposeUiTest.android.kt:331)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withTestCoroutines(ComposeUiTest.android.kt:372)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withTestCoroutines(ComposeUiTest.android.kt:219)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1.invoke(ComposeUiTest.android.kt:330)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.EspressoLink.withStrategy(EspressoLink.android.kt:66)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt:329)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry.withRegistry(IdlingResourceRegistry.jvm.kt:155)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(ComposeUiTest.android.kt:328)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.ComposeRootRegistry.withRegistry(ComposeRootRegistry.android.kt:146)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:327)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-03 11:37:40.685  3327  3341 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2594)
+12-03 11:37:40.685  3327  3341 E TestRunner: ----- end exception -----
+12-03 11:37:40.686  3327  3341 I TestRunner: finished: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:37:40.692  3327  3341 I TestRunner: run finished: 3 tests, 1 failed, 0 ignored
+12-03 11:37:40.787   557   625 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 11:37:40.824   557   625 E ActivityManager: Unable to freeze binder for 3327: -11
+12-03 11:37:40.946   557   625 I ActivityManager: Killing 3327:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 11:37:41.040   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 3327
+12-03 11:47:25.810   557  1339 I ActivityManager: Killing 2696:com.android.providers.calendar/u0a86 (adj 965): empty #17
+12-03 11:47:25.832   557  1339 I ActivityManager: Killing 1772:com.android.vending:background/u0a133 (adj 975): empty #18
+12-03 11:47:25.837   557  1339 I ActivityManager: Killing 2956:com.google.android.marvin.talkback/u0a160 (adj 975): empty #19
+12-03 11:47:25.838   557  1339 I ActivityManager: Killing 2833:com.google.android.healthconnect.controller/u0a182 (adj 985): empty #20
+12-03 11:47:25.839   557  1339 I ActivityManager: Killing 1005:com.google.android.cellbroadcastreceiver/u0a179 (adj 985): empty #21
+12-03 11:47:25.840   557  1339 I ActivityManager: Killing 2893:com.android.emergency/u0a168 (adj 995): empty #22
+12-03 11:47:25.848   557  1339 I ActivityManager: Killing 1317:com.android.traceur/u0a120 (adj 995): empty #23
+12-03 11:47:25.849   557  1339 I ActivityManager: Killing 1413:com.android.vending/u0a133 (adj 999): empty #24
+12-03 11:47:25.850   557  1339 I ActivityManager: Killing 2103:com.android.vending:quick_launch/u0a133 (adj 999): empty #25
+12-03 11:47:25.851   557  1339 I ActivityManager: Killing 2092:com.google.android.deskclock/u0a152 (adj 999): empty #26
+12-03 11:47:25.853   557  1339 I ActivityManager: Killing 2861:com.google.android.packageinstaller/u0a95 (adj 999): empty #27
+12-03 11:47:25.856   557  1339 I ActivityManager: Killing 2848:com.google.android.ondevicepersonalization.services/u0a194 (adj 999): empty #28
+12-03 11:47:25.857   557  1339 I ActivityManager: Killing 2817:com.google.android.federatedcompute/u0a195 (adj 999): empty #29
+12-03 11:47:25.859   557  1339 I ActivityManager: Killing 2788:com.google.android.configupdater/u0a121 (adj 999): empty #30
+12-03 11:47:25.859   557  1339 I ActivityManager: Killing 2381:com.google.android.tts/u0a140 (adj 999): empty #31
+12-03 11:47:25.863   557  1339 I ActivityManager: Killing 2722:com.android.shell/2000 (adj 999): empty #32
+12-03 11:47:25.866   557  1339 I ActivityManager: Killing 2545:com.google.android.webview:webview_service/u0a154 (adj 999): empty #33
+12-03 11:47:25.867   557  1339 I ActivityManager: Killing 2650:com.android.managedprovisioning/u0a97 (adj 999): empty #34
+12-03 11:47:25.868   557  1339 I ActivityManager: Killing 2586:com.android.imsserviceentitlement/u0a125 (adj 999): empty #35
+12-03 11:47:25.869   557  1339 I ActivityManager: Killing 2572:com.android.dynsystem:dynsystem/1000 (adj 999): empty #36
+12-03 11:47:25.871   557  1339 I ActivityManager: Killing 2513:com.android.dynsystem/1000 (adj 999): empty #37
+12-03 11:47:25.872   557  1339 I ActivityManager: Killing 2424:com.android.camera2/u0a139 (adj 999): empty #38
+12-03 11:47:25.873   557  1339 I ActivityManager: Killing 2177:com.google.android.apps.wallpaper/u0a173 (adj 999): empty #39
+12-03 11:47:25.875   557  1339 I ActivityManager: Killing 1400:com.android.keychain/1000 (adj 999): empty #40
+12-03 11:47:25.877   557  1339 I ActivityManager: Killing 1997:android.process.media/u0a90 (adj 999): empty #41
+12-03 11:47:25.879   557  1339 I ActivityManager: Killing 1264:com.android.printspooler/u0a117 (adj 999): empty #42
+12-03 11:47:25.880   557  1339 I ActivityManager: Killing 1921:com.android.externalstorage/u0a91 (adj 999): empty #43
+12-03 11:47:25.882   557  1339 I ActivityManager: Killing 1786:com.google.android.onetimeinitializer/u0a124 (adj 999): empty #44
+12-03 11:47:25.883   557  1339 I ActivityManager: Killing 1730:com.android.localtransport/1000 (adj 999): empty #45
+12-03 11:47:26.021   557  1701 W ActivityManager: Scheduling restart of crashed service com.android.vending/com.google.frameworks.client.data.android.server.play.BackgroundProcessEndpointService in 1000ms for connection
+12-03 11:47:26.072   557  1297 W ActivityManager: Scheduling restart of crashed service com.android.vending/com.google.frameworks.client.data.android.server.play.QuickLaunchProcessEndpointService in 10948ms for connection
+12-03 11:53:29.454   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: returned from zygote!
+12-03 11:53:29.454   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: done updating battery stats
+12-03 11:53:29.454   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: building log message
+12-03 11:53:29.454   557   592 I ActivityManager: Start proc 3559:com.google.android.configupdater/u0a121 for broadcast {com.google.android.configupdater/com.google.android.configupdater.PhenotypeBroadcastReceiver}
+12-03 11:53:29.454   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: starting to update pids map
+12-03 11:53:29.454   557   592 W ActivityManager: Slow operation: 68ms so far, now at startProcess: done updating pids map
+12-03 11:53:36.482   557  1701 I ActivityManager: Killing 1715:com.google.android.partnersetup/u0a129 (adj 965): empty #17
+12-03 11:56:09.005   557  3452 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 11:56:09.039   557   592 I ActivityManager: Start proc 3639:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 11:56:09.881  3639  3653 I TestRunner: run started: 1 tests
+12-03 11:56:09.882  3639  3653 I TestRunner: started: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:56:12.220  3639  3653 I TestRunner: finished: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 11:56:12.223  3639  3653 I TestRunner: run finished: 1 tests, 0 failed, 0 ignored
+12-03 11:56:12.230   557  1696 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 11:56:12.236   557  1696 E ActivityManager: Unable to freeze binder for 3639: -11
+12-03 11:56:12.238   557  1696 I ActivityManager: Killing 3639:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 11:56:12.304   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 3639
+12-03 12:45:19.734   557   592 W ActivityManager: Slow operation: 358ms so far, now at startProcess: returned from zygote!
+12-03 12:45:19.735   557   592 W ActivityManager: Slow operation: 359ms so far, now at startProcess: done updating battery stats
+12-03 12:45:19.736   557   592 W ActivityManager: Slow operation: 360ms so far, now at startProcess: building log message
+12-03 12:45:19.736   557   592 I ActivityManager: Start proc 3836:com.google.android.partnersetup/u0a129 for service {com.google.android.partnersetup/com.google.android.partnersetup.InstalledAppJobService}
+12-03 12:45:19.736   557   592 W ActivityManager: Slow operation: 360ms so far, now at startProcess: starting to update pids map
+12-03 12:45:19.736   557   592 W ActivityManager: Slow operation: 361ms so far, now at startProcess: done updating pids map
+12-03 12:45:26.723   557  1696 I ActivityManager: Killing 2514:com.google.android.rkpdapp/u0a181 (adj 965): empty #17
+12-03 13:29:33.701   557  2598 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 13:29:33.812   557   592 W ActivityManager: Slow operation: 94ms so far, now at startProcess: returned from zygote!
+12-03 13:29:33.813   557   592 W ActivityManager: Slow operation: 95ms so far, now at startProcess: done updating battery stats
+12-03 13:29:33.813   557   592 W ActivityManager: Slow operation: 95ms so far, now at startProcess: building log message
+12-03 13:29:33.814   557   592 I ActivityManager: Start proc 3912:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 13:29:33.814   557   592 W ActivityManager: Slow operation: 96ms so far, now at startProcess: starting to update pids map
+12-03 13:29:33.814   557   592 W ActivityManager: Slow operation: 96ms so far, now at startProcess: done updating pids map
+12-03 13:29:35.569  3912  3926 I TestRunner: run started: 1 tests
+12-03 13:29:35.570  3912  3926 I TestRunner: started: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:29:48.511   557   584 I ActivityManager: updateOomAdj start time is before than pendingPid added, don't delete it
+12-03 13:29:48.982  3912  3926 E TestRunner: failed: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:29:48.983  3912  3926 E TestRunner: ----- begin exception -----
+12-03 13:29:48.983  3912  3926 E TestRunner: androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at com.bellfamily.bastischool.NativeReviewCaptureTest.captureWaitsForTransientWindowFocusHandoff(NativeReviewCaptureTest.kt:31)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:272)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:271)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.withDisposableContent(ComposeUiTest.android.kt:505)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1$1.invoke(ComposeUiTest.android.kt:333)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withComposeIdlingResource(ComposeUiTest.android.kt:385)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withComposeIdlingResource(ComposeUiTest.android.kt:219)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt:332)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withWindowRecomposer(ComposeUiTest.android.kt:359)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withWindowRecomposer(ComposeUiTest.android.kt:219)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(ComposeUiTest.android.kt:331)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withTestCoroutines(ComposeUiTest.android.kt:372)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withTestCoroutines(ComposeUiTest.android.kt:219)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1.invoke(ComposeUiTest.android.kt:330)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.EspressoLink.withStrategy(EspressoLink.android.kt:66)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt:329)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry.withRegistry(IdlingResourceRegistry.jvm.kt:155)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(ComposeUiTest.android.kt:328)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.ComposeRootRegistry.withRegistry(ComposeRootRegistry.android.kt:146)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:327)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-03 13:29:48.983  3912  3926 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2594)
+12-03 13:29:48.983  3912  3926 E TestRunner: ----- end exception -----
+12-03 13:29:48.985  3912  3926 I TestRunner: finished: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:29:48.994  3912  3926 I TestRunner: run finished: 1 tests, 1 failed, 0 ignored
+12-03 13:29:49.010   557  1696 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 13:29:49.011   557  1696 E ActivityManager: Unable to freeze binder for 3912: -11
+12-03 13:29:49.012   557  1696 I ActivityManager: Killing 3912:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 13:29:49.051   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 3912
+12-03 13:33:37.474   557  1696 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 13:33:37.513   557   592 I ActivityManager: Start proc 4011:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 13:33:38.478  4011  4025 I TestRunner: run started: 1 tests
+12-03 13:33:38.479  4011  4025 I TestRunner: started: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:33:40.971  4011  4025 I TestRunner: finished: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:33:40.975  4011  4025 I TestRunner: run finished: 1 tests, 0 failed, 0 ignored
+12-03 13:33:40.984   557   839 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 13:33:41.002   557   839 E ActivityManager: Unable to freeze binder for 4011: -11
+12-03 13:33:41.003   557   839 I ActivityManager: Killing 4011:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 13:33:41.089   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 4011
+12-03 13:33:47.666   557   591 I ActivityManager: Force stopping com.bellfamily.bastischool.test appid=10200 user=-1: installPackageLI
+12-03 13:33:47.669   557   591 I ActivityManager: Killing 3373:com.bellfamily.bastischool.test/u0a200 (adj 900): stop com.bellfamily.bastischool.test due to installPackageLI
+12-03 13:33:47.798   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 3373
+12-03 13:33:47.897   557   614 I ActivityManager: Force stopping com.bellfamily.bastischool.test appid=10200 user=0: pkg removed
+12-03 13:33:48.056   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: done updating battery stats
+12-03 13:33:48.056   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: building log message
+12-03 13:33:48.056   557   592 I ActivityManager: Start proc 4080:com.android.keychain/1000 for service {com.android.keychain/com.android.keychain.KeyChainService}
+12-03 13:33:48.056   557   592 W ActivityManager: Slow operation: 62ms so far, now at startProcess: starting to update pids map
+12-03 13:33:48.058   557   592 W ActivityManager: Slow operation: 63ms so far, now at startProcess: done updating pids map
+12-03 13:33:48.087   557   592 I ActivityManager: Start proc 4082:com.android.vending/u0a133 for broadcast {com.android.vending/com.google.android.finsky.packagemonitor.impl.PackageMonitorReceiverImpl$RegisteredReceiver}
+12-03 13:33:48.097   557   592 W ActivityManager: Slow operation: 54ms so far, now at startProcess: done updating pids map
+12-03 13:33:48.812   557   592 I ActivityManager: Start proc 4146:com.android.vending:background/u0a133 for broadcast {com.android.vending/com.google.android.finsky.packagemonitor.backgroundimpl.BackgroundPackageMonitorReceiverImpl$RegisteredReceiver}
+12-03 13:33:49.435   557   592 I ActivityManager: Start proc 4254:com.google.android.rkpdapp/u0a181 for service {com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}
+12-03 13:33:49.632   557   592 I ActivityManager: Start proc 4288:com.android.vending:quick_launch/u0a133 for service {com.android.vending/com.google.frameworks.client.data.android.server.play.QuickLaunchProcessEndpointService}
+12-03 13:33:58.006   557   685 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 13:33:58.020   557   592 I ActivityManager: Start proc 4327:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 13:33:58.326   557  1701 I ActivityManager: Killing 2926:com.google.android.gms.ui/u0a136 (adj 975): empty #17
+12-03 13:33:58.977  4327  4344 I TestRunner: run started: 3 tests
+12-03 13:33:58.978  4327  4344 I TestRunner: started: captureWaitsForDrawAfterSemanticsAlreadyChanged(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:33:59.511   557   922 I ActivityManager: Killing 2750:com.google.android.apps.restore/u0a128 (adj 975): empty #17
+12-03 13:33:59.514   557   922 I ActivityManager: Killing 1587:com.google.android.as.oss/u0a122 (adj 975): empty #18
+12-03 13:33:59.882   557  2568 I ActivityManager: Killing 1458:android.process.acore/u0a84 (adj 965): empty #17
+12-03 13:34:00.524   557   592 I ActivityManager: Start proc 4377:com.bellfamily.bastischool.test/u0a200 for next-top-activity {com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}
+12-03 13:34:00.938  4327  4344 I TestRunner: finished: captureWaitsForDrawAfterSemanticsAlreadyChanged(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:34:00.968  4327  4344 I TestRunner: started: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:34:02.521  4327  4344 I TestRunner: finished: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:34:02.534  4327  4344 I TestRunner: started: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:34:04.646  4327  4344 I TestRunner: finished: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:34:04.651  4327  4344 I TestRunner: run finished: 3 tests, 0 failed, 0 ignored
+12-03 13:34:04.763   557  1291 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 13:34:04.776   557  1291 E ActivityManager: Unable to freeze binder for 4327: -11
+12-03 13:34:04.779   557  1291 I ActivityManager: Killing 4327:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 13:34:05.328   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 4327
+12-03 13:34:51.232   557  1701 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 13:34:51.258   557   592 I ActivityManager: Start proc 4509:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 13:34:52.142  4509  4523 I TestRunner: run started: 2 tests
+12-03 13:34:52.144  4509  4523 I TestRunner: started: supplementaryFailureCannotReplaceOriginalFailure(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:34:52.614   557   578 I ActivityManager: Killing 3559:com.google.android.configupdater/u0a121 (adj 975): empty #17
+12-03 13:34:53.029  4509  4523 I TestRunner: finished: supplementaryFailureCannotReplaceOriginalFailure(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:34:53.065  4509  4523 I TestRunner: started: missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:34:54.399  4509  4523 I TestRunner: finished: missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:34:54.446  4509  4523 I TestRunner: run finished: 2 tests, 0 failed, 0 ignored
+12-03 13:34:54.472   557  1697 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 13:34:54.472   557  1697 E ActivityManager: Unable to freeze binder for 4509: -11
+12-03 13:34:54.472   557  1697 I ActivityManager: Killing 4509:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 13:34:54.527   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 4509
+12-03 13:35:45.734   557   591 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=-1: installPackageLI
+12-03 13:35:45.910   557   614 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: pkg removed
+12-03 13:35:46.334   557   591 I ActivityManager: Force stopping com.bellfamily.bastischool.test appid=10200 user=-1: installPackageLI
+12-03 13:35:46.365   557   591 E ActivityManager: Unable to freeze binder for 4377: -11
+12-03 13:35:46.371   557   591 I ActivityManager: Killing 4377:com.bellfamily.bastischool.test/u0a200 (adj 900): stop com.bellfamily.bastischool.test due to installPackageLI
+12-03 13:35:46.477   557   614 I ActivityManager: Force stopping com.bellfamily.bastischool.test appid=10200 user=0: pkg removed
+12-03 13:35:46.551   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 4377
+12-03 13:35:48.212   557  1697 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 13:35:48.279   557   592 W ActivityManager: Slow operation: 58ms so far, now at startProcess: returned from zygote!
+12-03 13:35:48.279   557   592 W ActivityManager: Slow operation: 59ms so far, now at startProcess: done updating battery stats
+12-03 13:35:48.280   557   592 W ActivityManager: Slow operation: 60ms so far, now at startProcess: building log message
+12-03 13:35:48.280   557   592 I ActivityManager: Start proc 4743:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 13:35:48.280   557   592 W ActivityManager: Slow operation: 60ms so far, now at startProcess: starting to update pids map
+12-03 13:35:48.281   557   592 W ActivityManager: Slow operation: 60ms so far, now at startProcess: done updating pids map
+12-03 13:35:49.403  4743  4757 I TestRunner: run started: 2 tests
+12-03 13:35:49.404  4743  4757 I TestRunner: started: supplementaryFailureCannotReplaceOriginalFailure(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:35:49.998   557   592 I ActivityManager: Start proc 4768:com.bellfamily.bastischool.test/u0a200 for next-top-activity {com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}
+12-03 13:35:50.781  4743  4757 I TestRunner: finished: supplementaryFailureCannotReplaceOriginalFailure(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:35:50.821  4743  4757 I TestRunner: started: missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:35:52.124  4743  4757 I TestRunner: finished: missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:35:52.125  4743  4757 I TestRunner: run finished: 2 tests, 0 failed, 0 ignored
+12-03 13:35:52.253   557  1656 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 13:35:52.253   557  1656 E ActivityManager: Unable to freeze binder for 4743: -11
+12-03 13:35:52.254   557  1656 I ActivityManager: Killing 4743:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 13:35:52.334   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 4743
+12-03 13:38:34.821   557   591 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=-1: installPackageLI
+12-03 13:38:34.917   557   614 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: pkg removed
+12-03 13:38:35.202   557   591 I ActivityManager: Force stopping com.bellfamily.bastischool.test appid=10200 user=-1: installPackageLI
+12-03 13:38:35.244   557   591 E ActivityManager: Unable to freeze binder for 4768: -11
+12-03 13:38:35.245   557   591 I ActivityManager: Killing 4768:com.bellfamily.bastischool.test/u0a200 (adj 900): stop com.bellfamily.bastischool.test due to installPackageLI
+12-03 13:38:35.348   557   614 I ActivityManager: Force stopping com.bellfamily.bastischool.test appid=10200 user=0: pkg removed
+12-03 13:38:35.377   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 4768
+12-03 13:38:36.156   557  1655 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: start instr
+12-03 13:38:36.168   557   592 I ActivityManager: Start proc 5033:com.bellfamily.bastischool/u0a199 for added application com.bellfamily.bastischool
+12-03 13:38:37.187  5033  5047 I TestRunner: run started: 49 tests
+12-03 13:38:37.193  5033  5047 I TestRunner: started: allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=false-font=1](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:42.673   557   592 W ActivityManager: Slow operation: 51ms so far, now at startProcess: returned from zygote!
+12-03 13:38:42.692   557   592 W ActivityManager: Slow operation: 70ms so far, now at startProcess: done updating battery stats
+12-03 13:38:42.692   557   592 W ActivityManager: Slow operation: 70ms so far, now at startProcess: building log message
+12-03 13:38:42.692   557   592 I ActivityManager: Start proc 5109:com.bellfamily.bastischool.test/u0a200 for next-top-activity {com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity}
+12-03 13:38:42.692   557   592 W ActivityManager: Slow operation: 70ms so far, now at startProcess: starting to update pids map
+12-03 13:38:42.692   557   592 W ActivityManager: Slow operation: 70ms so far, now at startProcess: done updating pids map
+12-03 13:38:43.225  5033  5047 I TestRunner: finished: allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=false-font=1](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:43.319  5033  5047 I TestRunner: started: allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=true-font=2](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:43.459   557   584 I ActivityManager: updateOomAdj start time is before than pendingPid added, don't delete it
+12-03 13:38:43.740   557  1340 W ActivityManager: stopServiceToken startId 29 is last, but have 1 remaining args
+12-03 13:38:47.330  5033  5047 I TestRunner: finished: allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=true-font=2](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:47.333  5033  5047 I TestRunner: started: allTwentyChoicesStayReachableUnderReadableBilingualSections[short-de=true-font=1.5](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:52.571  5033  5047 I TestRunner: finished: allTwentyChoicesStayReachableUnderReadableBilingualSections[short-de=true-font=1.5](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:52.578  5033  5047 I TestRunner: started: allTwentyChoicesStayReachableUnderReadableBilingualSections[tablet-de=true-font=2](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:58.014  5033  5047 I TestRunner: finished: allTwentyChoicesStayReachableUnderReadableBilingualSections[tablet-de=true-font=2](com.bellfamily.bastischool.HomeMathsBrowseTest)
+12-03 13:38:58.020  5033  5047 I TestRunner: started: groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en](com.bellfamily.bastischool.HomeMathsNavigationTest)
+12-03 13:38:58.546   557   592 I ActivityManager: Start proc 5269:com.google.android.tts/u0a140 for service {com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}
+12-03 13:39:01.855  5033  5047 I TestRunner: finished: groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en](com.bellfamily.bastischool.HomeMathsNavigationTest)
+12-03 13:39:01.867  5033  5047 I TestRunner: started: groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de](com.bellfamily.bastischool.HomeMathsNavigationTest)
+12-03 13:39:06.104  5033  5047 I TestRunner: finished: groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de](com.bellfamily.bastischool.HomeMathsNavigationTest)
+12-03 13:39:06.127  5033  5047 I TestRunner: started: captureWaitsForDrawAfterSemanticsAlreadyChanged(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:39:07.617  5033  5047 I TestRunner: finished: captureWaitsForDrawAfterSemanticsAlreadyChanged(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:39:07.618  5033  5047 I TestRunner: started: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:39:09.060  5033  5047 I TestRunner: finished: captureWaitsForTransientWindowFocusHandoff(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:39:09.063  5033  5047 I TestRunner: started: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:39:10.929  5033  5047 I TestRunner: finished: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-03 13:39:10.939  5033  5047 I TestRunner: started: supplementaryFailureCannotReplaceOriginalFailure(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:39:11.425  5033  5047 I TestRunner: finished: supplementaryFailureCannotReplaceOriginalFailure(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:39:11.430  5033  5047 I TestRunner: started: missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:39:12.522  5033  5047 I TestRunner: finished: missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(com.bellfamily.bastischool.NativeArtworkDiagnosticsTest)
+12-03 13:39:12.546  5033  5047 I TestRunner: started: cancellationWhileDecodingRejectsTheLatePicture(com.bellfamily.bastischool.ArtworkPublicationTest)
+12-03 13:39:12.620  5033  5047 I TestRunner: finished: cancellationWhileDecodingRejectsTheLatePicture(com.bellfamily.bastischool.ArtworkPublicationTest)
+12-03 13:39:12.621  5033  5047 I TestRunner: started: workerCompletionPublishesOnMainEvenForUnconfinedCaller(com.bellfamily.bastischool.ArtworkPublicationTest)
+12-03 13:39:12.630  5033  5047 I TestRunner: finished: workerCompletionPublishesOnMainEvenForUnconfinedCaller(com.bellfamily.bastischool.ArtworkPublicationTest)
+12-03 13:39:12.631  5033  5047 I TestRunner: started: orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal(com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest)
+12-03 13:39:27.727  5033  5047 I TestRunner: finished: orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal(com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest)
+12-03 13:39:27.737  5033  5047 I TestRunner: started: offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork(com.bellfamily.bastischool.ui.length.LengthOrderingOwnerTest)
+12-03 13:39:28.082  5033  5047 I TestRunner: finished: offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork(com.bellfamily.bastischool.ui.length.LengthOrderingOwnerTest)
+12-03 13:39:28.084  5033  5047 I TestRunner: started: alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress(com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest)
+12-03 13:39:44.649  5033  5047 I TestRunner: finished: alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress(com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest)
+12-03 13:39:44.652  5033  5047 I TestRunner: started: offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork(com.bellfamily.bastischool.ui.length.LengthComparisonOwnerTest)
+12-03 13:39:45.022  5033  5047 I TestRunner: finished: offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork(com.bellfamily.bastischool.ui.length.LengthComparisonOwnerTest)
+12-03 13:39:45.024  5033  5047 I TestRunner: started: bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress(com.bellfamily.bastischool.ui.conservation.ConservationRouteTest)
+12-03 13:39:56.895  5033  5047 I TestRunner: finished: bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress(com.bellfamily.bastischool.ui.conservation.ConservationRouteTest)
+12-03 13:39:56.898  5033  5047 I TestRunner: started: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.conservation.ConservationOwnerTest)
+12-03 13:39:57.282  5033  5047 I TestRunner: finished: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.conservation.ConservationOwnerTest)
+12-03 13:39:57.284  5033  5047 I TestRunner: started: allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds(com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest)
+12-03 13:40:28.352  5033  5047 I TestRunner: finished: allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds(com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest)
+12-03 13:40:28.362  5033  5047 I TestRunner: started: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.numberstories.NumberStoriesOwnerTest)
+12-03 13:40:28.728  5033  5047 I TestRunner: finished: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.numberstories.NumberStoriesOwnerTest)
+12-03 13:40:28.730  5033  5047 I TestRunner: started: allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds(com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest)
+12-03 13:40:50.201  5033  5047 I TestRunner: finished: allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds(com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest)
+12-03 13:40:50.226  5033  5047 I TestRunner: started: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.quantitychange.QuantityChangeOwnerTest)
+12-03 13:40:50.523  5033  5047 I TestRunner: finished: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.quantitychange.QuantityChangeOwnerTest)
+12-03 13:40:50.526  5033  5047 I TestRunner: started: allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds(com.bellfamily.bastischool.ui.patterns.PatternRouteTest)
+12-03 13:41:10.496  5033  5047 I TestRunner: finished: allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds(com.bellfamily.bastischool.ui.patterns.PatternRouteTest)
+12-03 13:41:10.499  5033  5047 I TestRunner: started: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.patterns.PatternOwnerTest)
+12-03 13:41:10.974  5033  5047 I TestRunner: finished: offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently(com.bellfamily.bastischool.ui.patterns.PatternOwnerTest)
+12-03 13:41:10.978  5033  5047 I TestRunner: started: allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons(com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest)
+12-03 13:41:28.536   557  1655 I ActivityManager: updateOomAdj start time is before than pendingPid added, don't delete it
+12-03 13:41:28.596  5033  5047 I TestRunner: finished: allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons(com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest)
+12-03 13:41:28.598  5033  5047 I TestRunner: started: offIsLazyFreshOwnerRestoresSilentlyAndSwitchingWhileLoadingCannotPublishAnotherBoard(com.bellfamily.bastischool.ui.memory.MemoryPairsOwnerTest)
+12-03 13:41:28.946  5033  5047 I TestRunner: finished: offIsLazyFreshOwnerRestoresSilentlyAndSwitchingWhileLoadingCannotPublishAnotherBoard(com.bellfamily.bastischool.ui.memory.MemoryPairsOwnerTest)
+12-03 13:41:28.948  5033  5047 I TestRunner: started: homeSurvivesLaunchRecreationAndBackgroundReturn(com.bellfamily.bastischool.MainActivityStartupTest)
+12-03 13:41:30.076  5033  5047 I TestRunner: finished: homeSurvivesLaunchRecreationAndBackgroundReturn(com.bellfamily.bastischool.MainActivityStartupTest)
+12-03 13:41:30.120  5033  5047 I TestRunner: started: matchingOptionsRecreationReturnsToBothOriginalBrowsePages(com.bellfamily.bastischool.SweepRepairsRouteTest)
+12-03 13:41:31.988  5033  5047 I TestRunner: finished: matchingOptionsRecreationReturnsToBothOriginalBrowsePages(com.bellfamily.bastischool.SweepRepairsRouteTest)
+12-03 13:41:31.999  5033  5047 I TestRunner: started: thumbnailAndStepPicturesDecodeAtBoundedSizeAndMissingArtIsSafe(com.bellfamily.bastischool.SweepRepairsRouteTest)
+12-03 13:41:32.062  5033  5047 I TestRunner: finished: thumbnailAndStepPicturesDecodeAtBoundedSizeAndMissingArtIsSafe(com.bellfamily.bastischool.SweepRepairsRouteTest)
+12-03 13:41:32.076  5033  5047 I TestRunner: started: activityThumbnailsAreVisibleThroughRealBrowsePages(com.bellfamily.bastischool.SweepRepairsRouteTest)
+12-03 13:41:33.525  5033  5047 I TestRunner: finished: activityThumbnailsAreVisibleThroughRealBrowsePages(com.bellfamily.bastischool.SweepRepairsRouteTest)
+12-03 13:41:33.534  5033  5047 I TestRunner: started: quizLessonSettingsRecreationAndCompletionPreserveExactQuestionAndChoices(com.bellfamily.bastischool.ui.verbs.VerbsRouteTest)
+12-03 13:41:37.697  5033  5047 I TestRunner: finished: quizLessonSettingsRecreationAndCompletionPreserveExactQuestionAndChoices(com.bellfamily.bastischool.ui.verbs.VerbsRouteTest)
+12-03 13:41:37.752  5033  5047 I TestRunner: started: bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards(com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest)
+12-03 13:41:45.988  5033  5047 I TestRunner: finished: bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards(com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest)
+12-03 13:41:46.030  5033  5047 I TestRunner: started: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[ENGLISH-1](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:49.297  5033  5047 I TestRunner: finished: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[ENGLISH-1](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:49.301  5033  5047 I TestRunner: started: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-1](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:52.188  5033  5047 I TestRunner: finished: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-1](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:52.190  5033  5047 I TestRunner: started: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-0](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:55.262  5033  5047 I TestRunner: finished: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-0](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:55.266  5033  5047 I TestRunner: started: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-8](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:59.585  5033  5047 I TestRunner: finished: listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-8](com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest)
+12-03 13:41:59.590  5033  5047 I TestRunner: started: editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[en](com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest)
+12-03 13:42:10.407  5033  5047 I TestRunner: finished: editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[en](com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest)
+12-03 13:42:10.416  5033  5047 I TestRunner: started: editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[de](com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest)
+12-03 13:42:18.898  5033  5047 I TestRunner: finished: editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[de](com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest)
+12-03 13:42:18.911  5033  5047 I TestRunner: started: allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache(com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest)
+12-03 13:42:19.246  5033  5047 I TestRunner: finished: allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache(com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest)
+12-03 13:42:19.248  5033  5047 I TestRunner: started: missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals(com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest)
+12-03 13:42:19.349  5033  5047 I TestRunner: finished: missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals(com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest)
+12-03 13:42:19.351  5033  5047 I TestRunner: started: foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice(com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest)
+12-03 13:42:23.716  5033  5047 I TestRunner: finished: foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice(com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest)
+12-03 13:42:23.729  5033  5047 I TestRunner: started: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[ENGLISH-1](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:27.067  5033  5047 I TestRunner: finished: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[ENGLISH-1](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:27.071  5033  5047 I TestRunner: started: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-1](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:30.791  5033  5047 I TestRunner: finished: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-1](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:30.792  5033  5047 I TestRunner: started: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-0](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:35.248  5033  5047 I TestRunner: finished: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-0](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:35.252  5033  5047 I TestRunner: started: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-8](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:39.814  5033  5047 I TestRunner: finished: artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-8](com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest)
+12-03 13:42:39.819  5033  5047 I TestRunner: started: germanGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth(com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest)
+12-03 13:42:40.648  5033  5047 I TestRunner: finished: germanGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth(com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest)
+12-03 13:42:40.658  5033  5047 I TestRunner: started: englishGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth(com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest)
+12-03 13:42:41.445  5033  5047 I TestRunner: finished: englishGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth(com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest)
+12-03 13:42:41.447  5033  5047 I TestRunner: started: individualListenIsSeparateFromImmediateKeyboardAnswerAndNavigationClearsOutline(com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest)
+12-03 13:42:42.565  5033  5047 I TestRunner: finished: individualListenIsSeparateFromImmediateKeyboardAnswerAndNavigationClearsOutline(com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest)
+12-03 13:42:42.572  5033  5047 I TestRunner: run finished: 49 tests, 0 failed, 0 ignored
+12-03 13:42:42.672   557  1296 I ActivityManager: Force stopping com.bellfamily.bastischool appid=10199 user=0: finished inst
+12-03 13:42:42.679   557  1296 E ActivityManager: Unable to freeze binder for 5033: -11
+12-03 13:42:42.680   557  1296 I ActivityManager: Killing 5033:com.bellfamily.bastischool/u0a199 (adj 0): stop com.bellfamily.bastischool due to finished inst
+12-03 13:42:42.797   557   584 W ActivityManager: setHasOverlayUi called on unknown pid: 5033
+12-03 13:42:42.808   557   557 W ActivityManager: pid 557 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-03 13:43:47.743   557  1697 I ActivityManager: Killing 2872:com.android.chrome/u0a138 (adj 965): empty #17

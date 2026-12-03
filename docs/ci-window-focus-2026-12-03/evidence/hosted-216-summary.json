@@ -1,0 +1,154 @@
+{
+  "run": 216,
+  "runId": 47078897437,
+  "head": "ee86a7018854278b3f067831446f2c3815c82103",
+  "url": "https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/47078897437",
+  "suite": {
+    "name": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+    "tests": "49",
+    "failures": "17",
+    "errors": "0",
+    "skipped": "0",
+    "time": "221.374",
+    "timestamp": "2026-12-03T09:51:56",
+    "hostname": "localhost"
+  },
+  "failures": [
+    {
+      "test": {
+        "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=false-font=1]",
+        "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+        "time": "7.588"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.HomeMathsBrowseTest.allTwentyChoicesStayReachableUnderReadableBilingualSections(HomeMathsBrowseTest.kt:62)\n"
+    },
+    {
+      "test": {
+        "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=true-font=2]",
+        "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+        "time": "6.701"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.HomeMathsBrowseTest.allTwentyChoicesStayReachableUnderReadableBilingualSections(HomeMathsBrowseTest.kt:62)\n"
+    },
+    {
+      "test": {
+        "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[short-de=true-font=1.5]",
+        "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+        "time": "7.134"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.HomeMathsBrowseTest.allTwentyChoicesStayReachableUnderReadableBilingualSections(HomeMathsBrowseTest.kt:62)\n"
+    },
+    {
+      "test": {
+        "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[tablet-de=true-font=2]",
+        "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+        "time": "7.069"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.HomeMathsBrowseTest.allTwentyChoicesStayReachableUnderReadableBilingualSections(HomeMathsBrowseTest.kt:62)\n"
+    },
+    {
+      "test": {
+        "name": "groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]",
+        "classname": "com.bellfamily.bastischool.HomeMathsNavigationTest",
+        "time": "7.22"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)\n"
+    },
+    {
+      "test": {
+        "name": "groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]",
+        "classname": "com.bellfamily.bastischool.HomeMathsNavigationTest",
+        "time": "6.305"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)\n"
+    },
+    {
+      "test": {
+        "name": "captureWaitsForDrawAfterSemanticsAlreadyChanged",
+        "classname": "com.bellfamily.bastischool.NativeReviewCaptureTest",
+        "time": "5.46"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)\nat com.bellfamily.bastischool.NativeReviewCaptureTest.captureWaitsForDrawAfterSemanticsAlreadyChanged(NativeReviewCaptureTest.kt:55)\n"
+    },
+    {
+      "test": {
+        "name": "captureWaitsForTransientWindowFocusHandoff",
+        "classname": "com.bellfamily.bastischool.NativeReviewCaptureTest",
+        "time": "5.556"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureTest.captureWaitsForTransientWindowFocusHandoff(NativeReviewCaptureTest.kt:31)\n"
+    },
+    {
+      "test": {
+        "name": "repeatedTransitionsCaptureTheCurrentPixels",
+        "classname": "com.bellfamily.bastischool.NativeReviewCaptureTest",
+        "time": "5.6"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)\nat com.bellfamily.bastischool.NativeReviewCaptureTest.repeatedTransitionsCaptureTheCurrentPixels(NativeReviewCaptureTest.kt:92)\n"
+    },
+    {
+      "test": {
+        "name": "missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout",
+        "classname": "com.bellfamily.bastischool.NativeArtworkDiagnosticsTest",
+        "time": "1.343"
+      },
+      "failure": "java.lang.AssertionError\nat org.junit.Assert.fail(Assert.java:87)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat org.junit.Assert.assertTrue(Assert.java:53)\nat com.bellfamily.bastischool.NativeArtworkDiagnosticsTest.missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout(NativeArtworkDiagnosticsTest.kt:40)\n"
+    },
+    {
+      "test": {
+        "name": "orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal",
+        "classname": "com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest",
+        "time": "11.625"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.ui.length.LengthOrderingCaptureKt.captureLengthOrderingReview(LengthOrderingCapture.kt:33)\nat com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest.orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal$lambda$14$lambda$13$capture(LengthOrderingRouteTest.kt:53)\nat com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest.orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal$lambda$14(LengthOrderingRouteTest.kt:59)\nat com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest.$r8$lambda$7b8XzcbUuD1vDr6Ir2Q_tc4p1MU(Unknown Source:0)\nat com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest$$ExternalSyntheticLambda0.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.length.LengthOrderingRouteTestKt.isolatedLengthOrderingStores(LengthOrderingRouteTest.kt:27)\nat com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest.orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal(LengthOrderingRouteTest.kt:37)\n"
+    },
+    {
+      "test": {
+        "name": "alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress",
+        "classname": "com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest",
+        "time": "11.355"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 10000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.ui.length.LengthComparisonCaptureKt.captureLengthReview(LengthComparisonCapture.kt:33)\nat com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest.alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress$lambda$14$lambda$13$capture(LengthComparisonRouteTest.kt:41)\nat com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest.alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress$lambda$14(LengthComparisonRouteTest.kt:50)\nat com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest.$r8$lambda$IX3r_7tzC-wfFi7tCBZiU1Bv7IU(Unknown Source:0)\nat com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest$$ExternalSyntheticLambda6.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.length.LengthComparisonRouteTestKt.isolatedLengthStores(LengthComparisonRouteTest.kt:23)\nat com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest.alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress(LengthComparisonRouteTest.kt:28)\n"
+    },
+    {
+      "test": {
+        "name": "bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress",
+        "classname": "com.bellfamily.bastischool.ui.conservation.ConservationRouteTest",
+        "time": "6.155"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.ui.conservation.ConservationCaptureKt.captureConservationReview(ConservationCapture.kt:23)\nat com.bellfamily.bastischool.ui.conservation.ConservationRouteTest.bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress$lambda$15$lambda$14$capture(ConservationRouteTest.kt:37)\nat com.bellfamily.bastischool.ui.conservation.ConservationRouteTest.bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress$lambda$15(ConservationRouteTest.kt:42)\nat com.bellfamily.bastischool.ui.conservation.ConservationRouteTest.$r8$lambda$-ZJH8FRwYTqKCBTEiIHBXH8YFkI(Unknown Source:0)\nat com.bellfamily.bastischool.ui.conservation.ConservationRouteTest$$ExternalSyntheticLambda3.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.conservation.ConservationRouteTestKt.isolatedConservationStores(ConservationRouteTest.kt:23)\nat com.bellfamily.bastischool.ui.conservation.ConservationRouteTest.bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress(ConservationRouteTest.kt:28)\n"
+    },
+    {
+      "test": {
+        "name": "allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds",
+        "classname": "com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest",
+        "time": "6.085"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)\nat com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest.allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds$lambda$12(NumberStoriesRouteTest.kt:43)\nat com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest.$r8$lambda$w-SaDERavklMcYzWX_Lqr8eBobw(Unknown Source:0)\nat com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest$$ExternalSyntheticLambda6.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTestKt.isolatedNumberStoriesStores(NumberStoriesRouteTest.kt:24)\nat com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest.allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds(NumberStoriesRouteTest.kt:29)\n"
+    },
+    {
+      "test": {
+        "name": "allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds",
+        "classname": "com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest",
+        "time": "6.306"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)\nat com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest.allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds$lambda$12(QuantityChangeRouteTest.kt:43)\nat com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest.$r8$lambda$ZHRx1GReQ812okPhfZmmdrZiIqM(Unknown Source:0)\nat com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest$$ExternalSyntheticLambda5.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTestKt.isolatedQuantityChangeStores(QuantityChangeRouteTest.kt:24)\nat com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest.allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds(QuantityChangeRouteTest.kt:29)\n"
+    },
+    {
+      "test": {
+        "name": "allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds",
+        "classname": "com.bellfamily.bastischool.ui.patterns.PatternRouteTest",
+        "time": "6.106"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)\nat com.bellfamily.bastischool.ui.patterns.PatternRouteTest.allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds$lambda$16(PatternRouteTest.kt:43)\nat com.bellfamily.bastischool.ui.patterns.PatternRouteTest.$r8$lambda$cdbwhHPYel2sqD2KqZwNtPGgOes(Unknown Source:0)\nat com.bellfamily.bastischool.ui.patterns.PatternRouteTest$$ExternalSyntheticLambda3.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.patterns.PatternRouteTestKt.isolatedPatternStores(PatternRouteTest.kt:24)\nat com.bellfamily.bastischool.ui.patterns.PatternRouteTest.allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds(PatternRouteTest.kt:29)\n"
+    },
+    {
+      "test": {
+        "name": "allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons",
+        "classname": "com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest",
+        "time": "6.166"
+      },
+      "failure": "androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms\nat androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)\nat androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:40)\nat com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview$default(NativeReviewCapture.kt:33)\nat com.bellfamily.bastischool.ui.memory.MemoryReviewCaptureKt.captureMemoryReview(MemoryReviewCapture.kt:6)\nat com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest.allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons$lambda$16(MemoryPairsRouteTest.kt:48)\nat com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest.$r8$lambda$Lzc4dtcBXihMlHVBoI6AnXPdla0(Unknown Source:0)\nat com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest$$ExternalSyntheticLambda1.invoke(D8$$SyntheticClass:0)\nat com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTestKt.isolatedMemoryStores(MemoryPairsRouteTest.kt:26)\nat com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest.allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons(MemoryPairsRouteTest.kt:34)\n"
+    }
+  ]
+}

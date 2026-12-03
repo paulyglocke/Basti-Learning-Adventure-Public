@@ -78,8 +78,11 @@ EN/DE sections on the existing category page, preserving all 20 cards, their rou
 saved rounds and the flat All Activities list. It adds no prerequisites or adaptive
 ranking. Local full JVM 752/752, assemblies/lint, four layout cases, two actual
 navigation/restoration cases and retained Numbers compatibility pass; the full
-configured selection passed 49/49, including the additional focus-handoff guard. Publication/hosted confirmation and
-child/physical acceptance remain separate. Existing historical Compose disposal
+configured selection passed 49/49, including the additional focus-handoff guard.
+Published `ee86a70` then failed hosted run 216: 17 Android window/foreground failures,
+with build/browser green. The [CI readiness follow-up](ci-window-focus-2026-12-03/README.md)
+now takes priority; its own hosted confirmation and child/physical acceptance remain
+separate. Existing historical Compose disposal
 follow-up remains open; it does not become an attributed or fixed crash here.
 
 ## Existing-product refinement priorities

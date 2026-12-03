@@ -1,0 +1,49 @@
+{
+  "baseCommit": "ee86a7018854278b3f067831446f2c3815c82103",
+  "files": [
+    {
+      "path": "app/src/androidTest/java/com/bellfamily/bastischool/NativeArtworkDiagnosticsTest.kt",
+      "sha256": "6a13f772327407f5442ffd8fc3dc703d537ac67c907ed33963e11f35e7ba8b5a"
+    },
+    {
+      "path": "app/src/androidTest/java/com/bellfamily/bastischool/NativeArtworkReadiness.kt",
+      "sha256": "a84f5468bdb491aedda9ff98a7f48c3d0e59bd88819cbc77f4ffad21ba6c042f"
+    },
+    {
+      "path": "app/src/androidTest/java/com/bellfamily/bastischool/NativeReviewCapture.kt",
+      "sha256": "c311f8c2d9917784745e8ed9a6f02d12a23a1303b93a414999c6a4b0d7783e10"
+    },
+    {
+      "path": "app/src/androidTest/java/com/bellfamily/bastischool/NativeReviewCaptureTest.kt",
+      "sha256": "03a51ce4cbbe91e0dbf3c2790be16b4dbefafd85858fc52a3129fcb18bec2b65"
+    },
+    {
+      "path": "scripts/run_android_instrumentation.py",
+      "sha256": "b79082be23b0f9bce6ee8f1c5f4b44ecb24a791c73a5ddbdcc2bc66f5d318512"
+    },
+    {
+      "path": "scripts/test_android_instrumentation.py",
+      "sha256": "57e5d2957dde31d3f595a0aa8e1ba4a5ac3b5bd7a1ac5ec66b1ff04ab54b5510"
+    },
+    {
+      "path": ".github/workflows/build-apk.yml",
+      "sha256": "a88f5600818f1524c8492b6e9e679e0a3f2b3046edcacb33d9f4059e76b2b60d"
+    },
+    {
+      "path": "app/build.gradle",
+      "sha256": "9d4fbfd9de402485962cd3be2afb885a2248b314ec9baf5804d26a632775f6c4"
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "dd0bfa3d6b703feb307acd4930e7bff2ff92d4e9ad9a59beec8d9d5bb585133a"
+    },
+    {
+      "path": "app/src/debug/AndroidManifest.xml",
+      "sha256": "3b117c530ec30860a17fdb8802e3b285b386db643c663cb807f60acedf47ab25"
+    },
+    {
+      "path": "app/src/debug/java/com/bellfamily/bastischool/ui/testing/LayoutTestActivity.kt",
+      "sha256": "1a2f9c4320d29e560ad3e16174b7efafebc235424e6251b9d938f34ff1d15836"
+    }
+  ]
+}

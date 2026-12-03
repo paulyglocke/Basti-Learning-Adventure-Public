@@ -1,0 +1,8 @@
+{
+  "assemblyAndLintPassed": true,
+  "lintCounts": {
+    "Warning": 7,
+    "Information": 2
+  },
+  "productionApkUnchanged": true
+}

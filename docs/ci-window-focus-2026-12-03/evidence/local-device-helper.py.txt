@@ -1,0 +1,124 @@
+from pathlib import Path
+import subprocess,json,sys,hashlib
+root=Path('/Users/paulbell/Basti-Learning-Adventure-Public');ev=root/'docs/ci-window-focus-2026-12-03/evidence'
+adb=['/Users/paulbell/Library/Android/sdk/platform-tools/adb','-s','emulator-5554'];pkg='com.bellfamily.bastischool'
+def shell(s):return subprocess.check_output(adb+['shell',s],text=True,timeout=30)
+def save(n,v):(ev/n).write_text(json.dumps(v,indent=2)+'\n')
+def inventory():return shell("run-as "+pkg+" sh -c 'find no_backup shared_prefs app_webview -type f -exec sha256sum {} \\;'")
+settings=['wm size','wm density','settings get global airplane_mode_on']+['settings get global '+k for k in ['window_animation_scale','transition_animation_scale','animator_duration_scale']]+['settings get system '+k for k in ['accelerometer_rotation','user_rotation']]
+phase=sys.argv[1]
+if phase=='backup':
+ assert shell('getprop sys.boot_completed').strip()=='1'
+ subprocess.run(adb+['shell','am','force-stop',pkg],check=True)
+ shell("run-as "+pkg+" sh -c 'test ! -e cache/ci-focus-20261203-before && mkdir cache/ci-focus-20261203-before && cp -a no_backup shared_prefs app_webview cache/ci-focus-20261203-before/'")
+ original=inventory();(ev/'device-data-before.txt').write_text(original)
+ copied=shell("run-as "+pkg+" sh -c 'cd cache/ci-focus-20261203-before && find no_backup shared_prefs app_webview -type f -exec sha256sum {} \\;'");assert sorted(original.splitlines())==sorted(copied.splitlines())
+ save('device-settings-before.json',{s:shell(s).strip() for s in settings});print('Backup verified',len(original.splitlines()),'files')
+elif phase=='profile':
+ assert (ev/'device-data-before.txt').exists()
+ shell('wm size 1080x1920');shell('wm density 420')
+ for k in ['window_animation_scale','transition_animation_scale','animator_duration_scale']:shell('settings put global '+k+' 0')
+ save('device-settings-ci-profile.json',{s:shell(s).strip() for s in settings});print('Pixel2 dimensions/density and disabled animations applied on owned AVD')
+elif phase in ('selftest','affected','configured','publication','regression','route','layouts','navigation','compatibility','focus','completed'):
+ if phase=='completed': classes=[pkg+'.ui.verbs.VerbsRouteTest',pkg+'.ui.bonds.NumberBondsRouteTest']
+ elif phase=='focus': classes=[pkg+'.NativeReviewCaptureTest#captureWaitsForTransientWindowFocusHandoff']
+ elif phase=='compatibility': classes=[pkg+'.HomeProductionNavigationTest#numbersWebContentAndExactQuestionSurviveOptionsAndRecreation']
+ elif phase=='layouts': classes=[pkg+'.HomeMathsBrowseTest']
+ elif phase=='navigation': classes=[pkg+'.HomeMathsNavigationTest']
+ elif phase=='regression': classes=[pkg+'.NativeReviewCaptureTest']
+ elif phase=='route': classes=[pkg+'.ui.conservation.ConservationRouteTest']
+ elif phase=='publication': classes=[pkg+'.ArtworkPublicationTest']
+ elif phase=='selftest': classes=[pkg+'.NativeArtworkDiagnosticsTest']
+ elif phase=='affected': classes=[pkg+'.ui.conservation.ConservationRouteTest',pkg+'.ui.washhands.WashHandsScreenTest']
+ else:
+  line=next(s.strip() for s in (root/'.github/workflows/build-apk.yml').read_text().splitlines() if s.strip().startswith('--classes='))
+  classes=line.split('=',1)[1].split(',')
+ with (ev/('local-'+phase+'.txt')).open('w') as out:
+  r=subprocess.run(adb+['shell','am','instrument','-w','-r','-e','class',','.join(classes),pkg+'.test/androidx.test.runner.AndroidJUnitRunner'],stdout=out,stderr=subprocess.STDOUT)
+ print('Runner process exit',r.returncode);sys.exit(r.returncode)
+elif phase=='captures':
+ label=sys.argv[2];assert label in ('before','after','final')
+ source='/sdcard/Download/basti-native-verbs-bonds-20261107'
+ names=[line.strip() for line in shell('find '+source+' -maxdepth 1 -type f').splitlines()]
+ names=[name for name in names if (Path(name).name.startswith('maths-') or Path(name).name=='capture-after-focus-handoff.png') and name.endswith('.png') and not Path(name).name.startswith('conservation-layout-')]
+ destination=ev.parent/('captures/'+label);destination.mkdir(parents=True,exist_ok=True)
+ identities=[]
+ cutoff=0
+ for name in names:
+  if int(shell('stat -c %Y '+name).strip())<cutoff:continue
+  expected=shell('sha256sum '+name).split()[0]
+  local=destination/Path(name).name
+  subprocess.run(adb+['pull',name,str(local)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+  actual=hashlib.sha256(local.read_bytes()).hexdigest();assert actual==expected
+  identities.append(dict(file=str(local.relative_to(ev.parent)),devicePath=name,sha256=actual,deviceMtime=shell('stat -c %Y '+name).strip()))
+ save('captures-'+label+'.json',identities);print('Copied and device-hash verified',len(identities),'capture files')
+elif phase=='collect':
+ dest=ev/'first-failure-diagnostics';dest.mkdir(exist_ok=True)
+ subprocess.run(adb+['pull','/sdcard/Android/data/'+pkg+'/files/ci-diagnostics',str(dest)],check=True)
+ print('Collected original JSON/tree/PNG diagnostics')
+elif phase=='lock':
+ shell('input keyevent KEYCODE_SLEEP')
+ shell('input keyevent KEYCODE_WAKEUP')
+ print('Screen slept and woke; keyguard not dismissed')
+elif phase=='observe':
+ label=sys.argv[2]
+ for name,args in [('window',['shell','dumpsys','window']),('power',['shell','dumpsys','power']),('input',['shell','dumpsys','input']),('activities',['shell','dumpsys','activity','activities'])]:
+  (ev/(label+'-'+name+'.txt')).write_bytes(subprocess.check_output(adb+args))
+ (ev/(label+'-display.png')).write_bytes(subprocess.check_output(adb+['exec-out','screencap','-p']))
+ print('Saved device foreground/power/window/input state and display')
+elif phase=='ci':
+ import os
+ line=next(s.strip() for s in (root/'.github/workflows/build-apk.yml').read_text().splitlines() if s.strip().startswith('--classes='))
+ classes=line.split('=',1)[1] if len(sys.argv)<3 else sys.argv[2]
+ env=dict(os.environ);env['PATH']=str(Path(adb[0]).parent)+':'+env['PATH']
+ with (ev/('gradle-'+('full' if len(sys.argv)<3 else 'targeted')+'.log')).open('wb') as out:
+  r=subprocess.run([sys.executable,'scripts/run_android_instrumentation.py','--classes='+classes],cwd=root,env=env,stdout=out,stderr=subprocess.STDOUT)
+ print('CI wrapper exit',r.returncode);sys.exit(r.returncode)
+elif phase=='capture-final':
+ names=['capture-transition-0','capture-transition-7','capture-after-delayed-draw','capture-after-focus-handoff']
+ dest=ev/'final-captures';dest.mkdir(exist_ok=True)
+ rows=[]
+ for name in names:
+  source='/sdcard/Android/data/'+pkg+'/files/'+name+'.png'
+  expected=shell('sha256sum '+source).split()[0]
+  local=dest/(name+'.png')
+  subprocess.run(adb+['pull',source,str(local)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+  assert hashlib.sha256(local.read_bytes()).hexdigest()==expected
+  rows.append(dict(file=str(local.relative_to(ev)),devicePath=source,sha256=expected))
+ save('final-captures.json',rows);print('Copied four genuine final capture files; device hashes verified')
+elif phase=='restore-lock':
+ print(shell('locksettings set-disabled true').strip())
+ actual=shell('locksettings get-disabled').strip();assert actual=='true'
+ save('lockscreen-restoration.json',dict(originalDisabled=True,controlledReproductionDisabled=False,restoredDisabled=True))
+elif phase=='trace':
+ (ev/('trace-'+sys.argv[2]+'.txt')).write_bytes(subprocess.check_output(adb+['logcat','-d','-s','BundledArtworkTrace:I','AndroidRuntime:E'],timeout=30))
+ print('Trace archived')
+elif phase=='diagnose':
+ for name,args in [('local-crash-buffer.txt',['logcat','-b','crash','-d']),('local-test-logcat.txt',['logcat','-d','-s','TestRunner:I','AndroidRuntime:E','ActivityManager:I'])]:
+  (ev/name).write_bytes(subprocess.check_output(adb+args))
+ (ev/'scoped-backups-observation.txt').write_text(shell("run-as "+pkg+" find cache -maxdepth 1 -name '*backup*'"))
+ entries=[]
+ for package,artifact in [(pkg,'app/build/outputs/apk/debug/app-debug.apk'),(pkg+'.test','app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk')]:
+  installed=shell('pm path '+package).strip().removeprefix('package:');h=shell('sha256sum '+installed).split()[0];assert h==hashlib.sha256((root/artifact).read_bytes()).hexdigest()
+  entries.append(dict(package=package,artifact=artifact,sha256=h,installedPath=installed))
+ save('local-installed-identities.json',entries);print('Archived available crash/test logs, backup observation and installed identities')
+elif phase=='cleanup':
+ subprocess.run(adb+['shell','am','force-stop',pkg],check=True)
+ shell("run-as "+pkg+" sh -c 'test -d cache/ci-focus-20261203-before/no_backup && test ! -e cache/ci-focus-20261203-generated && mkdir cache/ci-focus-20261203-generated && mv no_backup shared_prefs app_webview cache/ci-focus-20261203-generated/ && mv cache/ci-focus-20261203-before/no_backup cache/ci-focus-20261203-before/shared_prefs cache/ci-focus-20261203-before/app_webview .'")
+ after=inventory();(ev/'device-data-restored.txt').write_text(after);assert sorted(after.splitlines())==sorted((ev/'device-data-before.txt').read_text().splitlines())
+ shell('wm size reset');shell('wm density reset')
+ before=json.loads((ev/'device-settings-before.json').read_text())
+ for s,v in before.items():
+  if not s.startswith('settings get '):continue
+  p=s.split();shell('settings '+('delete' if v=='null' else 'put')+' '+p[2]+' '+p[3]+('' if v=='null' else ' '+v))
+ current={s:shell(s).strip() for s in settings};assert current==before;save('device-settings-after.json',current)
+ config=Path('/Users/paulbell/.android/avd/Medium_Phone_API_35.avd/config.ini');h=hashlib.sha256(config.read_bytes()).hexdigest();assert h=='c4ab33993685273776e9286aee0b948e48192f5ab61046d564447d7a12e7034c'
+ save('device-restoration.json',dict(fileCount=len(after.splitlines()),allOriginalPathsAndBytesMatch=True,settingsMatch=True,mediumPhoneConfigSha256=h,generatedRetained='cache/ci-focus-20261203-generated'))
+ print('Original data, settings and Medium Phone config verified')
+elif phase=='close':
+ print(subprocess.check_output(adb+['emu','kill'],text=True))
+elif phase=='finish':
+ ps=subprocess.check_output(['ps','-axo','pid,command'],text=True);assert not any('/emulator/qemu/' in s and 'Basti_Pattern_20261111' in s for s in ps.splitlines())
+ devices=subprocess.check_output([adb[0],'devices'],text=True);assert 'emulator-5554' not in devices
+ save('device-cleanup.json',dict(ownedAvd='Basti_Pattern_20261111',gracefulShutdown=True,processAbsent=True,ownedSerialAbsent=True,otherAttachedDeviceCount=len([s for s in devices.splitlines()[1:] if s.strip()]),stableDeviceDataTouched=False));print('Owned process/device absent')
+else:raise ValueError(phase)

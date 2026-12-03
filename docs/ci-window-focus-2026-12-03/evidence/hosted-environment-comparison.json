@@ -1,0 +1,28 @@
+[
+  {
+    "run": 215,
+    "observations": [
+      "2026-12-01T12:23:29.0824021Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md",
+      "2026-12-01T12:24:45.0197147Z INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)",
+      "2026-12-01T12:24:46.9716915Z INFO         | Setting display: 0 configuration to: 1080x1920, dpi: 420x420 ",
+      "2026-12-01T12:25:17.4148466Z Emulator booted.",
+      "2026-12-01T12:25:17.4188327Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell input keyevent 82",
+      "2026-12-01T12:25:22.2766038Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global window_animation_scale 0.0",
+      "2026-12-01T12:25:22.4616590Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global transition_animation_scale 0.0",
+      "2026-12-01T12:25:22.4956960Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global animator_duration_scale 0.0"
+    ]
+  },
+  {
+    "run": 216,
+    "observations": [
+      "2026-12-03T09:43:49.1984431Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md",
+      "2026-12-03T09:45:15.4791427Z INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)",
+      "2026-12-03T09:45:17.1404221Z INFO         | Setting display: 0 configuration to: 1080x1920, dpi: 420x420 ",
+      "2026-12-03T09:45:43.8494694Z Emulator booted.",
+      "2026-12-03T09:45:43.8513183Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell input keyevent 82",
+      "2026-12-03T09:45:49.9762981Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global window_animation_scale 0.0",
+      "2026-12-03T09:45:50.0284976Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global transition_animation_scale 0.0",
+      "2026-12-03T09:45:50.0846586Z [command]/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put global animator_duration_scale 0.0"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+.Expected only emulator-5554 ready; refusing connected-device tests: [['emulator-5554', 'device'], ['physical-phone', 'device']]
+.Supplementary Android diagnostics unavailable: Command 'adb' timed out after 15 seconds
+...Emulator UI preparation failed: Emulator preparation failed: ['input', 'keyevent', 'KEYCODE_WAKEUP']:  wake failed
+Supplementary window observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary power observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary input observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary activities observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary display.png observation unavailable: Command 'adb' timed out after 15 seconds
+.Expected only emulator-5554 ready; refusing connected-device tests: []
+Expected only emulator-5554 ready; refusing connected-device tests: [['emulator-5554', 'offline']]
+.Expected only physical-phone ready; refusing connected-device tests: [['physical-phone', 'device']]
+..Emulator UI preparation failed: cannot save diagnostics
+Supplementary window observation unavailable: unsupported operand type(s) for /: 'Mock' and 'str'
+Supplementary power observation unavailable: 
+Supplementary input observation unavailable: 
+Supplementary activities observation unavailable: 
+Supplementary display.png observation unavailable: 
+...............................................
+----------------------------------------------------------------------
+Ran 56 tests in 14.506s
+
+OK

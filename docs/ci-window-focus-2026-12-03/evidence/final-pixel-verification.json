@@ -1,0 +1,74 @@
+[
+  {
+    "file": "final-captures/capture-transition-0.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "centerRgb": [
+      255,
+      0,
+      0
+    ],
+    "expectedRgb": [
+      255,
+      0,
+      0
+    ],
+    "passes": true
+  },
+  {
+    "file": "final-captures/capture-transition-7.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "centerRgb": [
+      255,
+      0,
+      255
+    ],
+    "expectedRgb": [
+      255,
+      0,
+      255
+    ],
+    "passes": true
+  },
+  {
+    "file": "final-captures/capture-after-delayed-draw.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "centerRgb": [
+      0,
+      255,
+      0
+    ],
+    "expectedRgb": [
+      0,
+      255,
+      0
+    ],
+    "passes": true
+  },
+  {
+    "file": "final-captures/capture-after-focus-handoff.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "centerRgb": [
+      0,
+      0,
+      255
+    ],
+    "expectedRgb": [
+      0,
+      0,
+      255
+    ],
+    "passes": true
+  }
+]

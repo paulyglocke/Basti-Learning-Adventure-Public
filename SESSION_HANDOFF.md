@@ -1,5 +1,54 @@
 # Session handoff — 2026-12-03
 
+## CI readiness follow-up to run 216
+
+Owner requested rechecking a suspected failure, then “Fix the failures”. Base is
+clean published main `ee86a7018854278b3f067831446f2c3815c82103`. No agents. Owner
+requested committing and pushing this validated follow-up on 2026-12-03.
+[Review and evidence](docs/ci-window-focus-2026-12-03/README.md).
+Run 216 passed build/browser but Android was 32/49, 17 failures: 13 shared focused
+window waits, initial focus test, diagnostic fixture focus and two length active-root
+waits. Original hosted ZIP and all 17 exceptions retained. Runs 215/216 used the
+same emulator 37.3.10; no dependency downgrade is justified by that comparison.
+
+Controlled swipe lock on the owned AVD reproduces the exact initial focus timeout.
+New Python preflight wakes/dismisses keyguard and verifies Awake + unlocked before
+Gradle; the unchanged installed focus case then passes. The original hosted device's
+window/power state was lost, so keyguard is a reproduced explanation, not a proven
+observation of run 216. No Maths learning/runtime defect is attributed.
+
+UTP log proves app/test uninstall happens before the old wrapper's diagnostic pull;
+the logged report directory was consequently missing. Wrapper now passes invocation-
+scoped leaveApksInstalledAfterRun=true, retains Gradle's result, and collects optional
+window/power/input/Activity/display state. Exact CI/Gradle diagnostics selection passes
+2/2 and pulls 33 accumulated files. Physical/missing/offline/additional device guards
+remain; only explicit emulator serials accepted. Full Python suite passes 57/57 in
+a temporary environment with the repository's pinned authoring dependencies.
+
+An initial unchanged local capture run returned 2/3: blank white saved pixels on one
+transition. Original log/PNG retained; initial inherited installed-test APK identity
+was not re-collected. Shared capture adds active-package readiness to the same
+focused-window predicate and records window wait failures before teardown. Both fixture
+self-tests now await that healthy window. No capture timeout extension, retries,
+fallbacks, skips or removed learning assertions. New capture 3/3 and diagnostics2/2
+pass directly, overlapping the full selection. Baseline/unsuccessful lock-disabled
+reproduction, controlled failure and preflight-only pass remain distinguished.
+
+Final exact wrapper/Gradle selection **49/49**, 245.833s, zero failures/errors/skips;
+all 17 formerly failing cases pass. Full wrapper log/UTP XML/per-test logs and
+diagnostic/state ZIP retained; 36 accumulated diagnostic files pulled. Final
+assemblies/lint pass (0 errors, 7 warnings, 2 information). Four genuine final
+PNGs device-hash verified; saved center colors match red/magenta/green/blue.
+Installed/built APK hashes match, production APK unchanged from `ee86a70`'s locally
+verified build. Original 88 paths/bytes, settings and disabled-lockscreen state
+restored; generated dirs retained in cache/ci-focus-20261203-generated. Stable
+Medium Phone config hash unchanged. Artifact/source identities and restoration are
+recorded in this follow-up's final validation evidence. Owned emulator gracefully
+closed; process and serial absence verified. No active validation remains. Historical sections below
+retain their original scope; hosted confirmation of this correction remains pending.
+Resume first-use/Options/large-text refinements after its hosted result is confirmed.
+Historical Compose disposal and physical/child/assistive/audible acceptance remain open.
+
 ## Maths browse sections (local verification complete)
 
 Owner requested “next job” after publishing screenshot checkpoint `69cbe3e`.

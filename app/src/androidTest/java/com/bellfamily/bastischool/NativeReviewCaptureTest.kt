@@ -28,7 +28,7 @@ class NativeReviewCaptureTest {
 
     @Test fun captureWaitsForTransientWindowFocusHandoff() {
         compose.setContent { Box(Modifier.fillMaxSize().background(Color.Blue)) }
-        compose.waitUntil(5_000) { compose.activity.window.decorView.hasWindowFocus() }
+        awaitNativeReviewWindow("focus-handoff-fixture",compose)
         lateinit var dialog:Dialog
         compose.runOnUiThread {
             dialog=Dialog(compose.activity).apply {

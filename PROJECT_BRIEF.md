@@ -118,6 +118,13 @@ building/changing groups, operations/stories and patterns/length. These are brow
 hints, not new skills or prerequisites. Card labels, destinations, journals and the
 flat All Activities list remain intact. [Review and acceptance](docs/home-maths-2026-12-01/README.md).
 
+Published `ee86a70` failed hosted run 216 with 17 Android window/foreground failures;
+build and browser passed. The [CI readiness follow-up](docs/ci-window-focus-2026-12-03/README.md)
+adds explicit emulator wake/unlock verification and retains diagnostics through
+Gradle cleanup. A controlled swipe lock reproduces the focus timeout; the original
+hosted foreground state was not retained, so its exact cause is still qualified.
+Hosted confirmation of the correction remains pending.
+
 ## 7. Number learning
 
 ### Parent-selectable number ceiling

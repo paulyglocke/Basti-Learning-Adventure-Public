@@ -8,6 +8,27 @@ This document defines verification and feature completion gates. [NATIVE_ARCHITE
 
 ## Current consolidation status — 2026-12-03
 
+Published `ee86a70` failed [hosted run 216](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/47078897437):
+Android 32/49 passed, 17 failed (13 shared focused-window waits, initial focus,
+diagnostic fixture focus and two active-root waits); build/browser passed.
+The [CI readiness follow-up](docs/ci-window-focus-2026-12-03/README.md) preserves the
+original ZIP. A controlled swipe lock reproduces the initial five-second timeout;
+the new explicit wake/unlock preflight clears it and the unchanged case passes.
+The original hosted obstruction was not retained, so its exact cause is qualified.
+UTP uninstall-before-pull is established in its log; the wrapper now retains APKs
+through collection and records window/power/input/Activity/display observations.
+Capture retains focus/frame/pixel checks, adds active-package readiness and reports
+window timeouts before teardown. Its own hosted confirmation remains pending.
+
+Correction verification: exact wrapper/Gradle selection **49/49**, 245.833s, zero
+failures/errors/skips; all 17 formerly failing cases included. Full Python57/57,
+final assemblies/lint pass (0 errors, 7 existing warnings, 2 information); installed
+APK hashes match, runtime APK unchanged. Four saved capture colors pass actual-pixel
+checks. Original 88 app file paths/bytes and settings/lockscreen state restored,
+generated data retained, stable Medium Phone config unchanged, owned emulator closed
+and process/serial absence verified. These are local
+API35 arm64/Play emulator results; hosted API35 x86_64/google_apis is still pending.
+
 [Hosted run 215](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/46645638042)
 passed for `69cbe3e`: build, Android instrumentation and browser jobs; distribution
 skipped. This confirms the published [capture correction](docs/review-capture-2026-11-30/README.md).
@@ -38,8 +59,9 @@ recreation, while old pixel offsets may land on a different card after regroupin
 Twenty-one final genuine PNGs are device-hash verified; nine visually reviewed.
 Component fixture hosts omit production insets and existing 2× card-word wrapping
 still needs separate polish. Original 88 file paths/bytes/settings were restored,
-generated data retained, owned emulator closed. The Maths candidate needs its own
-hosted result after publication. No new browser
+generated data retained, owned emulator closed. That Maths candidate was subsequently
+published as `ee86a70`; its failed hosted run 216 and correction are recorded above.
+No new browser
 suite, full all-Home route matrix, physical/child/TalkBack/switch or audible offline
 voice result is claimed. [Current inventory](docs/ACTIVITY_ACCEPTANCE.md) and
 [device batch](docs/DEVICE_ACCEPTANCE_BATCH.md) retain those acceptance distinctions.

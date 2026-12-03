@@ -1,0 +1,22 @@
+[
+  {
+    "file": "final-captures/capture-transition-0.png",
+    "devicePath": "/sdcard/Android/data/com.bellfamily.bastischool/files/capture-transition-0.png",
+    "sha256": "5a7f1fd2db5714f9ffb2b04acebf9cfbde23e779a11e4f2ac6278d4e4c3de4a7"
+  },
+  {
+    "file": "final-captures/capture-transition-7.png",
+    "devicePath": "/sdcard/Android/data/com.bellfamily.bastischool/files/capture-transition-7.png",
+    "sha256": "c913a52375ea19f82e060e9b2beef1058bb0a2c1085bf3e9ea322f998b224dae"
+  },
+  {
+    "file": "final-captures/capture-after-delayed-draw.png",
+    "devicePath": "/sdcard/Android/data/com.bellfamily.bastischool/files/capture-after-delayed-draw.png",
+    "sha256": "4ebd18b5b7c1580d24cc017b717c94bb638c3c4a358efa4836c047b060ac92c7"
+  },
+  {
+    "file": "final-captures/capture-after-focus-handoff.png",
+    "devicePath": "/sdcard/Android/data/com.bellfamily.bastischool/files/capture-after-focus-handoff.png",
+    "sha256": "2311df5d58ff1429673ebb218e17a32974bc889d9f393e5f638489407eb38110"
+  }
+]

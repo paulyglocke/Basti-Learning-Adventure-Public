@@ -54,7 +54,7 @@ internal fun nativeDiagnosticsDirectory(): File = File(
     checkNotNull(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null)),
     "ci-diagnostics")
 
-private fun recordArtworkFailure(phase: String, tag: String, expected: Int, exact: Boolean,
+internal fun recordArtworkFailure(phase: String, tag: String, expected: Int, exact: Boolean,
     actual: Int, timeout: Long, tree: String, failure: Throwable) {
     val instrumentation = InstrumentationRegistry.getInstrumentation()
     val directory = nativeDiagnosticsDirectory().apply { check(isDirectory || mkdirs()) }

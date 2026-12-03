@@ -10,8 +10,11 @@ Follow [the approved consolidation plan](docs/CONSOLIDATION_PLAN.md). The publis
 reliability/screenshot checkpoints passed hosted run 215 at `69cbe3e`; the inventory
 and owner-managed device-review batch are prepared. Checkpoint 2 now refines the
 daily experience, starting with [Maths browsing clarity](docs/home-maths-2026-12-01/README.md).
-Local JVM 752/752 and configured Android 49/49 pass; hosted confirmation of this
-Maths candidate and child/physical acceptance remain separate.
+Local JVM 752/752 and configured Android 49/49 passed, but published `ee86a70`
+failed hosted run 216 with 17 Android window/foreground failures. The
+[CI readiness correction](docs/ci-window-focus-2026-12-03/README.md) takes priority
+over further refinement; its own hosted confirmation and child/physical acceptance
+remain separate.
 Next refinements cover first-use instructions/optional models, Options presentation
 and recovery. Later checkpoints improve maintainability and introduce a small
 curated Today’s Adventure using existing content.
@@ -68,7 +71,7 @@ Already implemented and not active implementation backlog unless a regression is
 
 ## P1 — shared native experience
 
-- CI includes explicit Android-test assembly/compilation, catalogue drift checks, startup, sweep navigation, Vocabulary/Prepositions/Wash Hands and the new native verb/number-bond production routes. Hosted build/Android/browser passed run 215 at `69cbe3e`, including the screenshot correction; see [current evidence](docs/home-maths-2026-12-01/README.md). The Maths browsing refinement needs its own hosted result after publication. Wider automated and physical S24/Fire acceptance remain tracked separately in the QA ledger.
+- CI includes explicit Android-test assembly/compilation, catalogue drift checks, startup, sweep navigation, Vocabulary/Prepositions/Wash Hands and the new native verb/number-bond production routes. Run 215 passed at `69cbe3e`; run 216 at `ee86a70` failed Android window/foreground checks while build/browser passed. Verify the [readiness correction](docs/ci-window-focus-2026-12-03/README.md) on its own hosted revision before continuing refinement. Wider automated and physical S24/Fire acceptance remain tracked separately in the QA ledger.
 
 - Lightweight shared visual-system baseline (initial rollout 2026-10-04; also reused by the native Maths activities):
   - primary, secondary/replay/help and navigation actions: shared NativeActionButton

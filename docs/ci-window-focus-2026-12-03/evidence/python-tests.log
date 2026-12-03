@@ -1,0 +1,37 @@
+.Expected only emulator-5554 ready; refusing connected-device tests: [['emulator-5554', 'device'], ['physical-phone', 'device']]
+.Supplementary Android diagnostics unavailable: Command 'adb' timed out after 15 seconds
+...Emulator UI preparation failed: Emulator preparation failed: ['input', 'keyevent', 'KEYCODE_WAKEUP']:  wake failed
+Supplementary window observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary power observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary input observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary activities observation unavailable: Command 'adb' timed out after 15 seconds
+Supplementary display.png observation unavailable: Command 'adb' timed out after 15 seconds
+.Expected only emulator-5554 ready; refusing connected-device tests: []
+Expected only emulator-5554 ready; refusing connected-device tests: [['emulator-5554', 'offline']]
+.Expected only physical-phone ready; refusing connected-device tests: [['physical-phone', 'device']]
+..Emulator UI preparation failed: cannot save diagnostics
+Supplementary window observation unavailable: unsupported operand type(s) for /: 'Mock' and 'str'
+Supplementary power observation unavailable: 
+Supplementary input observation unavailable: 
+Supplementary activities observation unavailable: 
+Supplementary display.png observation unavailable: 
+..E.....................................
+======================================================================
+ERROR: test_asset_hygiene (unittest.loader._FailedTest.test_asset_hygiene)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_asset_hygiene
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 426, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/unittest/loader.py", line 367, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/scripts/test_asset_hygiene.py", line 9, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'
+
+
+----------------------------------------------------------------------
+Ran 49 tests in 6.653s
+
+FAILED (errors=1)

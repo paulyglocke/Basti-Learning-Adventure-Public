@@ -37,8 +37,12 @@ The current [Maths browsing refinement](docs/home-maths-2026-12-01/README.md) gr
 all 20 existing Maths activities into four bilingual illustrated sections. All
 Activities, activity identities and saved rounds retain their existing contracts.
 JVM 752/752, builds/lint, four layouts, two navigation cases and the retained Numbers
-check pass locally; the complete configured Android selection passes 49/49. This change
-needs its own hosted result after publication. Physical acceptance remains separate.
+check pass locally; the complete configured Android selection passed 49/49 locally.
+Published `ee86a70` then failed [hosted run 216](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/47078897437)
+with 17 Android window/foreground failures; build and browser passed. The
+[CI readiness follow-up](docs/ci-window-focus-2026-12-03/README.md) records the
+controlled lockscreen reproduction, explicit wake/unlock gate and retained
+diagnostics. Its hosted result is still pending. Physical acceptance remains separate.
 
 The owner-approved [consolidation plan](docs/CONSOLIDATION_PLAN.md) prioritizes a
 trusted baseline, refinement of existing experiences, maintainability and then a

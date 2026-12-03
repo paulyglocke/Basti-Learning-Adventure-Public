@@ -22,6 +22,7 @@ class NativeArtworkDiagnosticsTest {
         compose.setContent {
             Box(Modifier.fillMaxSize()) { Text("Diagnostic fixture", Modifier.testTag("diagnostic-present")) }
         }
+        awaitNativeReviewWindow("diagnostics-fixture",compose)
         val directory = nativeDiagnosticsDirectory()
         val before = directory.listFiles().orEmpty().map { it.name }.toSet()
         try {

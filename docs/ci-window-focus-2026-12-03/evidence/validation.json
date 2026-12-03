@@ -1,0 +1,23 @@
+{
+  "baseCommit": "ee86a7018854278b3f067831446f2c3815c82103",
+  "android": {
+    "tests": 49,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 245.833,
+    "runner": "Exact CI wrapper and connectedDebugAndroidTest; local owned API35 arm64"
+  },
+  "python": {
+    "tests": 57,
+    "failures": 0,
+    "errors": 0
+  },
+  "assembliesAndLintPassed": true,
+  "productionApkUnchanged": true,
+  "originalFileCountRestored": 88,
+  "emulatorClosed": true,
+  "hostedConfirmation": "Pending publication; original run 216 remains failed",
+  "committed": false,
+  "pushed": false
+}

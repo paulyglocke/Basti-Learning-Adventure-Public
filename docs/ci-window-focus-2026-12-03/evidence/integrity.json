@@ -1,0 +1,262 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "Review root; manifest excludes itself",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "8f4d3ecf11397f9dea6206435dee603648795e8fb8969dd0c7a1aa5c980fbabd"
+    },
+    {
+      "path": "evidence/build-final.log",
+      "sha256": "18fe46b4f6f00872c217c93aa241e51e8d21a1b183d5e7907c0f28585a30a859"
+    },
+    {
+      "path": "evidence/build-validation.json",
+      "sha256": "a15e624c2305a8d6290d81ee816dfca9d1e739ee04c48865c762303b6ffc631d"
+    },
+    {
+      "path": "evidence/build1.log",
+      "sha256": "bcdd2047f1bf54059f34953a86e296854d1811f1c3d63fb6ded6625eb07cc124"
+    },
+    {
+      "path": "evidence/build2.log",
+      "sha256": "4cbe17cc7f80c12fd083d79c8e6a0932dd11f5103bdc520eb054308a518c27fa"
+    },
+    {
+      "path": "evidence/built-apks.json",
+      "sha256": "7787bcb96c7f28fc0495f30cc6962ddd54757bf227bf9a93337d9fe49140ca90"
+    },
+    {
+      "path": "evidence/capture-transition-0-before.png",
+      "sha256": "dab696f1d941bb441f8f59c48e21c3301c6ff94e36d66145988b87fdf2f9787e"
+    },
+    {
+      "path": "evidence/device-cleanup.json",
+      "sha256": "a52d04b563c7b705c42e8bc300d437c61fff177424c2c3fc2d68e8c50cc7e405"
+    },
+    {
+      "path": "evidence/device-data-before.txt",
+      "sha256": "f560cf4cbb1847c15b673db19d54bf0f5a20ed9fe91ffcd624d36ab94d9c3162"
+    },
+    {
+      "path": "evidence/device-data-restored.txt",
+      "sha256": "f560cf4cbb1847c15b673db19d54bf0f5a20ed9fe91ffcd624d36ab94d9c3162"
+    },
+    {
+      "path": "evidence/device-restoration.json",
+      "sha256": "54596f224f1789cc2bd20b71470c5f4821d18588066331a05d1167899d88117e"
+    },
+    {
+      "path": "evidence/device-settings-after.json",
+      "sha256": "25440fd1827352f0c9c79d892c392b2213abf79fb107ae4f0326280a98ce7aa8"
+    },
+    {
+      "path": "evidence/device-settings-before.json",
+      "sha256": "25440fd1827352f0c9c79d892c392b2213abf79fb107ae4f0326280a98ce7aa8"
+    },
+    {
+      "path": "evidence/device-settings-ci-profile.json",
+      "sha256": "533189edbb38bbfa60b7f713e687e5bfd54c64d17b7427f70b1ca85873514f7b"
+    },
+    {
+      "path": "evidence/final-captures/capture-after-delayed-draw.png",
+      "sha256": "4ebd18b5b7c1580d24cc017b717c94bb638c3c4a358efa4836c047b060ac92c7"
+    },
+    {
+      "path": "evidence/final-captures/capture-after-focus-handoff.png",
+      "sha256": "2311df5d58ff1429673ebb218e17a32974bc889d9f393e5f638489407eb38110"
+    },
+    {
+      "path": "evidence/final-captures/capture-transition-0.png",
+      "sha256": "5a7f1fd2db5714f9ffb2b04acebf9cfbde23e779a11e4f2ac6278d4e4c3de4a7"
+    },
+    {
+      "path": "evidence/final-captures/capture-transition-7.png",
+      "sha256": "c913a52375ea19f82e060e9b2beef1058bb0a2c1085bf3e9ea322f998b224dae"
+    },
+    {
+      "path": "evidence/final-captures.json",
+      "sha256": "ad8867e67674a60d3d6037eeccdcb6d6ba9590d96d13e2b60f2ec7e9b7ad2ed1"
+    },
+    {
+      "path": "evidence/final-pixel-verification.json",
+      "sha256": "0433ce517eb48bdfeb6baa8eead77c5248788e739d815cc635c51d2112371223"
+    },
+    {
+      "path": "evidence/full-ci-diagnostics.zip",
+      "sha256": "b3a6ec41950d1a19f385fd78c2ca6a7ea0abb42af1144530bb13e571ab9a7d44"
+    },
+    {
+      "path": "evidence/full-gradle-results.zip",
+      "sha256": "32b603feaf22a644812a5448adaa4f70dde4ed641433a3da39bde60219e0705e"
+    },
+    {
+      "path": "evidence/full-gradle-summary.json",
+      "sha256": "ad11948b7d4aa46d89e629a18123f8f36932de9546dd90f06b402fc542104c78"
+    },
+    {
+      "path": "evidence/full-in-progress-results.zip",
+      "sha256": "31a36a8c8771f55782ffeebef1658e65c8607a2d9b89f4469e052757918b5d1e"
+    },
+    {
+      "path": "evidence/gradle-full.log",
+      "sha256": "55ce0c44f37072f4d2004dd890e3e0391909db9d846f8b23f228294ca28a3588"
+    },
+    {
+      "path": "evidence/gradle-targeted.log",
+      "sha256": "d1d2fe3e5e286149ef0fa21378296313e66fc23af593024273f75904d7a01ce0"
+    },
+    {
+      "path": "evidence/hosted-216-android-reports.zip",
+      "sha256": "8101f2b0b1855a5a0bb0b06adb95b72c306388d4545c87f22f08d6b30d3babdf"
+    },
+    {
+      "path": "evidence/hosted-216-summary.json",
+      "sha256": "ce07265b0a2308012448278aa33024198acd34f89cd368da253256ce38aa550b"
+    },
+    {
+      "path": "evidence/hosted-environment-comparison.json",
+      "sha256": "941649875ac2f1d7a0383038329195ffc90d4a3fed8203785981e71229970327"
+    },
+    {
+      "path": "evidence/lint.xml",
+      "sha256": "6f954a624fcbab0ec7e0aa476eb68e37ef2873ad7204f83cf23f14db5702ca0f"
+    },
+    {
+      "path": "evidence/local-crash-buffer.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence/local-device-helper.py.txt",
+      "sha256": "790144fd5ce242b227b0b57587c6f64856a16caedf6e731a2b9ad3fb6770aad7"
+    },
+    {
+      "path": "evidence/local-focus-lock-disabled.txt",
+      "sha256": "3387a59e2059d7f00983b068d713bba944fbf398d9c1eb8463fe788ac1f16704"
+    },
+    {
+      "path": "evidence/local-focus-preflight-only.json",
+      "sha256": "31db2e9392cb414a35208a85ce356dc647226a80b3b6746f685fcd9deeff4b5c"
+    },
+    {
+      "path": "evidence/local-focus-preflight-only.txt",
+      "sha256": "3a687ca66f4df9e55456f9862716304e649a85779ada2657b77439b334deef43"
+    },
+    {
+      "path": "evidence/local-focus-swipe-lock-before.txt",
+      "sha256": "ba9a4b42a4921f2e6038918090e96e273a9f1a13f52e098d9f58e091fa39fac2"
+    },
+    {
+      "path": "evidence/local-installed-identities.json",
+      "sha256": "29cd99fac8687798790d83b94da26b53e601d875739699cc7b643f0aaccaa0ef"
+    },
+    {
+      "path": "evidence/local-regression-before.txt",
+      "sha256": "8dfa2fc6230e5cc838bd67d9d598f38213ef5e4df7a1fca4fa6b395e43a6f923"
+    },
+    {
+      "path": "evidence/local-regression.json",
+      "sha256": "e7459dc5ddb5c74684d3121ea7d63a7a06df0f909166c87663a9d4b4507c176d"
+    },
+    {
+      "path": "evidence/local-regression.txt",
+      "sha256": "39516a1566402ee619d669084dfde9827571d3944c7348812655eca73458204c"
+    },
+    {
+      "path": "evidence/local-selftest.json",
+      "sha256": "6e51ede359617afe7915c875712fa68eeed4323d4a37d415dfd14a6c1fca5953"
+    },
+    {
+      "path": "evidence/local-selftest.txt",
+      "sha256": "a1c8ca6f7308c31cf6513a928d018698e745dd15eaea3a43ae1e88f4ab2f1b90"
+    },
+    {
+      "path": "evidence/local-test-logcat.txt",
+      "sha256": "2406937cddb0da4c75a6d94a12aeb2ee3696122591568fa1411dc6bbdaa529eb"
+    },
+    {
+      "path": "evidence/locked-activities.txt",
+      "sha256": "3771abaa9464ad51d9d5266af7b7f157a04f038e175732508b04eca7c09b5b48"
+    },
+    {
+      "path": "evidence/locked-display.png",
+      "sha256": "4aa1cbd793a5940c9cbf9af3f66ca4d3e2aa70641f97c741f857b9e21360a6a7"
+    },
+    {
+      "path": "evidence/locked-input.txt",
+      "sha256": "6d8e9ec3f0a2ff801c9972033789ca2c12087e65959ce12d774f15d1ae75a8f9"
+    },
+    {
+      "path": "evidence/locked-power.txt",
+      "sha256": "912236c14424ee8f74fe3b9d98a4b614f15f4ba193117ec19935ff557ae0b663"
+    },
+    {
+      "path": "evidence/locked-window.txt",
+      "sha256": "d80765db16a3836fefd13b5ccd75e3d46679b4b0d17e04abe236d75920fd7326"
+    },
+    {
+      "path": "evidence/lockscreen-restoration.json",
+      "sha256": "5e79353f0da5919e05aeba3410f9a1c9453bb96bd47d9e81ed6fca4c45af2142"
+    },
+    {
+      "path": "evidence/python-tests-before-final-exit-guard.log",
+      "sha256": "3d1d0be5096e2b93052f1a7bf420fc39303afc16e363c1e1a3b8739566700f5e"
+    },
+    {
+      "path": "evidence/python-tests-final.log",
+      "sha256": "11ee5dc954d954f0371a121f9f9fc6225e9f66912111f651f7aa27f66fada7e1"
+    },
+    {
+      "path": "evidence/python-tests.log",
+      "sha256": "95c14e862874f2c120f2001fbbbbf61d6299f49720e0794a932585a0a8ac87f5"
+    },
+    {
+      "path": "evidence/scoped-backups-observation.txt",
+      "sha256": "4527ab0b1b4b061ece371168d72b397e40da6c62ad995aaa5202187c12bc02ad"
+    },
+    {
+      "path": "evidence/swipe-lock-before-activities.txt",
+      "sha256": "80007c9738c9dd1ea06d9fd5411ad6b1b508dc5f0edf648ff180fe8a72aa5951"
+    },
+    {
+      "path": "evidence/swipe-lock-before-display.png",
+      "sha256": "8e5e65751bbc54560c8ff3b576ec6fd4d15fef14d6ca336ccfdd9d9a9ebd41f6"
+    },
+    {
+      "path": "evidence/swipe-lock-before-input.txt",
+      "sha256": "b8f65807374c4ff6066f9507d06ee5a4cbfc1244f1c339ba5b5cbe917ba6f288"
+    },
+    {
+      "path": "evidence/swipe-lock-before-power.txt",
+      "sha256": "c504a638a4ab56016777dc772aab445797ec20f52d6728d5fd0c4afebea54a5e"
+    },
+    {
+      "path": "evidence/swipe-lock-before-window.txt",
+      "sha256": "5f8cf1a6187832203f8f6fc72eadd9fa1b54dcfb6e476ea4553bc56c523b0750"
+    },
+    {
+      "path": "evidence/targeted-ci-diagnostics.zip",
+      "sha256": "ed5eaa9b9ba01931c556e80ca50810117205dc16fb6f263be76957b642f0aa6b"
+    },
+    {
+      "path": "evidence/tested-source.json",
+      "sha256": "53a2966ce362b42e1605152dfe0eec01d742b885fdb565b2778c8214b12dbcd7"
+    },
+    {
+      "path": "evidence/tested-source.zip",
+      "sha256": "e466daeb69eeef0b0b9fe04d70dc4cf65a805bd89076b59bac806fbb2affac67"
+    },
+    {
+      "path": "evidence/unlock-preflight/preflight-power.txt",
+      "sha256": "729d6966869f21d0951f08f3f796d891c051c0c72f9d592db8d31753cdbaf741"
+    },
+    {
+      "path": "evidence/unlock-preflight/preflight-window-policy.txt",
+      "sha256": "1c6e5f42ea4cf04b51abb607a62196f44640fc8e8f368b218745ed80498d70e7"
+    },
+    {
+      "path": "evidence/validation.json",
+      "sha256": "02f8a1a62b27ac2ec113bd7b7cad66ff7f1108aae77ff69cf8d592cebf012052"
+    }
+  ]
+}

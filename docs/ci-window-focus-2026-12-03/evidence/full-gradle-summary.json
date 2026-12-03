@@ -1,0 +1,260 @@
+{
+  "source": "app/build/outputs/androidTest-results/connected/debug/TEST-Basti_Pattern_20261111(AVD) - 15-_app-.xml",
+  "suite": {
+    "name": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+    "tests": "49",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "245.833",
+    "timestamp": "2026-12-03T12:43:56",
+    "hostname": "localhost"
+  },
+  "cases": [
+    {
+      "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=false-font=1]",
+      "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+      "time": "6.065"
+    },
+    {
+      "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=true-font=2]",
+      "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+      "time": "3.99"
+    },
+    {
+      "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[short-de=true-font=1.5]",
+      "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+      "time": "5.251"
+    },
+    {
+      "name": "allTwentyChoicesStayReachableUnderReadableBilingualSections[tablet-de=true-font=2]",
+      "classname": "com.bellfamily.bastischool.HomeMathsBrowseTest",
+      "time": "5.398"
+    },
+    {
+      "name": "groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]",
+      "classname": "com.bellfamily.bastischool.HomeMathsNavigationTest",
+      "time": "3.841"
+    },
+    {
+      "name": "groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]",
+      "classname": "com.bellfamily.bastischool.HomeMathsNavigationTest",
+      "time": "4.251"
+    },
+    {
+      "name": "captureWaitsForDrawAfterSemanticsAlreadyChanged",
+      "classname": "com.bellfamily.bastischool.NativeReviewCaptureTest",
+      "time": "1.499"
+    },
+    {
+      "name": "captureWaitsForTransientWindowFocusHandoff",
+      "classname": "com.bellfamily.bastischool.NativeReviewCaptureTest",
+      "time": "1.429"
+    },
+    {
+      "name": "repeatedTransitionsCaptureTheCurrentPixels",
+      "classname": "com.bellfamily.bastischool.NativeReviewCaptureTest",
+      "time": "1.881"
+    },
+    {
+      "name": "supplementaryFailureCannotReplaceOriginalFailure",
+      "classname": "com.bellfamily.bastischool.NativeArtworkDiagnosticsTest",
+      "time": "0.489"
+    },
+    {
+      "name": "missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout",
+      "classname": "com.bellfamily.bastischool.NativeArtworkDiagnosticsTest",
+      "time": "1.092"
+    },
+    {
+      "name": "cancellationWhileDecodingRejectsTheLatePicture",
+      "classname": "com.bellfamily.bastischool.ArtworkPublicationTest",
+      "time": "0.057"
+    },
+    {
+      "name": "workerCompletionPublishesOnMainEvenForUnconfinedCaller",
+      "classname": "com.bellfamily.bastischool.ArtworkPublicationTest",
+      "time": "0.003"
+    },
+    {
+      "name": "orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal",
+      "classname": "com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest",
+      "time": "15.081"
+    },
+    {
+      "name": "offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork",
+      "classname": "com.bellfamily.bastischool.ui.length.LengthOrderingOwnerTest",
+      "time": "0.301"
+    },
+    {
+      "name": "alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress",
+      "classname": "com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest",
+      "time": "16.636"
+    },
+    {
+      "name": "offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork",
+      "classname": "com.bellfamily.bastischool.ui.length.LengthComparisonOwnerTest",
+      "time": "0.324"
+    },
+    {
+      "name": "bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress",
+      "classname": "com.bellfamily.bastischool.ui.conservation.ConservationRouteTest",
+      "time": "11.935"
+    },
+    {
+      "name": "offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently",
+      "classname": "com.bellfamily.bastischool.ui.conservation.ConservationOwnerTest",
+      "time": "0.314"
+    },
+    {
+      "name": "allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds",
+      "classname": "com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest",
+      "time": "31.117"
+    },
+    {
+      "name": "offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently",
+      "classname": "com.bellfamily.bastischool.ui.numberstories.NumberStoriesOwnerTest",
+      "time": "0.309"
+    },
+    {
+      "name": "allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds",
+      "classname": "com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest",
+      "time": "21.5"
+    },
+    {
+      "name": "offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently",
+      "classname": "com.bellfamily.bastischool.ui.quantitychange.QuantityChangeOwnerTest",
+      "time": "0.3"
+    },
+    {
+      "name": "allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds",
+      "classname": "com.bellfamily.bastischool.ui.patterns.PatternRouteTest",
+      "time": "20.022"
+    },
+    {
+      "name": "offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently",
+      "classname": "com.bellfamily.bastischool.ui.patterns.PatternOwnerTest",
+      "time": "0.412"
+    },
+    {
+      "name": "allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons",
+      "classname": "com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest",
+      "time": "17.682"
+    },
+    {
+      "name": "offIsLazyFreshOwnerRestoresSilentlyAndSwitchingWhileLoadingCannotPublishAnotherBoard",
+      "classname": "com.bellfamily.bastischool.ui.memory.MemoryPairsOwnerTest",
+      "time": "0.293"
+    },
+    {
+      "name": "homeSurvivesLaunchRecreationAndBackgroundReturn",
+      "classname": "com.bellfamily.bastischool.MainActivityStartupTest",
+      "time": "1.12"
+    },
+    {
+      "name": "matchingOptionsRecreationReturnsToBothOriginalBrowsePages",
+      "classname": "com.bellfamily.bastischool.SweepRepairsRouteTest",
+      "time": "1.867"
+    },
+    {
+      "name": "thumbnailAndStepPicturesDecodeAtBoundedSizeAndMissingArtIsSafe",
+      "classname": "com.bellfamily.bastischool.SweepRepairsRouteTest",
+      "time": "0.066"
+    },
+    {
+      "name": "activityThumbnailsAreVisibleThroughRealBrowsePages",
+      "classname": "com.bellfamily.bastischool.SweepRepairsRouteTest",
+      "time": "1.466"
+    },
+    {
+      "name": "quizLessonSettingsRecreationAndCompletionPreserveExactQuestionAndChoices",
+      "classname": "com.bellfamily.bastischool.ui.verbs.VerbsRouteTest",
+      "time": "4.188"
+    },
+    {
+      "name": "bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards",
+      "classname": "com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest",
+      "time": "8.248"
+    },
+    {
+      "name": "listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[ENGLISH-1]",
+      "classname": "com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest",
+      "time": "3.259"
+    },
+    {
+      "name": "listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-1]",
+      "classname": "com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest",
+      "time": "2.903"
+    },
+    {
+      "name": "listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-0]",
+      "classname": "com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest",
+      "time": "3.056"
+    },
+    {
+      "name": "listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-8]",
+      "classname": "com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest",
+      "time": "4.36"
+    },
+    {
+      "name": "editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[en]",
+      "classname": "com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest",
+      "time": "10.804"
+    },
+    {
+      "name": "editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[de]",
+      "classname": "com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest",
+      "time": "8.545"
+    },
+    {
+      "name": "allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache",
+      "classname": "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest",
+      "time": "0.27"
+    },
+    {
+      "name": "missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals",
+      "classname": "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest",
+      "time": "0.089"
+    },
+    {
+      "name": "foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice",
+      "classname": "com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest",
+      "time": "4.373"
+    },
+    {
+      "name": "artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[ENGLISH-1]",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest",
+      "time": "3.347"
+    },
+    {
+      "name": "artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-1]",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest",
+      "time": "3.696"
+    },
+    {
+      "name": "artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-0]",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest",
+      "time": "4.458"
+    },
+    {
+      "name": "artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-8]",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest",
+      "time": "4.565"
+    },
+    {
+      "name": "germanGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest",
+      "time": "0.817"
+    },
+    {
+      "name": "englishGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest",
+      "time": "0.788"
+    },
+    {
+      "name": "individualListenIsSeparateFromImmediateKeyboardAnswerAndNavigationClearsOutline",
+      "classname": "com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest",
+      "time": "1.126"
+    }
+  ]
+}

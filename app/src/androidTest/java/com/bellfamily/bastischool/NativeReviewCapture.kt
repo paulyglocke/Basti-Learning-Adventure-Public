@@ -6,6 +6,7 @@ import android.view.View
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.printToString
 import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
@@ -35,16 +36,7 @@ internal fun captureNativeDisplayReview(name:String,compose:ComposeTestRule,asse
     assertExpected()
     val instrumentation=InstrumentationRegistry.getInstrumentation()
     instrumentation.waitForIdleSync()
-    var decor:View?=null
-    // Lifecycle/semantics may be ready before WindowManager finishes a focus handoff.
-    compose.waitUntil(5_000) {
-        instrumentation.runOnMainSync {
-            decor=ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED)
-                .map{it.window.decorView}.singleOrNull{it.isAttachedToWindow&&it.hasWindowFocus()}
-        }
-        decor!=null
-    }
-    val window=checkNotNull(decor) { "No single resumed, focused window for $name" }
+    val window=awaitNativeReviewWindow(name,compose)
     awaitNativeReviewFrames(name,window)
     assertExpected()
     val bitmap=checkNotNull(instrumentation.uiAutomation.takeScreenshot()) { "Missing emulator screenshot" }
@@ -52,6 +44,29 @@ internal fun captureNativeDisplayReview(name:String,compose:ComposeTestRule,asse
         assertExpected()
         saveNativeReviewBitmap(name,bitmap)
     } finally { bitmap.recycle() }
+}
+
+internal fun awaitNativeReviewWindow(name:String,compose:ComposeTestRule):View {
+    val instrumentation=InstrumentationRegistry.getInstrumentation()
+    var decor:View?=null
+    var ready=false
+    val tree=compose.onRoot(useUnmergedTree=true).printToString()
+    // Lifecycle/semantics may be ready before WindowManager finishes a focus handoff.
+    return withNativeFailureDiagnostics({ failure ->
+        recordArtworkFailure(name,"focused-app-window",1,true,if(ready)1 else 0,5_000,tree,failure)
+    }) {
+        compose.waitUntil(5_000) {
+            instrumentation.runOnMainSync {
+                decor=ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED)
+                    .map{it.window.decorView}.singleOrNull{it.isAttachedToWindow&&it.hasWindowFocus()}
+            }
+            // A previous test's EmptyActivity or splash can still cover a resumed host.
+            ready=decor!=null && instrumentation.uiAutomation.rootInActiveWindow?.packageName?.toString()==
+                instrumentation.targetContext.packageName
+            ready
+        }
+        checkNotNull(decor) { "No single resumed, focused window for $name" }
+    }
 }
 
 /** API 29+ hardware-rendered review hosts only; unsupported/no-frame capture fails explicitly. */
