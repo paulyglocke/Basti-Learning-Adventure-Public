@@ -1,3 +1,21 @@
+# Home-card readability follow-up — 2026-12-10
+
+Resumed the preserved December 4 test/evidence on `main` at `ff54677` after
+connection/update interruptions. No agents. Published baseline's hosted run 217
+passed. Adaptive activity cards stack artwork above full-width copy when the inner
+width cannot retain 240 font-scaled dp beside the 88dp thumbnail/16dp gap.
+Existing labels, IDs, 36 entries, activation semantics and routes stay intact.
+Recovered test uses Compose rule density and lowercase capture filenames.
+[Review and evidence](docs/home-cards-2026-12-04/README.md).
+
+Build, both debug APKs, full JVM 752/752 and lint pass (0 errors, 7 warnings,
+2 informational findings). Baseline shows a real German 2× phone Zahlenfolge
+word-break failure plus four capture-name fixture errors, retained separately.
+Final focused emulator **17/17** passed (10 card + 4 Maths layouts + 2 production navigation + startup), zero failures/errors/skips. All 89 preserved files and original December 4 device settings are restored/hash-verified. Five final screenshots device-hash verified; four visually reviewed. CI adds the ten card cases to its existing 49-case selection. Physical S24/Fire,
+child/assistive/audible acceptance remain pending. Owner requested commit and push of this validated checkpoint. Hosted confirmation of this change remains pending.
+
+---
+
 # Session handoff — 2026-12-03
 
 ## CI readiness follow-up to run 216

@@ -1,3 +1,12 @@
+## Home-card reading width — 2026-12-10
+
+Local build/both debug APKs/full JVM 752/752/lint pass (0 errors, 7 warnings,
+2 informational findings). Focused emulator 17/17 passes: ten EN/DE card layouts,
+four Maths sections, two production navigation/restoration cases and startup.
+Original word-break and fixture-name failures are retained. All 89 preserved files
+and pre-interruption settings restored; no physical acceptance claim.
+[Review, screenshots and raw evidence](docs/home-cards-2026-12-04/README.md).
+
 # Testing and QA Specification
 
 ## Role and completion rule

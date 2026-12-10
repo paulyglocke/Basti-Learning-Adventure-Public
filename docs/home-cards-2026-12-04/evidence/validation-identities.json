@@ -1,0 +1,17 @@
+{
+  "tests": 752,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "lint": {
+    "Error": 0,
+    "Warning": 7,
+    "Information": 2
+  },
+  "sha256": {
+    "app/build/outputs/apk/debug/app-debug.apk": "e847946210bb4d847d12899949f1e54975e31439a167dc5f3c93e646403e53a8",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "bb6d4c66b7fbfc477aeceadfde56a8f2bd0b739e7e80b64d1a9408c7bfbe594b",
+    "app/src/main/java/com/bellfamily/bastischool/ui/home/HomeBrowseScreen.kt": "4b2050ec668f05cb4a78d75220325df0e32a3b0d1aae35d2b970a583fa439391",
+    "app/src/androidTest/java/com/bellfamily/bastischool/HomeActivityCardLayoutTest.kt": "22d9c76eea6de0af5f3fe7c834e5c985a0c670f9e52b5b68d6c51d6cb5c18fa9"
+  }
+}

@@ -284,15 +284,28 @@ internal fun HomeActivityGrid(cards: List<HomeCard>, german: Boolean, open: (Str
                             .semantics { role = Role.Button }, shape = BastiShapes.card,
                             color = homeCategory(id)?.treatment?.container ?: BastiPalette.secondaryContainer,
                             contentColor = BastiPalette.ink, border = BorderStroke(1.dp, BastiPalette.outline)) {
-                            Row(Modifier.fillMaxWidth().padding(BastiSpacing.medium),
-                                horizontalArrangement = Arrangement.spacedBy(BastiSpacing.medium),
-                                verticalAlignment = Alignment.CenterVertically) {
-                                HomeActivityThumbnail(id,Modifier.size(88.dp).testTag("home-activity-art-$id"))
-                                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(BastiSpacing.small)) {
-                                    Text(if (german) card.titleDe else card.titleEn,
-                                        Modifier.fillMaxWidth(), style = BastiTypography.answer)
-                                    Text(if (german) card.descriptionDe else card.descriptionEn,
-                                        Modifier.fillMaxWidth(), style = BastiTypography.parentInformation)
+                            BoxWithConstraints(Modifier.fillMaxWidth().padding(BastiSpacing.medium)) {
+                                val artwork = @Composable {
+                                    HomeActivityThumbnail(id, Modifier.size(88.dp).testTag("home-activity-art-$id"))
+                                }
+                                val copy = @Composable {
+                                    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(BastiSpacing.small)) {
+                                        Text(if (german) card.titleDe else card.titleEn,
+                                            Modifier.fillMaxWidth(), style = BastiTypography.answer)
+                                        Text(if (german) card.descriptionDe else card.descriptionEn,
+                                            Modifier.fillMaxWidth(), style = BastiTypography.parentInformation)
+                                    }
+                                }
+                                // Keep a useful reading width as text grows; do not shrink labels.
+                                if (maxWidth >= 104.dp + 240.dp * LocalDensity.current.fontScale) {
+                                    Row(horizontalArrangement = Arrangement.spacedBy(BastiSpacing.medium),
+                                        verticalAlignment = Alignment.CenterVertically) {
+                                        artwork()
+                                        Box(Modifier.weight(1f)) { copy() }
+                                    }
+                                } else Column(verticalArrangement = Arrangement.spacedBy(BastiSpacing.medium)) {
+                                    artwork()
+                                    copy()
                                 }
                             }
                         }

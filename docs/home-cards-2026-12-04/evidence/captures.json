@@ -1,0 +1,27 @@
+{
+  "after-de-2x.png": {
+    "device_path": "/sdcard/Android/data/com.bellfamily.bastischool/files/cards-phone-de-20-number-order.png",
+    "sha256": "15321093cb8e78b694068582aaa2c65b10ed589df64e8b80f58a2007e64594df",
+    "matches_device": true
+  },
+  "after-tablet-en.png": {
+    "device_path": "/sdcard/Android/data/com.bellfamily.bastischool/files/cards-tabletlandscape-en-10-number-order.png",
+    "sha256": "70acfd23eae73ff9ebae87cb85e4bc9b81716a85d0dfc7ea42b39b8a76d51972",
+    "matches_device": true
+  },
+  "after-short-de-2x.png": {
+    "device_path": "/sdcard/Android/data/com.bellfamily.bastischool/files/cards-short-de-20-last-card.png",
+    "sha256": "7723edc3c032fc3c11ad7eca0c5746f2d11523f549f8d0c02ef9eb61022ef306",
+    "matches_device": true
+  },
+  "production-en.png": {
+    "device_path": "/sdcard/Android/data/com.bellfamily.bastischool/files/maths-route-en-entry.png",
+    "sha256": "8f3f7218775c252e5d75fb5c105cc96ca94418785248db1a3ef60da6f57714cb",
+    "matches_device": true
+  },
+  "production-de.png": {
+    "device_path": "/sdcard/Android/data/com.bellfamily.bastischool/files/maths-route-de-entry.png",
+    "sha256": "cf5152beec159aec9b8f3df64765cb91078697b8dd4cf5edbefc56c569d19674",
+    "matches_device": true
+  }
+}

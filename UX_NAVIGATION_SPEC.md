@@ -57,6 +57,16 @@ per-activity scroll-anchor migration is implied. Existing learning Back/Home,
 saved rounds and retained Numbers/Easy Maths routes remain unchanged.
 [Implementation and scoped acceptance](docs/home-maths-2026-12-01/README.md).
 
+### Activity-card reading width — 2026-12-10
+
+Category and All Activities cards keep their existing content and single activation
+target. Within each card, artwork sits beside copy only when the inner width leaves
+at least 240 font-scaled dp after the 88dp illustration and 16dp gap. Narrower cards
+stack the same decorative illustration above full-width copy without shrinking text
+or imposing line/height limits. This improves long-word wrapping at large text;
+stacking also increases card height/scrolling. Grid column selection is unchanged.
+[Local validation and acceptance limits](docs/home-cards-2026-12-04/README.md).
+
 ## Home and progressive disclosure
 
 Long-term organisation:
