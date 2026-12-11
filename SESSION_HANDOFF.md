@@ -1,3 +1,33 @@
+# Construction guidance — 2026-12-11
+
+Owner requested the next consolidation refinement: first-use guidance for Counting
+Tray and Build 5/10. Base `ff2b83d` is clean/published; hosted run 218 passed build,
+59 Android cases, 63 browser cases and Python57/57. This follow-up adds visible
+controls before the board, task-plus-controls opening narration, full instructional
+Replay, shorter later automatic prompts and optional passive worked examples.
+Existing Help hint support, reducers/IDs/journals, silent restore and audio policy
+are preserved. Examples never place/check/advance the child's work; existing larger
+support-text setting remains effective. [Review/evidence](docs/maths-guidance-2026-12-11/README.md).
+
+Full JVM **754/754**, both debug APKs and lint pass (0 errors, 7 warnings,
+2 informational findings). Final focused Android **18/18**, zero failures/errors/
+skips, 42.923s, covers twelve bilingual/large-text/short-window examples, existing
+tray behavior, both real egg routes, two real tray navigation/recovery cases and
+startup. EN/DE help narration/policy/cancellation/opening/later-question/Replay are
+covered by new fake-engine assertions; actual audible quality is not inferred.
+Four genuine final captures device-hash verified; two German phone cases visually
+reviewed. CI adds twelve cases without removing any prior selection (71 expected).
+An original 4/18 run was blocked by a visible emulator System UI ANR dialog; all
+14 failures were capture focus waits. Preserved original screenshot/raw results;
+no-wipe restart cleared it and unchanged cases passed 18/18 before final support-
+text adoption. Current final 18/18 includes that presentation and larger-hints checks.
+All 89 original file paths/bytes and recorded settings restored and verified; generated data retained in cache/maths-guidance-20261211-generated. Owned emulator closed gracefully.
+No physical/child/TalkBack/switch/audible or hosted result for this candidate is claimed.
+Owner requested commit and push of this validated checkpoint; hosted confirmation remains pending. Next: owner review/physical acceptance, then
+remaining first-use gaps, Options presentation and recovery under the existing plan.
+
+---
+
 # Home-card readability follow-up — 2026-12-10
 
 Resumed the preserved December 4 test/evidence on `main` at `ff54677` after

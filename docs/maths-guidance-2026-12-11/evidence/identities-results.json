@@ -1,0 +1,30 @@
+{
+  "tests": 754,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "lint": {
+    "Error": 0,
+    "Warning": 7,
+    "Information": 2
+  },
+  "sha256": {
+    "app/build/outputs/apk/debug/app-debug.apk": "355708b29e763ec5ec9ae5c0a941679f8381505d5a5d56a4e7cadc32395bde37",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9d2bd7af8fae53a84e5816a71bd6a7baaee5d4888a7b1895f2032af1fc477acf",
+    ".github/workflows/build-apk.yml": "56d8eb3c4f674420fc6aa6be9fef73bd965df4a40f1bad2350ba02184ae93bf7",
+    "BACKLOG.md": "4506ef35d2d74ae5ce43fe9e3ac8485db48ae07bbf9d80dbf89615f648fcfebb",
+    "UX_NAVIGATION_SPEC.md": "998474b84aed43a97232d0c2905fc66e0983d750042b13da2cf958b09f048480",
+    "VOICE_AUDIO_SPEC.md": "504347fdc759826552f72143a323c0be1c856a49eb181877406e6716a9383f28",
+    "app/src/androidTest/java/com/bellfamily/bastischool/HomeMathsNavigationTest.kt": "3b9caf0200596aa6ecf44516a343bc7a3e2176589acd3497e7e55171a4913a5a",
+    "app/src/androidTest/java/com/bellfamily/bastischool/ui/bonds/NumberBondsRouteTest.kt": "0aac9b75ea6aaa1f0f63caa565abb25608244408ebe1f7f6b0756c0e88cfb6e8",
+    "app/src/main/java/com/bellfamily/bastischool/learning/bonds/NumberBonds.kt": "428fa4213641904ca14e52990f185500111a7af70e1100ac52630e817d30707c",
+    "app/src/main/java/com/bellfamily/bastischool/learning/bonds/NumberBondsAudio.kt": "17cd7c1b762122267f5ee1a1cd56b8aa146e0b1e4be1adbff51aca0585a641bc",
+    "app/src/main/java/com/bellfamily/bastischool/learning/counting/CountingTray.kt": "1366a125cd4b088c71d6ed18c10c6238f38822b3635641fadd40019f10733467",
+    "app/src/main/java/com/bellfamily/bastischool/learning/counting/CountingTrayAudio.kt": "56ddc06db13e990444c3fdc8be5bb123417d6862e64b6bfeda3661f07f284bf8",
+    "app/src/main/java/com/bellfamily/bastischool/ui/bonds/NumberBondsScreen.kt": "7afe0f59cd744b28d5182dea1febcbbe9208a9678777cc8d92281593d8cce478",
+    "app/src/main/java/com/bellfamily/bastischool/ui/counting/CountingTrayScreen.kt": "16786ef2edd54ccae787c6b08fca2cb7ee321bb459f7b9637a948ddf8091de3a",
+    "app/src/androidTest/java/com/bellfamily/bastischool/MathsGuidanceLayoutTest.kt": "32a435adf9c0ca616bf2f43b2445aac4d0562de18ac23ebdaa09ad515f6e7004",
+    "app/src/main/java/com/bellfamily/bastischool/ui/common/NativeConstructionExample.kt": "f2bec82d9daa4ec60e16a1bb502c6eb9747f6ff59f484aa170e9d3b4ad89986d",
+    "app/src/test/java/com/bellfamily/bastischool/learning/counting/ConstructionGuidanceAudioTest.kt": "57fd27b8f9884069de6f7e672e8822080b68b7ac3802912545278eb5757bb9bf"
+  }
+}

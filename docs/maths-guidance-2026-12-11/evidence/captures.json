@@ -1,0 +1,18 @@
+{
+  "guidance-tray-de-phone": {
+    "sha256": "a974222af23863683eda54f97067d4526317f351cab539b73a85ad6a6a64f075",
+    "matches_device": true
+  },
+  "guidance-five-en-phone": {
+    "sha256": "d294f722fb387d52643bbcfda32540dd34e515a39b1c5bd02bf8df3ff76f5074",
+    "matches_device": true
+  },
+  "guidance-ten-de-phone": {
+    "sha256": "a7af8963d0342e3b515069254db6bfd7bc7106a3d559435cede1208d0caeb183",
+    "matches_device": true
+  },
+  "guidance-ten-en-short": {
+    "sha256": "61e917411e599fd50d975401c2a2b3d6444d01ee0bab9b72de696cf21dc0e3ef",
+    "matches_device": true
+  }
+}

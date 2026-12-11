@@ -28,6 +28,20 @@ object CountingTray {
         "Tippe auf ein leeres Feld, um einen Dinosaurier dazuzulegen. Tippe auf einen Dinosaurier, um ihn wegzunehmen."
     )
 
+    val instructions = ContentText.plain(
+        "Tap an empty space to add a dinosaur. Tap it again to take it away. When your group is ready, press Check.",
+        "Tippe auf ein leeres Feld, um einen Dinosaurier dazuzulegen. Tippe noch einmal darauf, um ihn wegzunehmen. Wenn deine Gruppe fertig ist, tippe auf Prüfen."
+    )
+    const val EXAMPLE_COUNT = 2
+    val example = ContentText.plain(
+        "Here is an example: make two dinosaurs. Start with an empty tray. Tap two empty spaces. Count the two dinosaurs, then press Check. Now make your own group.",
+        "Hier ist ein Beispiel: Lege zwei Dinosaurier. Beginne mit einem leeren Feld. Tippe auf zwei leere Plätze. Zähle die beiden Dinosaurier und tippe dann auf Prüfen. Lege jetzt deine eigene Gruppe."
+    )
+    fun instruction(target: Int) = ContentText.plain(
+        "${prompt(target).display.en} ${instructions.display.en}",
+        "${prompt(target).display.de} ${instructions.display.de}"
+    )
+
     private val numberWords = listOf("zero", "one", "two", "three", "four", "five")
     fun countId(count: Int): ContentId {
         require(count in 0..5)

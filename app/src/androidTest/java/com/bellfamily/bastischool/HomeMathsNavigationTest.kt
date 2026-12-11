@@ -51,7 +51,11 @@ class HomeMathsNavigationTest(private val language:String) {
                 entry.performSemanticsAction(SemanticsActions.RequestFocus){assertTrue(it())}
                 entry.assertIsFocused().performKeyInput{pressKey(Key.Enter)}
                 ready();click("counting-tray-slot-1");ready()
+                val beforeHelp=model().state!!
+                click("counting-tray-help-button");ready()
                 val edited=model().state!!;assertEquals(1,edited.placedMask)
+                assertEquals(beforeHelp.targets,edited.targets);assertEquals(0,edited.current.attempts)
+                assertTrue(edited.current.support.hint)
                 scenario.recreate();ready();assertEquals(edited,model().state)
                 click("shell-options")
                 val other=if(language=="en")"de"else"en"

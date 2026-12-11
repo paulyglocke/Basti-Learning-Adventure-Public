@@ -42,6 +42,15 @@ internal fun NumberBondsContent(state:NumberBonds.State?,level:BondLevel,languag
             NativeQuestionProgress(state.index+1,state.targets.size,language)
             Text(NumberBonds.prompt(state.shown,level).display[language],Modifier.testTag("number-bonds-prompt"),style=MaterialTheme.typography.headlineSmall)
             NativeActionButton(t("Listen again","Noch einmal hören"),NativeActionRole.SECONDARY,onReplay,Modifier.fillMaxWidth().testTag("number-bonds-replay"),ready)
+            Text(NumberBonds.help.display[language], Modifier.fillMaxWidth().testTag("number-bonds-how-to"),
+                style = MaterialTheme.typography.bodyLarge)
+            if (!state.current.solved) NativeActionButton(t("Show me how", "Zeig mir, wie es geht"),
+                NativeActionRole.SECONDARY, onHelp, Modifier.fillMaxWidth().testTag("number-bonds-help"), ready)
+            if (state.current.support.hint && !state.current.solved) NativeConstructionExample(
+                language, NumberBonds.exampleStart(level), level.total - NumberBonds.exampleStart(level),
+                level.total, false, NumberBonds.example(level), Modifier.testTag("number-bonds-example"))
+            if (state.current.support.hint && !state.current.solved) Text(t("Your group", "Deine Gruppe"),
+                style = MaterialTheme.typography.titleLarge)
             Text(t("Already here: ${state.shown}. You add the rest.","Schon da: ${state.shown}. Du legst den Rest dazu."))
             Column(Modifier.widthIn(max=680.dp).fillMaxWidth(),verticalArrangement=Arrangement.spacedBy(8.dp)) {
                 (0 until level.total).toList().chunked(5).forEach {row ->
@@ -70,8 +79,7 @@ internal fun NumberBondsContent(state:NumberBonds.State?,level:BondLevel,languag
                     }
                 }
             }
-            Text(NumberBonds.help.display[language],style=MaterialTheme.typography.bodyLarge)
-            if(state.current.support.hint)NativeSupportMessage(t("Fill each empty nest. Count all the eggs together.","Fülle jedes leere Nest. Zähle alle Eier zusammen."))
+
             if(state.current.solved){
                 Text("${state.shown} + ${state.addedCount} = ${level.total}",Modifier.testTag("number-bonds-equation"),style=MaterialTheme.typography.headlineLarge)
                 NativeSupportMessage(NumberBonds.feedback(state).display[language])
@@ -79,7 +87,6 @@ internal fun NumberBondsContent(state:NumberBonds.State?,level:BondLevel,languag
             }else {
                 if(state.current.attempts>0)NativeSupportMessage(NumberBonds.feedback(state).display[language])
                 NativeActionButton(t("Check","Prüfen"),NativeActionRole.PRIMARY,onCheck,Modifier.fillMaxWidth().testTag("number-bonds-check"),ready)
-                NativeActionButton(t("Help","Hilfe"),NativeActionRole.SECONDARY,onHelp,Modifier.testTag("number-bonds-help"),ready)
             }
         }
         if(saveFailed){NativeSupportMessage(t("Your saved work is kept. Please try again.","Deine gespeicherte Arbeit bleibt erhalten. Versuche es erneut."));NativeActionButton(t("Try again","Erneut versuchen"),NativeActionRole.SECONDARY,onRetry,enabled=!busy)}

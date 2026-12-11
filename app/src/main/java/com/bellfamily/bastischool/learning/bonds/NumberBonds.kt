@@ -22,6 +22,19 @@ object NumberBonds {
         "Die vorhandenen Eier bleiben liegen. Tippe auf ein leeres Nest, um ein Ei dazuzulegen. Tippe auf ein dazugelegtes Ei, um es wegzunehmen. Tippe dann auf Prüfen.")
     fun prompt(shown:Int,level:BondLevel)=ContentText.plain("There ${if(shown==1)"is one egg" else "are ${en[shown]} eggs"}. Add enough to make ${en[level.total]}.",
         "Hier ${if(shown==1)"liegt ein Ei" else "liegen ${de[shown]} Eier"}. Lege so viele dazu, dass es ${de[level.total]} sind.")
+    fun instruction(shown: Int, level: BondLevel) = ContentText.plain(
+        "${prompt(shown, level).display.en} ${help.display.en}",
+        "${prompt(shown, level).display.de} ${help.display.de}"
+    )
+    fun exampleStart(level: BondLevel) = if (level == BondLevel.FIVE) 2 else 6
+    fun example(level: BondLevel): ContentText {
+        val start = exampleStart(level)
+        val added = level.total - start
+        return ContentText.plain(
+            "Here is an example: ${en[start]} eggs are already here. They stay in place. Tap the ${en[added]} empty nests to add ${en[added]} eggs. ${en[start].replaceFirstChar { it.uppercase() }} and ${en[added]} make ${en[level.total]}. Press Check. Now complete your own group.",
+            "Hier ist ein Beispiel: ${de[start].replaceFirstChar { it.uppercase() }} Eier liegen schon da. Sie bleiben liegen. Tippe auf die ${de[added]} leeren Nester und lege ${de[added]} Eier dazu. ${de[start].replaceFirstChar { it.uppercase() }} und ${de[added]} sind ${de[level.total]}. Tippe auf Prüfen. Ergänze jetzt deine eigene Gruppe."
+        )
+    }
     fun feedback(state:State)=if(state.current.solved)ContentText.plain("${state.shown} and ${state.addedCount} make ${state.level.total}!","${state.shown} und ${state.addedCount} sind ${state.level.total}!")
         else ContentText.plain("Count the eggs. You can add more or take an added egg away.","Zähle die Eier. Du kannst weitere dazulegen oder ein dazugelegtes Ei wegnehmen.")
     fun countId(value:Int):ContentId {require(value in 0..10);return ContentId("number.${en[value]}")}

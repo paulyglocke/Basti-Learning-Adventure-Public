@@ -1,3 +1,14 @@
+## Construction guidance — 2026-12-11
+
+Local JVM **754/754**, both APKs/lint pass (0 errors, 7 warnings, 2 information).
+Final Android **18/18**, zero failures/errors/skips: twelve large-text bilingual
+examples (German larger-hints enabled), two tray component cases, real Build 5/10
+route, EN/DE tray navigation/recovery and startup. Earlier focus failures coincide
+with a visible System UI ANR and remain preserved separately. Shared model help
+records hint support without attempts/placements; saved work survives Options and
+recreation. Physical/child/assistive/audible/hosted candidate acceptance remains open.
+[Review, raw failures/results and screenshots](docs/maths-guidance-2026-12-11/README.md).
+
 ## Home-card reading width — 2026-12-10
 
 Local build/both debug APKs/full JVM 752/752/lint pass (0 errors, 7 warnings,

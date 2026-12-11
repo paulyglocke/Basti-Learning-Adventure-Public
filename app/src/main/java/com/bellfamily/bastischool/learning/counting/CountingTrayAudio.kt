@@ -16,8 +16,8 @@ class CountingTrayAudio(private val controller: AudioController, private val fai
         val content = when (kind) {
             SpeechKind.COMPLETION -> CountingTray.complete
             SpeechKind.FEEDBACK -> if (state.current.solved) CountingTray.success(state.target) else CountingTray.checkAgain
-            SpeechKind.EXPLANATION -> CountingTray.help
-            else -> CountingTray.prompt(state.target)
+            SpeechKind.EXPLANATION -> CountingTray.example
+            else -> if (state.current.solved || (!manual && state.index > 0)) CountingTray.prompt(state.target) else CountingTray.instruction(state.target)
         }
         val language: ContentLanguage = state.language
         if (!visible) return

@@ -963,3 +963,15 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 Order by Length authors EN/DE question, Replay, Help, feedback and completion independently. Narration identifies left/right and top/bottom; reading A/B/C is not needed. Help explains comparing strip ends without selecting the next strip. The owner reuses lazy DefaultAudioController, existing ALL/QUESTIONS/OFF policy, silent restoration and cancellation on edits, hiding/background, Options, language change and disposal. No new speech engine, settings store or speech scoring.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+## Construction guidance — 2026-12-11
+
+CountingTrayAudio and NumberBondsAudio use the existing owned controller. A fresh
+round's first question combines the authored task with the visible controls:
+add, remove, then Check. Later automatic questions use the short task; explicit
+Replay includes controls while work is editable. Solved-task Replay retains its
+short task and completion Replay retains the summary. Manual Show me how speaks
+the separate fixed example in the current language through EXPLANATION/REPLAY.
+ALL/QUESTIONS allow it and OFF suppresses it; no alternate voice or engine is added.
+Background, navigation and language boundaries keep existing cancellation ownership.
+Returning/recreating remains silent. No heard-once tutorial status/reset change.

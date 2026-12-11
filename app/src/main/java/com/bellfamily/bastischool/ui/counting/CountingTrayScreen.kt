@@ -50,6 +50,18 @@ fun CountingTrayScreen(
             NativeActionButton(t("Listen again", "Noch einmal hören"), NativeActionRole.SECONDARY, onReplay,
                 Modifier.fillMaxWidth().testTag("counting-tray-replay"), ready)
 
+            Text(CountingTray.instructions.display[language], Modifier.fillMaxWidth().testTag("counting-tray-how-to"),
+                style = MaterialTheme.typography.bodyLarge)
+            if (!state.current.solved) NativeActionButton(
+                t("Show me how", "Zeig mir, wie es geht"), NativeActionRole.SECONDARY, onHelp,
+                Modifier.fillMaxWidth().testTag("counting-tray-help-button"), ready)
+
+            if (state.current.support.hint && !state.current.solved) NativeConstructionExample(
+                language, 0, CountingTray.EXAMPLE_COUNT, 5, true, CountingTray.example,
+                Modifier.testTag("counting-tray-help"))
+
+            if (state.current.support.hint && !state.current.solved) Text(t("Your group", "Deine Gruppe"),
+                style = MaterialTheme.typography.titleLarge)
             Row(Modifier.fillMaxWidth().widthIn(max = 680.dp).testTag("counting-tray-frame"),
                 horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 repeat(5) { slot ->
@@ -77,12 +89,6 @@ fun CountingTrayScreen(
                     }
                 }
             }
-            Text(CountingTray.help.display[language], Modifier.fillMaxWidth().testTag("counting-tray-how-to"),
-                style = MaterialTheme.typography.bodyLarge)
-
-            if (state.current.support.hint) NativeSupportMessage(CountingTray.help.display[language],
-                modifier = Modifier.testTag("counting-tray-help"))
-
             if (state.current.solved) {
                 NativeSupportMessage(CountingTray.success(state.target).display[language],
                     modifier = Modifier.testTag("counting-tray-feedback"))
@@ -93,8 +99,6 @@ fun CountingTrayScreen(
                     modifier = Modifier.testTag("counting-tray-feedback"))
                 NativeActionButton(t("Check", "Prüfen"), NativeActionRole.PRIMARY, onCheck,
                     Modifier.fillMaxWidth().testTag("counting-tray-check"), ready)
-                if (!state.current.support.hint) NativeActionButton(t("Help", "Hilfe"), NativeActionRole.SECONDARY,
-                    onHelp, Modifier.fillMaxWidth().testTag("counting-tray-help-button"), ready)
             }
         }
         if (saveFailed) {

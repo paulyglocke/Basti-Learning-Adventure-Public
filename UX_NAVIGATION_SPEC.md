@@ -283,6 +283,20 @@ and an explicit Next. No clock, automatic advancement or penalty. Help, Replay,
 large touch targets, accessible descriptions, scrolling and common completion actions
 remain available. The board is not a replacement for the existing Make 5 or tray.
 
+### Counting Tray and Build 5/10 guidance — 2026-12-11
+
+The opening question of a new round speaks the task plus add/remove/Check steps.
+Later automatic questions stay short; Listen again repeats the current task and
+controls. Instructions are visible before the live board. Optional Show me how
+reveals a passive, explicitly labelled before/after example: empty tray → two
+dinosaurs, two eggs → five, or six eggs → ten. The child's own group is labelled
+separately. Repeating Show me how replays that example; it never places objects,
+submits Check or advances. Existing Help records hint support without an attempt.
+That support already restores with the task; restored work is silent. Solving
+hides the example while keeping normal feedback/Next. No tutorial-heard preference,
+new learning state, journal schema or progress identity is introduced.
+[Validation and acceptance](docs/maths-guidance-2026-12-11/README.md).
+
 ## Child-facing progress and scoring
 Future native activities should emphasise task/mission progress, effort and completion rather than a prominent numerical score. Prefer **Mission 3 of 5** over **Score 3 / 5**. Completion rewards should not require perfect answers.
 

@@ -16,8 +16,8 @@ class NumberBondsAudio(private val controller: AudioController, private val fail
         val content = when (kind) {
             SpeechKind.COMPLETION -> NumberBonds.complete
             SpeechKind.FEEDBACK -> NumberBonds.feedback(state)
-            SpeechKind.EXPLANATION -> NumberBonds.help
-            else -> NumberBonds.prompt(state.shown,state.level)
+            SpeechKind.EXPLANATION -> NumberBonds.example(state.level)
+            else -> if (state.current.solved || (!manual && state.index > 0)) NumberBonds.prompt(state.shown,state.level) else NumberBonds.instruction(state.shown,state.level)
         }
         val language: ContentLanguage = state.language
         if (!visible) return

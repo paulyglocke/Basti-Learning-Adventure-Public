@@ -34,8 +34,13 @@ class NumberBondsRouteTest {
                     compose.onNodeWithTag("number-bonds-slot-0").assertIsNotEnabled()
                     val shown=state().shown
                     click("number-bonds-slot-$shown");assertEquals(1,state().addedCount);assertEquals(0,state().current.attempts)
+                    val beforeHelp=state()
+                    click("number-bonds-help")
+                    assertEquals(beforeHelp.placedMask,state().placedMask)
+                    assertEquals(0,state().current.attempts)
+                    assertTrue(state().current.support.hint)
                     val mask=state().placedMask
-                    scenario.recreate();settled();assertEquals(mask,state().placedMask);assertEquals(shown,state().shown)
+                    scenario.recreate();settled();assertEquals(mask,state().placedMask);assertEquals(shown,state().shown);assertTrue(state().current.support.hint)
                     captureNativeReview("build-${level.total}-partial",compose)
                     compose.onNodeWithTag("shell-options").performClick()
                     compose.waitUntil(10_000){compose.onAllNodesWithTag("options-screen").fetchSemanticsNodes().size==1}

@@ -1,0 +1,743 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.MathsGuidanceLayoutTest:
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=false]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=true]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=false]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=true]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=false]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=true]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=false]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=true]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=false]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=true]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=false]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MathsGuidanceLayoutTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+
+INSTRUMENTATION_STATUS: test=optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=true]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.counting.CountingTrayScreenTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.counting.CountingTrayScreenTest:
+INSTRUMENTATION_STATUS: test=germanLargeTextAndShortLandscapeKeepFiveTapTargetsReachable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.counting.CountingTrayScreenTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=germanLargeTextAndShortLandscapeKeepFiveTapTargetsReachable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.counting.CountingTrayScreenTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=englishBuildCheckAdjustAndSuccessUseTheTapTray
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.counting.CountingTrayScreenTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=englishBuildCheckAdjustAndSuccessUseTheTapTray
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest:
+INSTRUMENTATION_STATUS: test=bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.HomeMathsNavigationTest:
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)
+
+INSTRUMENTATION_STATUS: stream=
+Error in groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en](com.bellfamily.bastischool.HomeMathsNavigationTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)
+
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)
+
+INSTRUMENTATION_STATUS: stream=
+Error in groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de](com.bellfamily.bastischool.HomeMathsNavigationTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)
+
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.MainActivityStartupTest:
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=18
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 109.776
+There were 14 failures:
+1) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+2) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+3) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+4) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+5) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+6) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+7) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+8) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+9) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+10) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+11) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=false](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+12) optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=true](com.bellfamily.bastischool.MathsGuidanceLayoutTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.MathsGuidanceLayoutTest.optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText(MathsGuidanceLayoutTest.kt:79)
+13) groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en](com.bellfamily.bastischool.HomeMathsNavigationTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)
+14) groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de](com.bellfamily.bastischool.HomeMathsNavigationTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 5000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:306)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow$lambda$11(NativeReviewCapture.kt:58)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.$r8$lambda$sRvgvV36aokxI6Otl_gEUC4x1-w(Unknown Source:0)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt$$ExternalSyntheticLambda7.invoke(D8$$SyntheticClass:0)
+	at com.bellfamily.bastischool.NativeArtworkReadinessKt.withNativeFailureDiagnostics(NativeArtworkReadiness.kt:21)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.awaitNativeReviewWindow(NativeReviewCapture.kt:55)
+	at com.bellfamily.bastischool.NativeReviewCaptureKt.captureNativeDisplayReview(NativeReviewCapture.kt:39)
+	at com.bellfamily.bastischool.HomeMathsNavigationTest.groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition(HomeMathsNavigationTest.kt:46)
+
+FAILURES!!!
+Tests run: 18,  Failures: 14
+
+
+INSTRUMENTATION_CODE: -1
