@@ -13,10 +13,10 @@ daily experience, starting with [Maths browsing clarity](docs/home-maths-2026-12
 Published CI readiness (`ff54677`, run 217) and Home-card readability
 (`ff2b83d`, run 218) passed hosted checks. The latter includes 59 Android cases,
 63 browser cases and the build/tooling checks. The bounded Counting Tray/Build 5/10
-first-use guidance follow-up is recorded in
+first-use guidance follow-up passed hosted run 219 at `8a908c6` and is recorded in
 [its review](docs/maths-guidance-2026-12-11/README.md); child/physical acceptance
 remains separate. Next refinements cover remaining first-use gaps, Options
-presentation and recovery. Later checkpoints improve maintainability and introduce a small
+presentation and recovery. The bounded [Options presentation/recovery follow-up](docs/options-2026-12-11/README.md) records the current local candidate. Later checkpoints improve maintainability and introduce a small
 curated Today’s Adventure using existing content.
 
 ## Established baseline

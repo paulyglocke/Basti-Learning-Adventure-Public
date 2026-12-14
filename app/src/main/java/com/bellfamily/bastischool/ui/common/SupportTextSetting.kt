@@ -26,8 +26,8 @@ fun SupportTextSetting(language: String, enabled: Boolean, onChange: (Boolean) -
                 modifier = Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
             Switch(checked = enabled, onCheckedChange = null)
         }
-        Text(if (german) "Vergrößert Hinweise und Hilfetexte in Präpositionen, Jahreszeiten, Wilmas Woche und Wortschatz. Die Schriftgröße deines Geräts gilt zusätzlich."
-            else "Enlarges hints and retry guidance in Prepositions, Seasons, Wilma’s Week and Vocabulary Booster. Your device’s text size still applies.",
+        Text(if (german) "Vergrößert Hinweise und Hilfetexte. Die Schriftgröße deines Geräts gilt zusätzlich."
+            else "Enlarges hints and retry guidance. Your device’s text size still applies.",
             style = MaterialTheme.typography.bodyMedium)
     }
 }

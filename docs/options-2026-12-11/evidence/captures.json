@@ -1,0 +1,26 @@
+{
+  "options-en-phone-language": {
+    "sha256": "86ec321d2c7f52472d81b11afa638378d3a3a7e7ed1d7158b0b7cc8bdafb4f2c",
+    "matches_device": true
+  },
+  "options-de-large-language": {
+    "sha256": "ec56ede3a23506a67c0455e69ddffc0279b821c276c1fc6ab4f2a6a02c568486",
+    "matches_device": true
+  },
+  "options-de-short-reset": {
+    "sha256": "d0e53a98f9b4c64cb4b7aeb7e6e12435c3ccd274d28a3c68b5479df25ef6dd42",
+    "matches_device": true
+  },
+  "options-en-tablet-reset": {
+    "sha256": "ce282e680c1ae8c31196cb13f94494198aa41854dc53962e83701bbbf351da8f",
+    "matches_device": true
+  },
+  "options-production-de-language": {
+    "sha256": "a21d3467a771e87f02568901964b56fc9da63652e5280a825b19a3cd7921e903",
+    "matches_device": true
+  },
+  "options-production-de-number": {
+    "sha256": "fb4b72207d9fa39662c8ed711f9723646a0ccfb73162ab1569e9a6655ff99717",
+    "matches_device": true
+  }
+}

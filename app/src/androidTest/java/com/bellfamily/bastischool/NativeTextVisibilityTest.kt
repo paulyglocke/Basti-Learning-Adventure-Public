@@ -25,6 +25,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.junit.runners.Parameterized
+import com.bellfamily.bastischool.ui.options.NativeOptions
 import com.bellfamily.bastischool.ui.home.HomeBrowseScreen
 
 @RunWith(Parameterized::class)

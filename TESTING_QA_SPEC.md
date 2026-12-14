@@ -1,3 +1,15 @@
+## Options presentation — verified 2026-12-13
+
+Local JVM **754/754**, both debug APKs and lint pass (0 errors, 7 warnings,
+2 information). Final focused emulator **19/19**, no failures/errors/skips, covers
+eight new layout cases, one new settings/partial-round recovery route, existing
+support-text settings, Maths/native/legacy compatibility and startup. Earlier
+strict text and exact-pixel fixture failures are retained and distinguished.
+Six device-hash-verified captures; two visually reviewed. Raw elapsed time includes
+host/session pause and is not a performance result. Hosted candidate and physical/
+child/assistive/audible acceptance remain pending. Preceding hosted run 219 passed.
+[Review, source/APK identities and original/final evidence](docs/options-2026-12-11/README.md).
+
 ## Construction guidance — 2026-12-11
 
 Local JVM **754/754**, both APKs/lint pass (0 errors, 7 warnings, 2 information).

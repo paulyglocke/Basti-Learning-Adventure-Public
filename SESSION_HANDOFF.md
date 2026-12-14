@@ -1,3 +1,36 @@
+# Options presentation and recovery — 2026-12-11–13
+
+Owner requested the next task after publishing `8a908c6`. Its hosted run 219 passed
+build/Android/browser; signed distribution skipped. This candidate extracts only
+Options presentation into `ui/options/NativeOptions.kt`, reuses the Home design
+system and shared secondary action, groups six settings sections and replaces
+small chips with wrapped, minimum-56dp single radio targets. Existing language
+labels, settings keys/values, save/sync/reset callbacks, shell headers/Back and
+learning state ownership remain unchanged. Reading-support copy no longer lists an
+incomplete set of consumers. [Review/evidence](docs/options-2026-12-11/README.md).
+
+Full JVM **754/754**, both APKs/lint pass (0 errors, 7 warnings, 2 information).
+Final Android **19/19**, zero failures/errors/skips. Raw 5,059.639s includes long
+host/session pause, not a performance measurement. Eight new EN/DE/1×–2× layouts
+cover every section, minimum targets, radio semantics, exact callbacks, keyboard,
+custom stored maximum and reset. New real route covers preferences/relaunch,
+visible Options context through recreation, reset epoch, sound compatibility and
+exact partial five-task tray on return after selecting ten for future rounds.
+Existing support-text component/Prepositions route, two Maths/tray routes, egg
+route, startup and retained Numbers/WebView Options/recreation also pass.
+Six final PNGs device-hash verified; German 2× and production DE visually reviewed.
+CI adds nine cases to the existing selection (80 expected); current hosted/full
+configured selection/physical/child/assistive/audible acceptance is not claimed.
+Initial import failure, initial 12/19 and diagnostic 2/9 remain intact. Six strict
+text guards exposed paragraph/widget-width mismatch, resolved by full-width copy
+without removing guards. New exact-scroll assertion was corrected to preserve the
+same visible control rather than pixels; no runtime scroll fix is claimed.
+Restoration completed 2026-12-14 after the server interruption: all 89 original paths/bytes and recorded settings match; generated runtime data retained in cache/options-20261211-generated. Owned emulator closed gracefully. Tested source hashes still match.
+Owner requested commit and push of this validated checkpoint; hosted confirmation remains pending. Next: owner review and remaining recovery or
+first-use gaps under checkpoint 2, with device acceptance still owner-managed.
+
+---
+
 # Construction guidance — 2026-12-11
 
 Owner requested the next consolidation refinement: first-use guidance for Counting

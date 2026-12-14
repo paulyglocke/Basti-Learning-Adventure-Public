@@ -67,6 +67,20 @@ or imposing line/height limits. This improves long-word wrapping at large text;
 stacking also increases card height/scrolling. Grid column selection is unchanged.
 [Local validation and acceptance limits](docs/home-cards-2026-12-04/README.md).
 
+### Options presentation — 2026-12-11
+
+Options uses the shared Home design tokens in a separate presentation file, while
+the shell retains preference storage/synchronization and origin/Back behavior.
+Language, audio, reading support, round length, number level and introduction reset
+have separate headed sections. Selected choices have one radio target at least
+56dp high, explicit selection and natural wrapping. Long choices stack; the page
+scrolls within a 760dp reading-width cap. Introduction reset explains its future
+eligibility effect and uses the existing callback without speaking or erasing work.
+No setting value, round/session schema, navigation or audio policy changes.
+Recreation preserves visible Options context; exact pixel scroll positioning is
+not a contract. Back retains the existing exact originating destination/partial
+round. [Review and validation](docs/options-2026-12-11/README.md).
+
 ## Home and progressive disclosure
 
 Long-term organisation:

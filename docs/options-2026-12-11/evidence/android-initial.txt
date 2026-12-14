@@ -1,0 +1,438 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.OptionsLayoutTest:
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-phone]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Overflow in options-section-numbers/phone/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-phone](com.bellfamily.bastischool.OptionsLayoutTest):
+java.lang.AssertionError: Overflow in options-section-numbers/phone/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-phone]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-large]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-large]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-short]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Overflow in options-section-round/short/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-short](com.bellfamily.bastischool.OptionsLayoutTest):
+java.lang.AssertionError: Overflow in options-section-round/short/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-short]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-tablet]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Overflow in options-section-round/tablet/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-tablet](com.bellfamily.bastischool.OptionsLayoutTest):
+java.lang.AssertionError: Overflow in options-section-round/tablet/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-tablet]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-phone]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Overflow in options-section-numbers/phone/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-phone](com.bellfamily.bastischool.OptionsLayoutTest):
+java.lang.AssertionError: Overflow in options-section-numbers/phone/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-phone]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-large]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-large]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-short]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Overflow in options-section-numbers/short/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-short](com.bellfamily.bastischool.OptionsLayoutTest):
+java.lang.AssertionError: Overflow in options-section-numbers/short/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-short]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-tablet]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Overflow in options-section-round/tablet/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-tablet](com.bellfamily.bastischool.OptionsLayoutTest):
+java.lang.AssertionError: Overflow in options-section-round/tablet/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+
+INSTRUMENTATION_STATUS: test=optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-tablet]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsRecoveryTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.OptionsRecoveryTest:
+INSTRUMENTATION_STATUS: test=optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.OptionsRecoveryTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<2711.0> but was:<2669.0>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:577)
+	at org.junit.Assert.assertEquals(Assert.java:701)
+	at com.bellfamily.bastischool.OptionsRecoveryTest.optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound(OptionsRecoveryTest.kt:50)
+
+INSTRUMENTATION_STATUS: stream=
+Error in optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound(com.bellfamily.bastischool.OptionsRecoveryTest):
+java.lang.AssertionError: expected:<2711.0> but was:<2669.0>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:577)
+	at org.junit.Assert.assertEquals(Assert.java:701)
+	at com.bellfamily.bastischool.OptionsRecoveryTest.optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound(OptionsRecoveryTest.kt:50)
+
+INSTRUMENTATION_STATUS: test=optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.common.SupportTextSettingTest:
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[en-1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[en-1]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[de-1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[de-1]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[de-0]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[de-0]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[de-8]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=settingScalesOnlySupportAndKeepsLongTextActionsAndSwitchAccessible[de-8]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingRouteTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.common.SupportTextSettingRouteTest:
+INSTRUMENTATION_STATUS: test=preferenceSurvivesRecreationAndRelaunchWithoutChangingSession
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.common.SupportTextSettingRouteTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=preferenceSurvivesRecreationAndRelaunchWithoutChangingSession
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.HomeMathsNavigationTest:
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeMathsNavigationTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest:
+INSTRUMENTATION_STATUS: test=bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.MainActivityStartupTest:
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeProductionNavigationTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.HomeProductionNavigationTest:
+INSTRUMENTATION_STATUS: test=numbersWebContentAndExactQuestionSurviveOptionsAndRecreation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeProductionNavigationTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=19
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=numbersWebContentAndExactQuestionSurviveOptionsAndRecreation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 44.69
+There were 7 failures:
+1) optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-phone](com.bellfamily.bastischool.OptionsLayoutTest)
+java.lang.AssertionError: Overflow in options-section-numbers/phone/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+2) optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-short](com.bellfamily.bastischool.OptionsLayoutTest)
+java.lang.AssertionError: Overflow in options-section-round/short/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+3) optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-tablet](com.bellfamily.bastischool.OptionsLayoutTest)
+java.lang.AssertionError: Overflow in options-section-round/tablet/false
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+4) optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-phone](com.bellfamily.bastischool.OptionsLayoutTest)
+java.lang.AssertionError: Overflow in options-section-numbers/phone/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+5) optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-short](com.bellfamily.bastischool.OptionsLayoutTest)
+java.lang.AssertionError: Overflow in options-section-numbers/short/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+6) optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-tablet](com.bellfamily.bastischool.OptionsLayoutTest)
+java.lang.AssertionError: Overflow in options-section-round/tablet/true
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at com.bellfamily.bastischool.OptionsLayoutTest.readable(OptionsLayoutTest.kt:39)
+	at com.bellfamily.bastischool.OptionsLayoutTest.optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText(OptionsLayoutTest.kt:66)
+7) optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound(com.bellfamily.bastischool.OptionsRecoveryTest)
+java.lang.AssertionError: expected:<2711.0> but was:<2669.0>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:577)
+	at org.junit.Assert.assertEquals(Assert.java:701)
+	at com.bellfamily.bastischool.OptionsRecoveryTest.optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound(OptionsRecoveryTest.kt:50)
+
+FAILURES!!!
+Tests run: 19,  Failures: 7
+
+
+INSTRUMENTATION_CODE: -1

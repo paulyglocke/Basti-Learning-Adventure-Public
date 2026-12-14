@@ -1,0 +1,24 @@
+{
+  "tests": 754,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "lint": {
+    "Error": 0,
+    "Warning": 7,
+    "Information": 2
+  },
+  "sha256": {
+    "app/build/outputs/apk/debug/app-debug.apk": "685458d13cfb2eac6c760fe05dd786ae1747e6729ef954ed7bee55f7d60f2d3e",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "a79768e9fbbf20b398a74587c4ad6662041e49ed9bae82a79424afaa154d1c87",
+    ".github/workflows/build-apk.yml": "691c33b8b1e76dc593e5a5e4b8b6af88b5dac19688b3a463b95a91796fa4d563",
+    "BACKLOG.md": "8bb455765531902b84dfa4f47b74c9120f7246de4cb6c614b727e05f8734b0ff",
+    "UX_NAVIGATION_SPEC.md": "397bc48f4ec217dd8ee42749b008b49dbda8194205166300649ab135bb7f0c1b",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NativeTextVisibilityTest.kt": "ad35e9c02b486516d498aac6ed377aa943baee53b7f0fd0f90a1939403052f36",
+    "app/src/main/java/com/bellfamily/bastischool/MainActivity.kt": "c1d27210e413bb86d73d908b35a517452c97181998585c6860fb285606b5e125",
+    "app/src/main/java/com/bellfamily/bastischool/ui/common/SupportTextSetting.kt": "9656d1eea2ca1587d4429d5b6af0b933e39227e5aad39ecd032b03f88cc7a018",
+    "app/src/androidTest/java/com/bellfamily/bastischool/OptionsLayoutTest.kt": "596e511ddd66f8f7ea86c89e35a3470e720784b19e87132a6483cb688cad7c69",
+    "app/src/androidTest/java/com/bellfamily/bastischool/OptionsRecoveryTest.kt": "f75dd8db555b867a38dcf6b6fdba8e0b3f5cd7d047f893c2a95413fac10b4c22",
+    "app/src/main/java/com/bellfamily/bastischool/ui/options/NativeOptions.kt": "1742ed27b491ce1afa2258e528f3cb24ae372305a2de4020c258b1f98781cf82"
+  }
+}

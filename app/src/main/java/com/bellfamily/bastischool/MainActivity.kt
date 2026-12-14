@@ -3,6 +3,7 @@ package com.bellfamily.bastischool
 import com.bellfamily.bastischool.ui.common.LocalLargerSupportText
 import com.bellfamily.bastischool.ui.common.SupportTextSetting
 import com.bellfamily.bastischool.ui.home.*
+import com.bellfamily.bastischool.ui.options.NativeOptions
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import android.app.Activity
 import android.content.Context
@@ -1451,39 +1452,5 @@ class MainActivity : ComponentActivity() {
     override fun onResume() { super.onResume(); foreground = true; nativePositions.setVisible(navigation.screen == ShellScreen.PREPOSITIONS); nativeLetters.setVisible(navigation.screen == ShellScreen.LETTERS); nativeSeasons.setVisible(navigation.screen in setOf(ShellScreen.SEASONS, ShellScreen.SEASONS_CHOOSER)); nativeWilma.setVisible(navigation.screen in setOf(ShellScreen.WILMA_CHOOSER, ShellScreen.WILMA)); nativeVocabulary.setVisible(navigation.screen in setOf(ShellScreen.VOCABULARY, ShellScreen.VOCABULARY_CHOOSER)); nativeMonths.setVisible(navigation.screen in monthScreens, monthsMode(navigation.screen)); nativeClock.setVisible(navigation.screen in listOf(ShellScreen.CLOCK, ShellScreen.CLOCK_MAKE), navigation.screen == ShellScreen.CLOCK_MAKE); nativeSubitising.setVisible(navigation.screen == ShellScreen.SUBITISING); nativeQuantityMatch.setVisible(navigation.screen == ShellScreen.QUANTITY_MATCH); nativeCompareQuantity.setVisible(navigation.screen == ShellScreen.COMPARE_QUANTITY); nativeNumberOrder.setVisible(navigation.screen == ShellScreen.NUMBER_ORDER); nativeAddition.setVisible(navigation.screen == ShellScreen.ADD_TOGETHER); nativeAdditionChallenge.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeAdditionChallenge.setVisible(navigation.screen == ShellScreen.ADD_CHALLENGE); nativeSubtraction.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeSubtraction.setVisible(navigation.screen == ShellScreen.SUBTRACTION); nativeMixedAddition.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeMixedAddition.setVisible(navigation.screen == ShellScreen.MIXED_ADDITION); nativeMakeFive.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeMakeFive.setVisible(navigation.screen == ShellScreen.MAKE_FIVE); nativeFollow.setVisible(navigation.screen in setOf(ShellScreen.FOLLOW_LEVELS, ShellScreen.FOLLOW_INSTRUCTIONS, ShellScreen.FOLLOW_TWO), when (navigation.screen) { ShellScreen.FOLLOW_INSTRUCTIONS -> FollowLevel.ONE; ShellScreen.FOLLOW_TWO -> FollowLevel.TWO; else -> null }); nativeColours.setVisible(navigation.screen in setOf(ShellScreen.COLOURS_CHOOSER, ShellScreen.COLOURS_EXPLORE, ShellScreen.COLOURS_FIND, ShellScreen.RAINBOW_EXPLORE), navigation.screen == ShellScreen.COLOURS_FIND); nativeRainbowOrder.setVisible(navigation.screen == ShellScreen.RAINBOW_ORDER); nativeColourMatch.setVisible(navigation.screen == ShellScreen.COLOURS_MATCH); nativeFourColourSort.setVisible(navigation.screen == ShellScreen.FOUR_COLOUR_SORT); nativeColourSort.setVisible(navigation.screen in setOf(ShellScreen.COLOUR_SORT, ShellScreen.COLOUR_SORT_FROM_CHOOSER)); nativeAnimalGroups.setVisible(navigation.screen == ShellScreen.ANIMAL_GROUPS); nativeOceanExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeOceanExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.OCEAN_EXPLORE)); nativeWoodlandExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeWoodlandExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.WOODLAND_EXPLORE)); nativeUndergroundExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeUndergroundExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.UNDERGROUND_EXPLORE)); nativeFreshwaterExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeFreshwaterExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.FRESHWATER_EXPLORE)); nativeHabitatMatching.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeHabitatMatching.setVisible(navigation.screen == ShellScreen.HABITAT_MATCH); nativeWashHands.setVisible(navigation.screen == ShellScreen.WASH_HANDS); updateWebActivity() }
     override fun onDestroy() { celebrationSound.close(); disposeWebView(); tts?.shutdown(); tts = null; super.onDestroy() }
 }
-
-@OptIn(ExperimentalLayoutApi::class)
-@Composable
-internal fun NativeOptions(language: String, audioMode: String, round: Int, numberMax: Int, padding: PaddingValues, audioStatus: String, largerSupportText: Boolean, onLargerSupportText: (Boolean) -> Unit, onLanguage: (String) -> Unit, onAudioMode: (String) -> Unit, onRound: (Int) -> Unit, onNumberMax: (Int) -> Unit, onResetTutorials: () -> Unit) {
-    Column(Modifier.fillMaxSize().testTag("options-screen").padding(padding).padding(16.dp).background(Color(0xFFF9FCFE)).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-        Text(if (language == "de") "Optionen" else "Options", fontSize = 30.sp, fontWeight = FontWeight.Black, color = Ink)
-        SettingCard(if (language == "de") "Sprache" else "Language") {
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) { FilterChip(selected = language == "en", onClick = { onLanguage("en") }, label = { Text("🇬🇧 English") }); FilterChip(selected = language == "de", onClick = { onLanguage("de") }, label = { Text("🇩🇪 Deutsch") }) }
-        }
-        SettingCard(if (language == "de") "Audio-Hilfe" else "Audio guidance") {
-            if (audioStatus != "ready") Text(if (language == "de")
-                "Sprachausgabe: Bitte installierte Offline-Stimmen für Englisch und Deutsch in den Geräte-Einstellungen prüfen. Nach Änderungen die App neu starten."
-                else "Speech: Check installed offline English and German voices in device settings. Restart the app after changes.")
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                FilterChip(selected = audioMode == "all", onClick = { onAudioMode("all") }, label = { Text(if (language == "de") "Alles vorlesen" else "Read everything") })
-                FilterChip(selected = audioMode == "questions", onClick = { onAudioMode("questions") }, label = { Text(if (language == "de") "Nur Fragen und Anweisungen" else "Questions and instructions only") })
-                FilterChip(selected = audioMode == "off", onClick = { onAudioMode("off") }, label = { Text(if (language == "de") "Ton aus" else "Sound off") })
-                Button(onClick = onResetTutorials) { Text(if (language == "de") "Einführungen wieder anhören" else "Replay activity introductions") }
-            }
-        }
-        SupportTextSetting(language, largerSupportText, onLargerSupportText)
-        SettingCard(if (language == "de") "Fragen pro Runde" else "Questions per round") {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) { FilterChip(selected = round == 5, onClick = { onRound(5) }, label = { Text("5") }, modifier = Modifier.testTag("options-round-5")); FilterChip(selected = round == 10, onClick = { onRound(10) }, label = { Text("10") }, modifier = Modifier.testTag("options-round-10")) }
-        }
-        SettingCard(if (language == "de") "Zahlen-Level" else "Number level") {
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) { listOf(10, 20, 50, 100).forEach { max -> FilterChip(selected = numberMax == max, onClick = { onNumberMax(max) }, label = { Text(max.toString()) }) } }
-            Text(if (language == "de") "Aktuelles Maximum: $numberMax" else "Current maximum: $numberMax", modifier = Modifier.padding(top = 8.dp), fontWeight = FontWeight.Bold)
-            Text(if(language=="de") "Gilt für Zahlen und Zahlenfragen im Gemischten Abenteuer. Andere Aktivitäten haben eigene Zahlenbereiche."
-                else "Applies to Numbers and number questions in Mixed Adventure. Other activities use their own number ranges.")
-        }
-    }
-}
-
-@Composable private fun SettingCard(title: String, content: @Composable () -> Unit) { Card(colors = CardDefaults.cardColors(containerColor = Color.White), elevation = CardDefaults.cardElevation(defaultElevation = 3.dp)) { Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { Text(title, fontSize = 20.sp, fontWeight = FontWeight.Black, color = Ink); HorizontalDivider(); content() } } }
 
 private val BastiColors = androidx.compose.material3.lightColorScheme(primary = Color(0xFF2E7D5B), secondary = Color(0xFFE59D28), background = Color(0xFFF9FCFE), surface = Color.White, onSurface = Ink)
