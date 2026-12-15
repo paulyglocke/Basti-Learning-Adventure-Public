@@ -1,0 +1,21 @@
+/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py:105: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  if value: return value
+tray-en PASS 9034 -> 9305
+Traceback (most recent call last):
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 278, in <module>
+    Probe(args.serial).run(cases)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 247, in run
+    results=[self.case(kind,lang) for kind,lang in cases]
+             ~~~~~~~~~^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 161, in case
+    self.text('Numbers & Maths' if lang=='en' else 'Zahlen & Rechnen')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 121, in text
+    return self.click(lambda n: text in (n.get('text',''), n.get('content-desc','')) or
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      text in n.get('text','').splitlines(), text)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 118, in click
+    raise AssertionError('Missing control: ' + label)
+AssertionError: Missing control: Zahlen & Rechnen

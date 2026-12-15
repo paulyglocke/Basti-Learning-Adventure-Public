@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 253, in <module>
+    Probe(args.serial).run(cases)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 222, in run
+    results=[self.case(kind,lang) for kind,lang in cases]
+             ~~~~~~~~~^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 137, in case
+    self.shell('run-as',PACKAGE,'sh','-c',f"'if [ -d {path} ]; then mv {path} {stash}/journal-before; fi'")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 71, in shell
+    def shell(self, *args): return self.call('shell', *args).decode().strip()
+                                   ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 68, in call
+    return subprocess.run(self.adb + list(map(str, args)), check=True, capture_output=True,
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          timeout=45, **kwargs).stdout
+                          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/Users/paulbell/Library/Android/sdk/platform-tools/adb', '-s', 'emulator-5554', 'shell', 'run-as', 'com.bellfamily.bastischool', 'sh', '-c', "'if [ -d no_backup/counting-tray-session ]; then mv no_backup/counting-tray-session cache/process-recovery-20261214-generated/tray-en/journal-before; fi'"]' returned non-zero exit status 1.

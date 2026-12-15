@@ -1,0 +1,452 @@
+[
+  {
+    "case": "tray-en",
+    "old_pid": "10257",
+    "new_pid": "10659",
+    "task_id": "1626",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "TRAY",
+      "session": "e4917ce6-3748-414f-8747-212b5bd6b3c0",
+      "round": "FIVE",
+      "language": "ENGLISH",
+      "index": 0,
+      "mask": 1,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        2,
+        4,
+        5,
+        3,
+        1
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 2815\nWaitTime: 2817\nComplete",
+    "screenshot_sha256": "93f39773ce3b5cf089537bede5f1b2662859ad27b6b020a8ec3333be6df2df27"
+  },
+  {
+    "case": "tray-de",
+    "old_pid": "10788",
+    "new_pid": "11220",
+    "task_id": "1627",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "TRAY",
+      "session": "0e0e5188-1523-4c6f-b63b-9b068c0123dd",
+      "round": "FIVE",
+      "language": "GERMAN",
+      "index": 0,
+      "mask": 1,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 1713\nWaitTime: 1715\nComplete",
+    "screenshot_sha256": "930c87a54b9e4795297311303007bf5bb32f770c33246438a0f752b993b82c99"
+  },
+  {
+    "case": "five-en",
+    "old_pid": "11351",
+    "new_pid": "11755",
+    "task_id": "1628",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "FIVE",
+      "session": "bbaf03cb-bbe8-4a4d-8ee2-0e98be69a8b7",
+      "round": "FIVE",
+      "language": "ENGLISH",
+      "index": 0,
+      "mask": 16,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        4,
+        3,
+        2,
+        1,
+        4
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 1708\nWaitTime: 1710\nComplete",
+    "screenshot_sha256": "adae4a77cf8f150312ddcda1de7548b0edd81f2608c0075aac173fe4cc3471dc"
+  },
+  {
+    "case": "five-de",
+    "old_pid": "11885",
+    "new_pid": "12291",
+    "task_id": "1629",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "FIVE",
+      "session": "4978e282-1b03-4846-8885-ef50f455269d",
+      "round": "FIVE",
+      "language": "GERMAN",
+      "index": 0,
+      "mask": 16,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        4,
+        2,
+        1,
+        3,
+        1
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 1870\nWaitTime: 1872\nComplete",
+    "screenshot_sha256": "11eda33d6eb39581e3f958bb09d8c1501fbd1bffc109526c9c655f97de36961e"
+  },
+  {
+    "case": "ten-en",
+    "old_pid": "12421",
+    "new_pid": "12824",
+    "task_id": "1630",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "TEN",
+      "session": "4bb85a52-ba6d-4931-a2f4-2d53190adf35",
+      "round": "FIVE",
+      "language": "ENGLISH",
+      "index": 0,
+      "mask": 64,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        6,
+        7,
+        9,
+        2,
+        1
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 1913\nWaitTime: 1914\nComplete",
+    "screenshot_sha256": "1df1f633504c568ee0b9222d19b8765061c04fd13c8010cf22c9781353b3d49e"
+  },
+  {
+    "case": "ten-de",
+    "old_pid": "12955",
+    "new_pid": "13385",
+    "task_id": "1631",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "TEN",
+      "session": "f2563f08-f642-4739-9523-6dc2e220e1a5",
+      "round": "FIVE",
+      "language": "GERMAN",
+      "index": 0,
+      "mask": 2,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        1,
+        7,
+        6,
+        2,
+        4
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 2126\nWaitTime: 2128\nComplete",
+    "screenshot_sha256": "fab9a16acb6b60357dac32ca1fb7360d37c3b19544c06355dd93024935a3388b"
+  }
+]

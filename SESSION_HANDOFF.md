@@ -1,3 +1,33 @@
+# Controlled process-death recovery — 2026-12-14–15
+
+Owner requested the next task after publishing Options at `6813f20`. Its hosted
+run 220 passed build/Android/browser. No application source changes in this slice.
+External owned-emulator probe now verifies actual PID termination/replacement,
+same Android task, Options origin and exact journal/progress preservation for
+committed unsubmitted partial groups in Counting Tray/Build 5/Build 10, EN/DE.
+[Review, complete logs, original attempts and gallery](docs/process-recovery-2026-12-14/README.md).
+
+Final **6/6** process cases pass, **6/6** pure guard/decoder/saved-state tests pass.
+Setup uses real Options callbacks, requires STOPPED + Android saved-state Bundle
+before the app-UID SIGKILL, proves old PID absent and new PID different, then restores
+Options/Back and the identical partial work. Native code, schema, IDs and progress
+semantics are unchanged. The installed APK matches the validated Options candidate.
+No Gradle/JVM/instrumentation suite was rerun for unchanged app code; this adds new
+external process evidence and a deterministic Python guard step to CI. Six screenshots
+are direct device PNG streams with hashes; three representative images reviewed.
+
+Initial hierarchy-path, card-label, preservation-namespace, ineffective am-kill and
+language-setup attempts remain separate. One Home-after-kill attempt lacked saved-
+state/open-Options provenance; its exact cause is unproven, not an app fix claim.
+Final preconditions are explicit; no timeout extension or removed PID/task/journal/
+progress assertion. Partial groups only, Sound Off: not low-memory timing, in-flight
+writes, completed/answered states, audible silent-return or physical S24/Fire proof.
+All 89 original paths/bytes and settings restored/verified, generated data retained.
+Owner requested commit and push of this validated checkpoint; hosted confirmation of the added guard step remains pending. Next: review this bounded checkpoint, then
+remaining first-use/recovery gaps; owner-managed device acceptance remains open.
+
+---
+
 # Options presentation and recovery — 2026-12-11–13
 
 Owner requested the next task after publishing `8a908c6`. Its hosted run 219 passed

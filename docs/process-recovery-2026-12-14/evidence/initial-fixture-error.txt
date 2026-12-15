@@ -1,0 +1,1 @@
+Initial tray-en attempt failed before UI interaction: uiautomator dump /dev/tty returned no XML hierarchy. The finally block restored all 89 files and settings (observed restoration JSON). No process-death experiment ran in that attempt. The fixture now uses an explicit dump file, as established device capture scripts do.

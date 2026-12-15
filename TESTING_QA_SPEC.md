@@ -1,3 +1,16 @@
+## Controlled process-death probe — 2026-12-15
+
+Published Options APK `6813f20` matches the tested installed SHA-256; hosted run 220
+passed. External API35 owned-emulator cases **6/6** pass: Counting Tray/Build 5/Build 10
+in EN/DE, one unsubmitted addition, real Options entry, background STOPPED/saved
+Bundle, app-UID SIGKILL, absent old PID, different new PID, same task, restored Options
+origin and unchanged journal/shared-progress bytes. Pure probe guards **6/6** pass
+and are added to CI; the process matrix itself is not a hosted CI result. Application
+code is unchanged. Earlier fixture failures remain qualified separately. All 89
+original files/settings restored. Physical/low-memory/in-flight-write/completed-state,
+child/assistive/audible/upgrade gates remain separate.
+[Exact results, provenance, unsuccessful attempts and screenshots](docs/process-recovery-2026-12-14/README.md).
+
 ## Options presentation — verified 2026-12-13
 
 Local JVM **754/754**, both debug APKs and lint pass (0 errors, 7 warnings,

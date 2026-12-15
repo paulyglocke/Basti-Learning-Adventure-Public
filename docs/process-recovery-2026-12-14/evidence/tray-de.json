@@ -1,0 +1,75 @@
+{
+  "case": "tray-de",
+  "old_pid": "10788",
+  "new_pid": "11220",
+  "task_id": "1627",
+  "same_task": true,
+  "journal_unchanged": true,
+  "progress_unchanged": true,
+  "state": {
+    "level": "TRAY",
+    "session": "0e0e5188-1523-4c6f-b63b-9b068c0123dd",
+    "round": "FIVE",
+    "language": "GERMAN",
+    "index": 0,
+    "mask": 1,
+    "completed": false,
+    "acknowledged": false,
+    "targets": [
+      3,
+      4,
+      5,
+      1,
+      2
+    ],
+    "results": [
+      {
+        "attempts": 0,
+        "wrong": 0,
+        "solved": false,
+        "checked": -1,
+        "replays": 0,
+        "hint": false,
+        "parent": false
+      },
+      {
+        "attempts": 0,
+        "wrong": 0,
+        "solved": false,
+        "checked": -1,
+        "replays": 0,
+        "hint": false,
+        "parent": false
+      },
+      {
+        "attempts": 0,
+        "wrong": 0,
+        "solved": false,
+        "checked": -1,
+        "replays": 0,
+        "hint": false,
+        "parent": false
+      },
+      {
+        "attempts": 0,
+        "wrong": 0,
+        "solved": false,
+        "checked": -1,
+        "replays": 0,
+        "hint": false,
+        "parent": false
+      },
+      {
+        "attempts": 0,
+        "wrong": 0,
+        "solved": false,
+        "checked": -1,
+        "replays": 0,
+        "hint": false,
+        "parent": false
+      }
+    ]
+  },
+  "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 1713\nWaitTime: 1715\nComplete",
+  "screenshot_sha256": "930c87a54b9e4795297311303007bf5bb32f770c33246438a0f752b993b82c99"
+}

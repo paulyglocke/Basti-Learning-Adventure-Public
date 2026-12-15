@@ -40,6 +40,8 @@ jobs:
         run: python3 tools/generate_verbs.py --check
       - name: Test CI version policy
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Test process-recovery probe guards
+        run: python3 -m unittest discover -s docs/process-recovery-2026-12-14 -p 'test_*.py'
       - name: Test and build development APK
         run: ./gradlew testDebugUnitTest assembleDebug assembleDebugAndroidTest compileDebugAndroidTestKotlin lintDebug --console=plain
       - name: Verify release guards without secrets

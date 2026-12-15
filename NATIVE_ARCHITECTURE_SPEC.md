@@ -291,6 +291,13 @@ Keep learning history local, without accounts or analytics. Before storing it, r
 - Later checkpoints should include content/schema version, task identity or sufficient deterministic inputs, phase and support state. Incompatible checkpoints must safely restart rather than reconstruct a different question under the same attempt ID.
 - During transition, give each WebView an explicit destination lifetime and release it when no longer needed; cancel bridge work and pending narration before disposal.
 
+Controlled emulator evidence is now available for committed partial Counting Tray
+and Build 5/10 groups in EN/DE after background Activity state is saved, followed by
+app-UID process termination and same-task restoration through Options. It verifies
+exact journal/progress bytes and PID replacement without changing runtime behavior.
+[Probe scope and remaining recovery gates](docs/process-recovery-2026-12-14/README.md).
+This does not establish physical, arbitrary in-flight-write or low-memory timing behavior.
+
 ### Current legacy recovery implementation (P0)
 
 The shell now owns a small `ShellNavigation` route with an Options origin. Options retains one hidden, paused WebView; Home disposes it. Both Back controls delegate to the lesson-aware legacy path. A pending Back is coalesced, and Options taps are ignored until that Back settles; owner checks and a revision gate reject obsolete callbacks.

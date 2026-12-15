@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 257, in <module>
+    Probe(args.serial).run(cases)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 226, in run
+    results=[self.case(kind,lang) for kind,lang in cases]
+             ~~~~~~~~~^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 175, in case
+    self.wait(lambda: not self.pid(),'old process absent')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py", line 98, in wait
+    raise AssertionError('Timed out: ' + label)
+AssertionError: Timed out: old process absent

@@ -1,0 +1,77 @@
+[
+  {
+    "case": "tray-en",
+    "old_pid": "5795",
+    "new_pid": "6057",
+    "task_id": "1621",
+    "same_task": true,
+    "journal_unchanged": true,
+    "progress_unchanged": true,
+    "state": {
+      "level": "TRAY",
+      "session": "46138387-b5f4-4008-a7f7-6975edbd9709",
+      "round": "FIVE",
+      "language": "ENGLISH",
+      "index": 0,
+      "mask": 1,
+      "completed": false,
+      "acknowledged": false,
+      "targets": [
+        5,
+        3,
+        4,
+        2,
+        1
+      ],
+      "results": [
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        },
+        {
+          "attempts": 0,
+          "wrong": 0,
+          "solved": false,
+          "checked": -1,
+          "replays": 0,
+          "hint": false,
+          "parent": false
+        }
+      ]
+    },
+    "launch": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.bellfamily.bastischool/.MainActivity }\nWarning: Activity not started, its current task has been brought to the front\nStatus: ok\nLaunchState: COLD\nActivity: com.bellfamily.bastischool/.MainActivity\nTotalTime: 1833\nWaitTime: 1836\nComplete",
+    "screenshot_sha256": "cf38a40017bebbaa43f790ba9ab3f4118f0158b81533c886030a995d5f3a6765"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "docs/process-recovery-2026-12-14/capture.py": "fafa44ba0e47b647d769a3d8ebb25efb6497b3d7a135ac8b96e2f8a39dc2607d",
+  "docs/process-recovery-2026-12-14/test_capture.py": "84eaf96a2d7a69e843b9b9bb5832e6245ba82ead2be3bb9a10c2485a9068071f",
+  ".github/workflows/build-apk.yml": "71ce9a5eb1162c25175ebbe0b8148477fb2042251a57065d41739704397afc93"
+}

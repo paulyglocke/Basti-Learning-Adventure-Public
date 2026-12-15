@@ -1,0 +1,14 @@
+tray-en configure through Options
+/Users/paulbell/Basti-Learning-Adventure-Public/docs/process-recovery-2026-12-14/capture.py:105: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  if value: return value
+tray-en PASS 10257 -> 10659
+tray-de configure through Options
+tray-de PASS 10788 -> 11220
+five-en configure through Options
+five-en PASS 11351 -> 11755
+five-de configure through Options
+five-de PASS 11885 -> 12291
+ten-en configure through Options
+ten-en PASS 12421 -> 12824
+ten-de configure through Options
+ten-de PASS 12955 -> 13385
