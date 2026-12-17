@@ -35,7 +35,7 @@ class QuantityChangeOwnerTest {
             main {vm.configure("en","questions",5);vm.replay()};settled()
             main {
                 assertEquals(1,created);assertEquals(1,engine.spoken.size)
-                assertEquals(QuantityChange.prompt(vm.state!!.task,vm.state!!.config).speech.en,engine.spoken.single().text)
+                assertEquals(QuantityChange.instruction(vm.state!!.task,vm.state!!.config).speech.en,engine.spoken.single().text)
                 vm.replay();vm.setVisible(false)
             };settled()
             lateinit var saved:QuantityChange.State

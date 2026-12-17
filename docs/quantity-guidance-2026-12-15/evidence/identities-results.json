@@ -1,0 +1,41 @@
+{
+  "tests": 757,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "lint": {
+    "Error": 0,
+    "Warning": 7,
+    "Information": 2
+  },
+  "base_commit": "ffe264369e8d8e1b0c21329419ebc7f42622060b",
+  "android": {
+    "tests": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 97.401,
+    "log": "android.txt"
+  },
+  "sha256": {
+    ".gitattributes": "d6e4571f49ed278839f264af9a309c228bab77ad3d5896a9b23cc53c1a5d95dc",
+    ".github/workflows/build-apk.yml": "c80e29dfe32e8c50fb58f9ca547f415567257e4d894f3d1002a5889a273ae149",
+    "BACKLOG.md": "38b571277355133e7087088cbad158f334dd39daf3a1ebd23486d85928e780dc",
+    "SESSION_HANDOFF.md": "f45c1e127a43445f6faca1af3cb9067adc1d05024c6f98060f8596d3cf7e2f67",
+    "UX_NAVIGATION_SPEC.md": "d2b76da170c9a2f579e175b67c030744fb228f685ea64ce1e2812e9c9e1d166c",
+    "VOICE_AUDIO_SPEC.md": "61f0aec06b391cdc3e18c74f2957d0bbc9a016e6163138c5ccc1aca910032c94",
+    "app/src/androidTest/java/com/bellfamily/bastischool/ui/quantitychange/QuantityChangeOwnerTest.kt": "2fc5cd405ae59444f875ff0e10ca2c270fb5a3e8b8c884214cf3e9d0ec910d4e",
+    "app/src/androidTest/java/com/bellfamily/bastischool/ui/quantitychange/QuantityChangeRouteTest.kt": "59edcbd133e47a5e6cbab3e1849806806fac5a0a26bbde0023824177bdbe1468",
+    "app/src/main/java/com/bellfamily/bastischool/learning/quantitychange/QuantityChange.kt": "c9af9ff3c91795fc7854176e90a68b17ba92022f9f28253d4c806ac1e66bdca7",
+    "app/src/main/java/com/bellfamily/bastischool/learning/quantitychange/QuantityChangeAudio.kt": "33f15d0c67a441b046318ec2501ae696d76834752541992fb19a3ebd82bf65ad",
+    "app/src/main/java/com/bellfamily/bastischool/ui/common/NativeConstructionExample.kt": "73ca63731ad3d209664ae756f5089387ca7309396837ed7007cc4452f639adcf",
+    "app/src/main/java/com/bellfamily/bastischool/ui/quantitychange/QuantityChangeScreen.kt": "0a6c0552130feb3fad14edf9cc523646f4770185320ee878c3ad4063d467b310",
+    "app/src/main/java/com/bellfamily/bastischool/ui/quantitychange/QuantityChangeViewModel.kt": "8172a876a83a35a48875246fca133b67dfb223f82c238842de56a322089f9311",
+    "app/src/test/java/com/bellfamily/bastischool/learning/quantitychange/QuantityGuidanceTest.kt": "041a1d51eb01e3b353a6314dafba5bae7b09a315f2e921b2919597a30503bd9b",
+    "app/src/androidTest/java/com/bellfamily/bastischool/QuantityGuidanceLayoutTest.kt": "581fe177ea05b1868b9806db25a3ecf048908fa1bd1262343b1e31981a5b7524",
+    "app/build/outputs/apk/debug/app-debug.apk": "6c3cf860e8396e31e6b3977cbd9ec1ddd4d5c03f354639d16699c68b926cd8cd",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "43cc4b81904f6ae7c5f4436ed032fd32146d38a425fe2f3fe9d8dfb810ba2504",
+    "docs/quantity-guidance-2026-12-15/README.md": "08439ad97a8886928ce54f5995141d93b6b689f60388dc1640df79734f5be561",
+    "docs/quantity-guidance-2026-12-15/index.html": "b2f9317aa3b556af711af26f5de494f01a3a326eab82a731b97ae1f20c8f1aa9"
+  }
+}

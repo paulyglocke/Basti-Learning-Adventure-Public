@@ -46,7 +46,11 @@ class QuantityChangeRouteTest {
                     compose.onNodeWithTag("quantity-change-start-${c.key}").performScrollTo().performClick();settled()
                     assertEquals(c,state().config);assertEquals(c.range.limit,state().tasks.size)
                     compose.onNodeWithTag("quantity-change-given-0",useUnmergedTree=true).assert(SemanticsMatcher.keyNotDefined(SemanticsActions.OnClick))
-                    val initial=state();click("quantity-change-slot-0");val edited=state()
+                    val initial=state();click("quantity-change-slot-0");val beforeHelp=state()
+                    click("quantity-change-help")
+                    assertEquals(beforeHelp.mask,state().mask);assertEquals(beforeHelp.undoMasks,state().undoMasks)
+                    assertEquals(0,state().current.attempts);assertTrue(state().current.support.hint)
+                    val edited=state()
                     assertEquals(0,edited.current.attempts);scenario.recreate();settled();assertEquals(edited,state())
                     if(c==ChangeConfig.all.first()) {
                         options();compose.onNodeWithText("🇩🇪 Deutsch").performClick();scenario.recreate()

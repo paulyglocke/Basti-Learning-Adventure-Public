@@ -31,12 +31,33 @@ object QuantityChange {
     fun label(id:ContentId)=VocabularyContent.item(id).text
     fun initialMask(task:ChangeTask)=QuantityWork.filled(task.start)
     fun target(task:ChangeTask,config:ChangeConfig)=task.start+config.mode.delta
-    fun prompt(task:ChangeTask,config:ChangeConfig):ContentText {
+    private fun taskPrompt(task:ChangeTask,config:ChangeConfig):ContentText {
         val en=when(task.start){0->"There are no animals yet.";1->"There is one animal.";else->"There are ${task.start} animals."}
         val de=when(task.start){0->"Hier sind noch keine Tiere.";1->"Hier ist ein Tier.";else->"Hier sind ${task.start} Tiere."}
-        return ContentText.plain("$en ${if(config.mode==ChangeMode.MORE)"Add one more animal."else"Take one animal away."} How many now? Change the group, then press Check.",
-            "$de ${if(config.mode==ChangeMode.MORE)"Lege ein Tier dazu."else"Nimm ein Tier weg."} Wie viele sind es jetzt? Verändere die Gruppe. Tippe dann auf Prüfen.")
+        return ContentText.plain("$en ${if(config.mode==ChangeMode.MORE)"Add one more animal."else"Take one animal away."} How many now?",
+            "$de ${if(config.mode==ChangeMode.MORE)"Lege ein Tier dazu."else"Nimm ein Tier weg."} Wie viele sind es jetzt?")
     }
+    fun prompt(task:ChangeTask,config:ChangeConfig)=taskPrompt(task,config).let {
+        ContentText.plain("${it.display.en} Change the group, then press Check.",
+            "${it.display.de} Verändere die Gruppe. Tippe dann auf Prüfen.")
+    }
+    fun controls(mode:ChangeMode)=ContentText.plain(
+        if(mode==ChangeMode.MORE) "Tap one empty space to add an animal. Count the new group, then press Check. Undo last move takes back your last change."
+        else "Tap one animal to take it away. Count what is left, then press Check. If none are left, that is zero. Undo last move takes back your last change.",
+        if(mode==ChangeMode.MORE) "Tippe auf ein leeres Feld, um ein Tier dazuzulegen. Zähle die neue Gruppe und tippe dann auf Prüfen. Du kannst den letzten Schritt rückgängig machen."
+        else "Tippe auf ein Tier, um es wegzunehmen. Zähle, wie viele übrig sind, und tippe dann auf Prüfen. Wenn keins übrig ist, sind es null. Du kannst den letzten Schritt rückgängig machen."
+    )
+    fun instruction(task:ChangeTask,config:ChangeConfig)=taskPrompt(task,config).let {
+        ContentText.plain("${it.display.en} ${controls(config.mode).display.en}",
+            "${it.display.de} ${controls(config.mode).display.de}")
+    }
+    fun exampleStart(mode:ChangeMode)=if(mode==ChangeMode.MORE)2 else 1
+    fun example(mode:ChangeMode)=ContentText.plain(
+        if(mode==ChangeMode.MORE) "Here is an example: start with two dinosaurs. Tap one empty space. Two and one more make three. Press Check. Undo last move takes back your last change. Now change your own group."
+        else "Here is an example: start with one dinosaur. Tap it to take it away. None left: zero dinosaurs. Press Check. Undo last move takes back your last change. Now change your own group.",
+        if(mode==ChangeMode.MORE) "Hier ist ein Beispiel: Am Anfang sind es zwei Dinosaurier. Tippe auf ein leeres Feld. Zwei und eins dazu sind drei. Tippe auf Prüfen. Du kannst den letzten Schritt rückgängig machen. Verändere jetzt deine eigene Gruppe."
+        else "Hier ist ein Beispiel: Am Anfang ist es ein Dinosaurier. Tippe darauf, um ihn wegzunehmen. Keiner bleibt übrig: null Dinosaurier. Tippe auf Prüfen. Du kannst den letzten Schritt rückgängig machen. Verändere jetzt deine eigene Gruppe."
+    )
     fun hint(config:ChangeConfig)=ContentText.plain(
         if(config.mode==ChangeMode.MORE)"Look at the starting group. Tap one empty space to add an animal. Count the new group. Undo lets you try again."
         else "Look at the starting group. Tap one animal to take it away. Count what is left. If none are left, that is zero. Undo lets you try again.",

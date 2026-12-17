@@ -538,8 +538,15 @@ animal; tap an occupied space to remove it. Undo restores recent moves (last 100
 Empty work is a real zero group, not incomplete/unavailable work. Check evaluates
 quantity; equivalent rearrangements of an unchanged wrong count cannot score twice.
 Wrong groups stay editable; success locks and shows the equation until Next.
-Help describes one change without changing the board. No timer/negative score.
+Controls before the live board explain the mode-specific gesture, Check and Undo.
+Show me how reveals a separate passive dinosaur example: two plus one becomes three,
+or one taken away leaves zero. The pinned starting frame and Your group retain the
+actual work. Repeating Help changes only the existing hint-support flag; no placement,
+attempt or assessment is added. Examples hide after success; Next remains explicit.
+Example text respects the larger-hints setting. No timer/negative score.
 Canonical animal art, native frames and shared audio/progress/balloons are reused.
+
+[Guidance review and validation](docs/quantity-guidance-2026-12-15/README.md).
 
 
 ## Number Stories (2026-11-16)

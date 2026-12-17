@@ -23,7 +23,7 @@ class QuantityChangeAudio(private val controller: AudioController, private val f
         fun current(s: QuantityChange.State)=when {
             s.completed -> QuantityChange.complete
             s.current.solved -> QuantityChange.feedback(s)
-            else -> QuantityChange.prompt(s.task,s.config)
+            else -> QuantityChange.instruction(s.task,s.config)
         }
     }
 }

@@ -36,8 +36,11 @@ internal fun NativeConstructionExample(language: ContentLanguage, starting: Int,
                 Modifier.fillMaxWidth().testTag("construction-example-copy"))
             listOf(false, true).forEach { after ->
                 val count = starting + if (after) added else 0
-                val label = if (after) t("After adding", "Nach dem Dazulegen") else t("Start", "Am Anfang")
-                val noun = if (dinosaurs) t("dinosaurs", "Dinosaurier") else t("eggs", "Eier")
+                val label = if (!after) t("Start", "Am Anfang")
+                    else if (added < 0) t("After taking one away", "Nach dem Wegnehmen")
+                    else t("After adding", "Nach dem Dazulegen")
+                val noun = if (dinosaurs) t(if(count == 1) "dinosaur" else "dinosaurs", "Dinosaurier")
+                    else t(if(count == 1) "egg" else "eggs", if(count == 1) "Ei" else "Eier")
                 Column(Modifier.fillMaxWidth().testTag(if (after) "construction-example-after" else "construction-example-before")
                     .clearAndSetSemantics { contentDescription = "$label: $count $noun" },
                     verticalArrangement = Arrangement.spacedBy(6.dp)) {

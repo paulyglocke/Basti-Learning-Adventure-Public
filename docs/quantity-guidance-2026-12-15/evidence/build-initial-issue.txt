@@ -1,0 +1,3 @@
+The first final build failed compiling the new QuantityGuidanceLayoutTest.kt:44:162:
+Argument type mismatch: actual type is kotlin.Function0<kotlin.Unit>, but androidx.compose.ui.Modifier was expected.
+One extra empty positional callback was removed from the test fixture. No app implementation changed for this correction. The log path was reused on the corrected build; this is a recorded diagnostic excerpt, not the original full log.

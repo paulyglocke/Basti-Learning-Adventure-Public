@@ -73,7 +73,13 @@ internal fun QuantityChangeContent(state:QuantityChange.State?,config:ChangeConf
                     Text(t(if(config.mode==ChangeMode.MORE)"Add one animal. How many now?"else"Take one animal away. How many now?",
                         if(config.mode==ChangeMode.MORE)"Lege ein Tier dazu. Wie viele sind es jetzt?"else"Nimm ein Tier weg. Wie viele sind es jetzt?"),style=MaterialTheme.typography.titleLarge)
                     NativeActionButton(t("Listen again","Noch einmal hören"),NativeActionRole.SECONDARY,onReplay,Modifier.fillMaxWidth().testTag("quantity-change-replay"),ready)
-                    if(state.current.support.hint)NativeSupportMessage(QuantityChange.hint(config).display[language],Modifier.testTag("quantity-change-hint"))
+                    Text(QuantityChange.controls(config.mode).display[language],
+                        Modifier.fillMaxWidth().testTag("quantity-change-how-to"), style=MaterialTheme.typography.bodyLarge)
+                    if(!state.current.solved) NativeActionButton(t("Show me how","Zeig mir, wie es geht"),NativeActionRole.SECONDARY,
+                        onHelp,Modifier.fillMaxWidth().testTag("quantity-change-help"),ready)
+                    if(state.current.support.hint && !state.current.solved) NativeConstructionExample(
+                        language,QuantityChange.exampleStart(config.mode),config.mode.delta,5,true,
+                        QuantityChange.example(config.mode),Modifier.testTag("quantity-change-hint"))
                     Text(t("Your group","Deine Gruppe"),style=MaterialTheme.typography.titleMedium)
                     Column(Modifier.widthIn(max=680.dp).fillMaxWidth().testTag("quantity-change-board"),verticalArrangement=Arrangement.spacedBy(6.dp)) {
                         (0 until config.range.limit).toList().chunked(5).forEach { row->
@@ -96,7 +102,6 @@ internal fun QuantityChangeContent(state:QuantityChange.State?,config:ChangeConf
                         }
                     }
                     if(state.count==0)Text(t("Empty group: zero animals","Leere Gruppe: null Tiere"),Modifier.testTag("quantity-change-zero"))
-                    Text(t("Tap an empty space to add an animal. Tap an animal to take it away.","Tippe auf ein leeres Feld, um ein Tier dazuzulegen. Tippe auf ein Tier, um es wegzunehmen."))
                     if(state.current.solved) {
                         Text("${state.task.start} ${if(config.mode==ChangeMode.MORE)"+"else"−"} 1 = ${state.answer}",Modifier.testTag("quantity-change-equation"),style=MaterialTheme.typography.headlineLarge)
                         NativeSupportMessage(QuantityChange.feedback(state).display[language],Modifier.testTag("quantity-change-feedback"))
@@ -105,7 +110,6 @@ internal fun QuantityChangeContent(state:QuantityChange.State?,config:ChangeConf
                         if(state.needsCorrection)NativeSupportMessage(QuantityChange.feedback(state).display[language],Modifier.testTag("quantity-change-feedback"))
                         NativeActionButton(t("Check","Prüfen"),NativeActionRole.PRIMARY,onCheck,Modifier.fillMaxWidth().testTag("quantity-change-check"),ready&&!state.needsCorrection&&state.current.attempts<10000)
                         NativeActionButton(t("Undo last move","Letzten Schritt rückgängig machen"),NativeActionRole.SECONDARY,onUndo,Modifier.fillMaxWidth().testTag("quantity-change-undo"),ready&&state.undoMasks.isNotEmpty())
-                        NativeActionButton(t("Help","Hilfe"),NativeActionRole.SECONDARY,onHelp,Modifier.testTag("quantity-change-help"),ready)
                     }
                 }
                 if(saveFailed) {

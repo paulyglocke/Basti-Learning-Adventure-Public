@@ -1,3 +1,29 @@
+# One More / One Less guidance — 2026-12-15–17
+
+Owner authorized this next refinement after published `ffe2643`; hosted run 221
+passed the preceding process-recovery checkpoint. Mode-specific visible controls,
+full opening/Replay instructions and optional passive two-to-three / one-to-zero
+examples now reuse the existing audio/Help/shared construction presentation.
+Actual groups, Undo, assessment, IDs/journals and silent restore remain unchanged.
+[Review, evidence and gallery](docs/quantity-guidance-2026-12-15/README.md).
+
+Full JVM **757/757**, both APKs/lint pass (0 errors, 7 warnings, 2 informational).
+Focused Android **35/35**, 97.401s, no failures/errors/skips: sixteen new bilingual
+large-text/short-window examples; four existing pinned-reference/keyboard/Undo/zero
+cases; owner restore/Replay; real route with partial-work Help/recreation/language/
+Undo/wrong/correct/zero/five-ten completion; twelve shared tray/egg guidance cases;
+startup. CI adds sixteen cases (96 configured); full hosted selection pending.
+Initial extra callback in test fixture corrected; labelled diagnostic excerpt
+retained because the full initial compile log was overwritten. No Android failures
+or weakened guards. Four PNGs device-hash verified; two German phone cases visually
+reviewed. Fixture inset/viewport limits are explicit. Physical/child/assistive/
+audible acceptance and process death for this activity are not claimed.
+All 89 original emulator file paths/bytes and settings restored/verified; generated
+data retained separately. Owner requested commit and push of this validated
+checkpoint; hosted confirmation of the expanded selection remains pending.
+
+---
+
 # Controlled process-death recovery — 2026-12-14–15
 
 Owner requested the next task after publishing Options at `6813f20`. Its hosted

@@ -53,7 +53,7 @@ class QuantityChangeViewModel @JvmOverloads constructor(application: Application
         if(config==null)return
         if(state==null&&visible) {
             val lang=language;val length=round
-            work(speech={opened,after->if(opened)QuantityChange.prompt(after.task,after.config)else null}) { it.open(newId(),length,System.nanoTime(),lang) }
+            work(speech={opened,after->if(opened)QuantityChange.instruction(after.task,after.config)else null}) { it.open(newId(),length,System.nanoTime(),lang) }
         } else if(state?.language!=language&&state!=null) {
             val lang=language;work { it.dispatch(QuantityChange.Action.Language(lang)) }
         }
@@ -85,12 +85,12 @@ class QuantityChangeViewModel @JvmOverloads constructor(application: Application
     fun help() {
         if(!ready()||state?.current?.solved==true)return
         interrupt()
-        work(speech={_,after->QuantityChange.hint(after.config)},kind=SpeechKind.EXPLANATION,manual=true) { it.dispatch(QuantityChange.Action.Help) }
+        work(speech={_,after->QuantityChange.example(after.config.mode)},kind=SpeechKind.EXPLANATION,manual=true) { it.dispatch(QuantityChange.Action.Help) }
     }
     fun again() {
         if(!ready()||state?.completed!=true)return
         interrupt();val lang=language;val length=round
-        work(speech={_,after->QuantityChange.prompt(after.task,after.config)}) { it.again(newId(),length,System.nanoTime(),lang) }
+        work(speech={_,after->QuantityChange.instruction(after.task,after.config)}) { it.again(newId(),length,System.nanoTime(),lang) }
     }
     fun retrySave() {
         if(busy)return

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "quantity-guide-more-five-de-phone",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/quantity-guide-more-five-de-phone.png",
+    "sha256": "b6514e8969e691a710b1c7795238f90f583886e79d878d2b89382a5ae6ace345",
+    "device_sha256": "b6514e8969e691a710b1c7795238f90f583886e79d878d2b89382a5ae6ace345"
+  },
+  {
+    "name": "quantity-guide-less-five-de-phone",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/quantity-guide-less-five-de-phone.png",
+    "sha256": "21fc721eb9a7a69680ee93e5075875394830bc5255c51da5cddee46a59f22637",
+    "device_sha256": "21fc721eb9a7a69680ee93e5075875394830bc5255c51da5cddee46a59f22637"
+  },
+  {
+    "name": "quantity-guide-more-ten-en-short",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/quantity-guide-more-ten-en-short.png",
+    "sha256": "ddc419f953d8983aa775126d3e7a9a5d6cb7b0f4a56fb60bb3abeb244becefae",
+    "device_sha256": "ddc419f953d8983aa775126d3e7a9a5d6cb7b0f4a56fb60bb3abeb244becefae"
+  },
+  {
+    "name": "quantity-guide-less-ten-en-short",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/quantity-guide-less-ten-en-short.png",
+    "sha256": "933db39fd79bc84d6f5f0a7a77b97bfcb9dc69ebad49354f51b030608a321cbe",
+    "device_sha256": "933db39fd79bc84d6f5f0a7a77b97bfcb9dc69ebad49354f51b030608a321cbe"
+  }
+]

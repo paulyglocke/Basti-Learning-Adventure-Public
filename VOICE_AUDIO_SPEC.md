@@ -975,3 +975,13 @@ the separate fixed example in the current language through EXPLANATION/REPLAY.
 ALL/QUESTIONS allow it and OFF suppresses it; no alternate voice or engine is added.
 Background, navigation and language boundaries keep existing cancellation ownership.
 Returning/recreating remains silent. No heard-once tutorial status/reset change.
+
+## One More / One Less guidance — 2026-12-15–16
+
+A fresh round's opening question combines the task with mode-specific tapping,
+Check and Undo instructions. Later automatic questions keep their short prompt;
+editable-work Replay includes controls. Solved/completed Replay remains unchanged.
+Manual Show me how narrates the fixed two-to-three or one-to-zero example in the
+current language. Existing ALL/QUESTIONS/OFF policy, lazy engine, cancellation and
+silent restoration remain in force. No heard-once status or tutorial reset change.
+[Guidance review and validation](docs/quantity-guidance-2026-12-15/README.md).
