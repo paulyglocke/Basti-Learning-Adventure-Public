@@ -12,7 +12,7 @@ internal enum class HomeCategory(
     MATHS("Numbers & Maths", "Zahlen & Rechnen", BastiCategoryTreatment.MATHS,
         listOf("count", "subitising", "quantityMatch", "countingTray", "compareQuantity", "numberOrder", "addTogether", "addChallenge", "subtraction", "mixedAddition", "makeFive", "buildFive", "buildTen", "patternBuilder", "quantityChange", "numberStories", "conservation", "lengthComparison", "lengthOrder", "math")),
     WORDS("Words & Talking", "Wörter & Erzählen", BastiCategoryTreatment.WORDS,
-        listOf("tellme", "vocabulary", "verbExplorer", "letters", "positions")),
+        listOf("nounNumber", "tellme", "vocabulary", "verbExplorer", "letters", "positions")),
     TIME("Time & Seasons", "Zeit & Jahreszeiten", BastiCategoryTreatment.TIME, listOf("time", "clock")),
     ANIMALS("Animals & Nature", "Tiere & Natur", BastiCategoryTreatment.ANIMALS,
         listOf("verbs", "exploreHabitats", "animalGroups", "matchHabitats", "memoryPairs")),
@@ -41,6 +41,7 @@ internal fun HomeCard.homeDestination(): ShellNavigation {
     require(!play && this in homeActivities())
     val shell = ShellNavigation()
     return when (homeId()) {
+        "nounNumber" -> shell.openNounNumber()
         "lengthOrder" -> shell.openLengthOrdering()
         "lengthComparison" -> shell.openLengthComparison()
         "conservation" -> shell.openConservationChooser()

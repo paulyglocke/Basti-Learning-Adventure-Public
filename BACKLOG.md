@@ -16,8 +16,18 @@ Published CI readiness (`ff54677`, run 217) and Home-card readability
 first-use guidance follow-up passed hosted run 219 at `8a908c6` and is recorded in
 [its review](docs/maths-guidance-2026-12-11/README.md); child/physical acceptance
 remains separate. Next refinements cover remaining first-use gaps, Options
-presentation and recovery. The [Options presentation/recovery follow-up](docs/options-2026-12-11/README.md) passed hosted run 220 at `6813f20`. The bounded [controlled process-death probe](docs/process-recovery-2026-12-14/README.md) passed hosted run 221 at `ffe2643` and verifies six committed partial Maths groups on the emulator. The [One More / One Less guidance follow-up](docs/quantity-guidance-2026-12-15/README.md) passes local validation (757 JVM / 35 Android); physical, audio and other recovery states remain separate. Later checkpoints improve maintainability and introduce a small
+presentation and recovery. The [Options presentation/recovery follow-up](docs/options-2026-12-11/README.md) passed hosted run 220 at `6813f20`. The bounded [controlled process-death probe](docs/process-recovery-2026-12-14/README.md) passed hosted run 221 at `ffe2643` and verifies six committed partial Maths groups on the emulator. The [One More / One Less guidance follow-up](docs/quantity-guidance-2026-12-15/README.md) passed local validation (757 JVM / 35 Android) and hosted run 222 at `081c8a9`; physical, audio and other recovery states remain separate. Later checkpoints improve maintainability and introduce a small
 curated Today’s Adventure using existing content.
+
+## Current owner priority — 2026-12-17
+
+Owner requested a new singular/plural practice section instead of the proposed
+Number Stories guidance refinement. One and Many / Einzahl und Mehrzahl now has
+a bounded implementation using six everyday nouns and explicit EN/DE forms for
+one/two/three, optional paired listening and saved picture-recognition rounds.
+Local validation passes 763 JVM and 109 Android cases; physical/audio/child
+acceptance remains separate.
+[Review and evidence](docs/noun-number-2026-12-17/README.md).
 
 ## Established baseline
 

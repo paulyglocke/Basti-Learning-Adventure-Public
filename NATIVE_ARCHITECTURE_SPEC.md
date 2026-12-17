@@ -1009,3 +1009,20 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 LENGTH_ORDER is a separate native route and owner in learning/length and ui/length. LengthOrderWork structurally adapts the existing SequenceAssembly free construction/removal/Check model; it does not change Wash Hands. Independent LNO1 write-ahead storage in length-order-session retains plans, ordered strip IDs, Undo, assessments, support and pending shared events. Schema1/content1.1/activity revision1. The comparison route and LNC1 journal remain compatible. Both activities now call the same unchanged Canvas strip drawing math.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+
+## One and Many — 2026-12-17
+
+`learning/grammar/NounNumberContent` supplies authored everyday noun-number phrases
+and deterministic choice plans. `NounNumberViewModel` reuses DurableSessionHost,
+atomic storage/shared progress and the existing owned AdditionAudio adapter; no new
+audio or journal framework. Explore creates no quiz journal or assessment. Practice
+opens `noun-number-session` with the unchanged durable-choice format. Six canonical
+pictures load off Main through the shared bounded artwork cache, publish on Main,
+and gate answers until available; missing pictures have an explicit retry.
+
+NOUN_NUMBER_LEARN/PRACTICE save a validated vocabulary ID and plural count (2/3) in
+the shell Bundle. Options retains origin and exact work. Practice Back returns to
+Learn; Learn Back returns Home. New owners restore practice silently. Rendering is
+a separate composable to avoid the shell dispatcher's JVM method-size limit.
+[Implementation and validation](docs/noun-number-2026-12-17/README.md).

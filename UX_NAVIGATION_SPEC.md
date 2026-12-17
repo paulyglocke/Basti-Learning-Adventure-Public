@@ -581,3 +581,18 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 Home adds Order by Length / Nach Länge ordnen (lengthOrder → LENGTH_ORDER), bringing Home to 36 entries: 33 native/three retained web; Maths 20. Back returns Home. A fixed left tray and three equal-width right places remain visible while controls scroll. Tap a strip to append it; tap a placed strip to return it, shifting later strips up; Undo reverses edits. Full changed orders enable Check. The last wrong order cannot resubmit through removal/replacement/Undo; success locks until Next. Options/recreation preserve exact work and saved rounds. Completion uses shared balloons.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+
+## One and Many / Einzahl und Mehrzahl — 2026-12-17
+
+Words & Talking and All Activities include the new everyday-language section. Learn
+shows an explicitly labelled singular/plural pair, six word choices and a 2/3 group
+choice. Tapping either picture speaks its full phrase; Listen to both compares the
+pair. The explanation and invitation to say the words are optional and unscored.
+Practice asks for a full noun-number phrase with two picture choices; labels reveal
+with Help or a locked correct answer. Tap submits one recognition attempt; wrong
+answers have an explicit retry and solved work waits for Next. Replay, Help,
+shared completion/balloons and 5/10 settings remain available. Returning to Learn
+from an unsolved practice item records existing hint support, without an attempt.
+Controls wrap/stack with text scaling. No timer or speech-correctness scoring.
+[Review](docs/noun-number-2026-12-17/README.md).

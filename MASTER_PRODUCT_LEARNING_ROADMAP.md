@@ -413,6 +413,16 @@ Vocabulary should increasingly be reused inside instructions, Maths, Colours, st
 
 ---
 
+### Everyday singular/plural starter — 2026-12-17
+
+Owner prioritised One and Many / Einzahl und Mehrzahl over the next Number Stories
+guidance refinement. This bounded language section uses six everyday nouns,
+explicit EN/DE one/two/three forms, paired listening and picture recognition.
+Optional speaking is unscored; broader plural-rule/expressive-language mastery is
+not inferred. [Implementation and acceptance](docs/noun-number-2026-12-17/README.md).
+
+---
+
 ## Numbers & Maths
 
 Maths should prioritise concepts over ever-larger numerals.

@@ -1,10 +1,22 @@
 # Current activity and acceptance inventory
 
+## Current addition — 2026-12-17
+
+Owner-requested **One and Many / Einzahl und Mehrzahl** adds everyday noun-number
+Learn/Practice at `nounNumber` → `NOUN_NUMBER_LEARN` in Words & Talking. Current
+Home has **37 live entries: 34 native and three retained web**; Words & Talking has
+six. The baseline inventory and evidence below retain their original revision.
+New content, verification and outstanding physical/child/assistive/audible gates
+are recorded in the [singular/plural review](noun-number-2026-12-17/README.md).
+
+
+---
+
 Reconciled on 2026-11-26 against source baseline `8e3407f7f22eec7e1622855214c2bf2e58a19990`.
-This is the current roll-up; the [QA specification](../TESTING_QA_SPEC.md) and
+This baseline roll-up and the [QA specification](../TESTING_QA_SPEC.md) and
 linked reviews retain detailed historical evidence and acceptance contracts.
 
-## Current implementation
+## Baseline implementation — 2026-11-26
 
 36 live Home entries: 33 native and three retained web. Maths contains 20 entries.
 These are Home entry counts, not screen, mode, skill or curriculum-unit counts.

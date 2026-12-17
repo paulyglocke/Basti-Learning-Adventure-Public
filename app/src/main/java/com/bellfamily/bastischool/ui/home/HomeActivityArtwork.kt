@@ -24,6 +24,7 @@ import com.bellfamily.bastischool.ui.common.BundledArtwork
 internal data class HomeActivityArt(val asset:String?=null,val diagram:String?=null)
 internal object HomeActivityArtwork {
     val entries=mapOf(
+        "nounNumber" to HomeActivityArt(diagram="one-many"),
         "lengthOrder" to HomeActivityArt(diagram="length-order"),
         "lengthComparison" to HomeActivityArt(diagram="length-comparison"),
         "conservation" to HomeActivityArt(diagram="same-amount"),
@@ -69,6 +70,12 @@ internal fun HomeActivityThumbnail(id:String,modifier:Modifier=Modifier) {
     Box(modifier.clip(RoundedCornerShape(12.dp)).background(Color(0xFFFFF6E7))) {
         if(art.asset!=null) BundledArtwork(art.asset,Modifier.fillMaxSize(),256)
         else when(art.diagram) {
+            "one-many" -> Row(Modifier.fillMaxSize(), horizontalArrangement=Arrangement.spacedBy(4.dp)) {
+                BundledArtwork("vocabulary/food/banana.jpg",Modifier.weight(1f).fillMaxHeight(),256)
+                Column(Modifier.weight(1f).fillMaxHeight()) {
+                    repeat(2) { BundledArtwork("vocabulary/food/banana.jpg",Modifier.weight(1f).fillMaxWidth(),256) }
+                }
+            }
             "number-stories" -> Row(Modifier.fillMaxSize()) {
                 BundledArtwork("Animals/canonical/dinosaur.png",Modifier.weight(1f).fillMaxHeight().background(Color(0xFFDDECCC)),256)
                 BundledArtwork("vocabulary/food/apple.jpg",Modifier.weight(1f).fillMaxHeight(),256)

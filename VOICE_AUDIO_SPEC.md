@@ -985,3 +985,16 @@ Manual Show me how narrates the fixed two-to-three or one-to-zero example in the
 current language. Existing ALL/QUESTIONS/OFF policy, lazy engine, cancellation and
 silent restoration remain in force. No heard-once status or tutorial reset change.
 [Guidance review and validation](docs/quantity-guidance-2026-12-15/README.md).
+
+
+## One and Many speech — 2026-12-17
+
+Everyday noun-number phrases and the concept explanation have independently
+authored EN/DE ContentText. Explore picture/contrast/explanation actions are manual
+requests through the established owned adapter. New practice questions are
+automatic instructions; Replay/Help use existing session effects. ALL/QUESTIONS
+allow instructional/manual speech; OFF never creates the lazy engine. Navigation,
+selection, Options, language and background cancel obsolete requests. Restoring
+practice is silent. Saying a phrase is invited, with no microphone/recording or
+automatic pronunciation/grammar assessment. Offline voice availability/quality
+remains physical acceptance. [Review](docs/noun-number-2026-12-17/README.md).

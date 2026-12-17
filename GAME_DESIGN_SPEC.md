@@ -1675,3 +1675,15 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 Order by Length isolates a shortest-to-longest relation among three distinct strips with common start lines and constant scale. Tap placement/removal and bounded Undo avoid precision dragging. The tray loses each placed strip rather than duplicating it. Wrong work remains editable with constructive guidance; explicit Check assesses the complete order, and child-controlled Next follows success. No timer, automatic rearrangement, automatic success or positional guess scoring is added.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+
+## One and Many starter — 2026-12-17
+
+A bounded everyday-language activity compares singular and plural phrases: one
+banana/two bananas, extending to apples, oranges, books, pencils and backpacks in
+EN/DE. Learn offers labelled paired pictures and optional phrase/contrast listening.
+Practice recognises one versus two/three of the same object; changing the noun
+never supplies the correct side. Invite saying the phrase without scoring speech.
+Use the established retry, Replay, Help, explicit Next and shared completion flow.
+No speed pressure or assumption that picture selection demonstrates production.
+[Review](docs/noun-number-2026-12-17/README.md).

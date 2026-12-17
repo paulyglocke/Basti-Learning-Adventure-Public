@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One and Many — singular and plural review</title>
+<style>body{font-family:system-ui;max-width:1150px;margin:2rem auto;padding:0 1rem;background:#f2f6f3;color:#193e35}section{display:flex;flex-wrap:wrap;gap:1rem}figure{margin:0;flex:1 1 440px;background:white;padding:1rem;border-radius:12px}img{width:100%;height:auto}figcaption{margin-bottom:1rem;line-height:1.5}</style>
+<h1>One and Many / Einzahl und Mehrzahl</h1>
+<p>Six genuine final emulator display PNGs. See the <a href="README.md">implementation review</a> and <a href="evidence/captures.json">device/local hash provenance</a>. Production captures use real app insets. Component hosts use explicit density/viewport dimensions and 2× text; they occupy part of the emulator display and do not represent physical-device acceptance.</p>
+<h2>Production screens</h2><section>
+<figure><figcaption>German Learn after Options/language/recreation: <strong>ein Buch / drei Bücher</strong>. The actual picture pair is above the word chooser.</figcaption><img src="evidence/noun-number-production-de-learn-5.png" alt="German production screen with one book and three books, phrase labels, listening and practice controls"></figure>
+<figure><figcaption>English Practice after a correct checked picture choice. Explicit Next remains child controlled; recognition does not assess spoken grammar.</figcaption><img src="evidence/noun-number-production-en-correct-5.png" alt="English production screen with correct one-book recognition, contrast model and Next"></figure>
+</section><h2>Enlarged text component checks</h2><section>
+<figure><figcaption>English phone fixture: one banana / two bananas at 2× text. Scrolled to the picture pair.</figcaption><img src="evidence/noun-number-learn-en-phone.png" alt="Enlarged English singular and plural banana model"></figure>
+<figure><figcaption>German tablet landscape fixture: eine Banane / zwei Bananen. Space outside the fixed fixture is part of the original emulator capture.</figcaption><img src="evidence/noun-number-learn-de-tabletlandscape.png" alt="German enlarged banana pair and everyday object chooser in a tablet landscape fixture"></figure>
+<figure><figcaption>English phone practice with Help, at 2× text. Full copy and reachable answer/Next are separately asserted.</figcaption><img src="evidence/noun-number-practice-en-phone.png" alt="English enlarged picture recognition with Help"></figure>
+<figure><figcaption>German short-window practice with larger hints: ein Rucksack / drei Rucksäcke. This scrolled view shows Help and part of the choices; scrolling reveals remaining labels and actions. Fixture status-bar overlap is not a production inset result.</figcaption><img src="evidence/noun-number-practice-de-short.png" alt="German short fixture with singular/plural backpack Help and picture choices"></figure>
+</section></html>

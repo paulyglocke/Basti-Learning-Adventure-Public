@@ -206,3 +206,14 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 Order by Length shares the existing Canvas strip renderer: fixed thickness, dark identical starts, constant nine-unit horizontal scale and four palette rotations. Source/destination cells share equal usable widths (within one physical-pixel layout rounding); moving never changes length. Letters and numbered empty places supplement geometry without making colour instructional. The Home thumbnail shows three aligned increasing bars. No new raster artwork, emoji, ruler ticks or physical-unit promises.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+
+## One and Many starter — 2026-12-17
+
+Reuse the existing single banana/apple/orange Vocabulary JPGs and school
+book/pencil/backpack PNGs. Repeat whole pictures in equal cells for exact groups
+of 1–3; no bunch illustrations, decorative countable objects, new raster assets,
+emoji or baked-in words. The native Home thumbnail contrasts one banana with two.
+Original six source illustrations were visually inspected for single-object
+clarity; component/production/device acceptance remain distinct.
+[Review](docs/noun-number-2026-12-17/README.md).

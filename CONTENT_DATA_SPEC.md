@@ -642,3 +642,18 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 LengthOrderTask freezes three distinct A/B/C lengths from 2..8 drawing units, each adjacent sorted gap at least two, an initially unsorted presentation and a palette rotation. Five-task rounds use five distinct unordered triples; ten-task rounds use all ten possible triples. ID assignment, tray order and colour vary independently. A new opening avoids the previous first/final assigned length triple. LNO1 stores the entire frozen plan; restore does not regenerate it. No physical units, ruler marks or animal-size facts are implied.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+
+## Everyday noun-number starter — 2026-12-17
+
+NounNumberWord references existing canonical `food.banana`, `food.apple`,
+`food.orange`, `school.book`, `school.pencil`, and `school.bag` records and artwork.
+One/two/three phrases are explicitly authored in EN/DE, including ein/eine and
+Äpfel/Bücher/Rucksäcke; no English suffix rule is applied to German. NounNumberGroup
+records use stable `noun_number.<vocabulary-id>.one/two/three` IDs, a source
+vocabulary reference, count and ContentText. The separate content repository is
+schema 1/revision 1; no existing vocabulary/session identity changes. Practice
+choices contrast one with two/three of the same item. Five/ten-task frozen rounds
+balance singular/plural targets and correct-side placement, without duplicate
+target facts. Saved questions are validated against authored content.
+[Review](docs/noun-number-2026-12-17/README.md).

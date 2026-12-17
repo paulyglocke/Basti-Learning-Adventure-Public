@@ -451,3 +451,16 @@ Implementation and verification: [Length comparison review](docs/length-comparis
 activity.math.length_order revision1 reports skill.math.length.order_three in context.math.length.strips. One explicit Check of a complete changed three-strip order emits one whole-order AttemptEvent. Per-position guesses, placement, removal and Undo are unscored. Replay/Help support persists, and final Next emits deduplicated 5/10-task completion through the existing shared progress store. Correct order does not prove ruler skill or generalised measurement. Accessibility descriptions expose internal comparison lengths, so nonvisual measured ordering is not visual-discrimination evidence.
 
 Implementation and local validation: [Order by Length review](docs/length-order-2026-11-25/README.md).
+
+
+## Noun-number recognition evidence — 2026-12-17
+
+Only explicit picture-choice submissions in One and Many create attempts through
+the shared durable choice host. Skills are `skill.language.noun_number.singular`
+and `.plural`; context identifies the canonical everyday object, and the normal
+event language preserves EN/DE evidence separately. Explore/listening/speaking
+invitations create no attempt or expressive-language evidence. Replay/Help and
+returning from unsolved practice to Learn retain existing support accounting.
+Completion is deduplicated. Recognition within six nouns/counts 1–3 does not prove
+spoken plural production, reading, generalisation or mastery of other plural rules.
+[Review](docs/noun-number-2026-12-17/README.md).

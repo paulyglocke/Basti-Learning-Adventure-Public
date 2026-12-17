@@ -3,8 +3,8 @@ package com.bellfamily.bastischool
 import java.util.concurrent.atomic.AtomicReference
 import com.bellfamily.bastischool.ui.home.validHomePage
 
-internal enum class ShellScreen { HOME, OPTIONS, WEB, LENGTH_ORDER, LENGTH_COMPARE, CONSERVATION_CHOOSER, CONSERVATION_GAME, NUMBER_STORIES_CHOOSER, NUMBER_STORIES_GAME, QUANTITY_CHANGE_CHOOSER, QUANTITY_CHANGE_GAME, PATTERN_CHOOSER, PATTERN_GAME, MEMORY_CHOOSER, MEMORY_GAME, VERB_LIBRARY, VERB_QUIZ, VERB_LESSON, BUILD_FIVE, BUILD_TEN, PREPOSITIONS, LETTERS, DAYS_SEASONS, SEASONS_CHOOSER, SEASONS, WILMA_CHOOSER, WILMA, VOCABULARY_CHOOSER, VOCABULARY, TELL_ME, FOLLOW_LEVELS, FOLLOW_INSTRUCTIONS, FOLLOW_TWO, FOLLOW_SCHOOL, FOLLOW_SCHOOL_ACTIONS, FOLLOW_SCHOOL_ACTION_SEQUENCE, FOLLOW_SCHOOL_ACTION_TRIPLE, FOLLOW_CLASSROOM_HELPER_BOARD, COLOURS_CHOOSER, COLOURS_EXPLORE, COLOURS_FIND, COLOURS_MATCH, COLOUR_SORT_FROM_CHOOSER, FOUR_COLOUR_SORT, COLOUR_SORT, RAINBOW_EXPLORE, RAINBOW_ORDER, HABITATS_CHOOSER, OCEAN_EXPLORE, WOODLAND_EXPLORE, UNDERGROUND_EXPLORE, FRESHWATER_EXPLORE, HABITAT_MATCH, ANIMAL_GROUPS, WASH_HANDS, SUBITISING, QUANTITY_MATCH, COMPARE_QUANTITY, NUMBER_ORDER, ADD_TOGETHER, ADD_CHALLENGE, SUBTRACTION, MIXED_ADDITION, MAKE_FIVE, COUNTING_TRAY, CLOCK, CLOCK_MAKE, MONTHS_CHOOSER, MONTHS, MONTHS_FIND, MONTHS_RELATIONS, MONTHS_MISSING, MONTHS_BETWEEN, MONTHS_BETWEEN_WHEEL, MONTHS_BUILD_YEAR_LEVELS, MONTHS_BUILD_YEAR, MONTHS_BUILD_YEAR_FOUR, MONTHS_SEASONS, MONTHS_SEASONS_WHEEL }
-internal enum class BackAction { EXIT, HOME_ROOT, CLOSE_OPTIONS, LEGACY, VERB_RETURN, CONSERVATION_CHOOSER, NUMBER_STORIES_CHOOSER, QUANTITY_CHANGE_CHOOSER, PATTERN_CHOOSER, MEMORY_CHOOSER, NATIVE_HOME, DAYS_HUB, SEASONS_CHOOSER, WILMA_CHOOSER, VOCABULARY_CHOOSER, COLOURS_CHOOSER, HABITATS_CHOOSER, ANIMALS_CATEGORY, CLOCK_AREA, MONTHS_AREA, FOLLOW_LEVELS }
+internal enum class ShellScreen { HOME, OPTIONS, WEB, NOUN_NUMBER_LEARN, NOUN_NUMBER_PRACTICE, LENGTH_ORDER, LENGTH_COMPARE, CONSERVATION_CHOOSER, CONSERVATION_GAME, NUMBER_STORIES_CHOOSER, NUMBER_STORIES_GAME, QUANTITY_CHANGE_CHOOSER, QUANTITY_CHANGE_GAME, PATTERN_CHOOSER, PATTERN_GAME, MEMORY_CHOOSER, MEMORY_GAME, VERB_LIBRARY, VERB_QUIZ, VERB_LESSON, BUILD_FIVE, BUILD_TEN, PREPOSITIONS, LETTERS, DAYS_SEASONS, SEASONS_CHOOSER, SEASONS, WILMA_CHOOSER, WILMA, VOCABULARY_CHOOSER, VOCABULARY, TELL_ME, FOLLOW_LEVELS, FOLLOW_INSTRUCTIONS, FOLLOW_TWO, FOLLOW_SCHOOL, FOLLOW_SCHOOL_ACTIONS, FOLLOW_SCHOOL_ACTION_SEQUENCE, FOLLOW_SCHOOL_ACTION_TRIPLE, FOLLOW_CLASSROOM_HELPER_BOARD, COLOURS_CHOOSER, COLOURS_EXPLORE, COLOURS_FIND, COLOURS_MATCH, COLOUR_SORT_FROM_CHOOSER, FOUR_COLOUR_SORT, COLOUR_SORT, RAINBOW_EXPLORE, RAINBOW_ORDER, HABITATS_CHOOSER, OCEAN_EXPLORE, WOODLAND_EXPLORE, UNDERGROUND_EXPLORE, FRESHWATER_EXPLORE, HABITAT_MATCH, ANIMAL_GROUPS, WASH_HANDS, SUBITISING, QUANTITY_MATCH, COMPARE_QUANTITY, NUMBER_ORDER, ADD_TOGETHER, ADD_CHALLENGE, SUBTRACTION, MIXED_ADDITION, MAKE_FIVE, COUNTING_TRAY, CLOCK, CLOCK_MAKE, MONTHS_CHOOSER, MONTHS, MONTHS_FIND, MONTHS_RELATIONS, MONTHS_MISSING, MONTHS_BETWEEN, MONTHS_BETWEEN_WHEEL, MONTHS_BUILD_YEAR_LEVELS, MONTHS_BUILD_YEAR, MONTHS_BUILD_YEAR_FOUR, MONTHS_SEASONS, MONTHS_SEASONS_WHEEL }
+internal enum class BackAction { EXIT, HOME_ROOT, CLOSE_OPTIONS, LEGACY, NOUN_NUMBER_LEARN, VERB_RETURN, CONSERVATION_CHOOSER, NUMBER_STORIES_CHOOSER, QUANTITY_CHANGE_CHOOSER, PATTERN_CHOOSER, MEMORY_CHOOSER, NATIVE_HOME, DAYS_HUB, SEASONS_CHOOSER, WILMA_CHOOSER, VOCABULARY_CHOOSER, COLOURS_CHOOSER, HABITATS_CHOOSER, ANIMALS_CATEGORY, CLOCK_AREA, MONTHS_AREA, FOLLOW_LEVELS }
 
 /** Options is an overlay on one destination, never another entry in a growing stack. */
 internal data class ShellNavigation(
@@ -21,12 +21,16 @@ internal data class ShellNavigation(
     val quantityLimit: Int = 5,
     val storyMode: String = "add",
     val storyLimit: Int = 5,
-    val conservationLimit: Int = 5
+    val conservationLimit: Int = 5,
+    val nounNumberWord: String = "food.banana",
+    val nounNumberCount: Int = 2
 ) {
     val backAction: BackAction get() = when (screen) {
         ShellScreen.HOME -> if (homePage == "home") BackAction.EXIT else BackAction.HOME_ROOT
         ShellScreen.OPTIONS -> BackAction.CLOSE_OPTIONS
         ShellScreen.WEB -> BackAction.LEGACY
+        ShellScreen.NOUN_NUMBER_LEARN -> BackAction.NATIVE_HOME
+        ShellScreen.NOUN_NUMBER_PRACTICE -> BackAction.NOUN_NUMBER_LEARN
         ShellScreen.LENGTH_ORDER -> BackAction.NATIVE_HOME
         ShellScreen.LENGTH_COMPARE -> BackAction.NATIVE_HOME
         ShellScreen.CONSERVATION_GAME -> BackAction.CONSERVATION_CHOOSER
@@ -160,6 +164,7 @@ internal data class ShellNavigation(
     fun openSeasons() = ShellNavigation(ShellScreen.SEASONS_CHOOSER)
     fun openSeasonsActivity() = ShellNavigation(ShellScreen.SEASONS)
     fun openPrepositions() = ShellNavigation(ShellScreen.PREPOSITIONS, mode = "positions")
+    fun openNounNumber() = ShellNavigation(ShellScreen.NOUN_NUMBER_LEARN)
     fun openLetters() = ShellNavigation(ShellScreen.LETTERS)
     fun openActivity(mode: String) = ShellNavigation(ShellScreen.WEB, mode = mode)
     fun home(failed: Boolean = false) = ShellNavigation(recoveryFailed = failed)
@@ -170,7 +175,7 @@ internal data class ShellNavigation(
 
     companion object {
         val modes = setOf("verbs", "count", "math", "positions", "letters", "time", "mixed", "verbExplorer")
-        fun restore(screen: String?, origin: String?, mode: String?, session: String?, homePage: String? = null, verbId: String? = null, memoryMode: String? = null, memoryPairs: Int = 2, patternLevel: String? = null, quantityMode: String? = null, quantityLimit: Int = 5, storyMode: String? = null, storyLimit: Int = 5, conservationLimit: Int = 5): ShellNavigation {
+        fun restore(screen: String?, origin: String?, mode: String?, session: String?, homePage: String? = null, verbId: String? = null, memoryMode: String? = null, memoryPairs: Int = 2, patternLevel: String? = null, quantityMode: String? = null, quantityLimit: Int = 5, storyMode: String? = null, storyLimit: Int = 5, conservationLimit: Int = 5, nounNumberWord: String? = null, nounNumberCount: Int = 2): ShellNavigation {
             if (screen == null) return ShellNavigation()
             val destination = ShellScreen.entries.firstOrNull { it.name == screen }
                 ?: return ShellNavigation(recoveryFailed = true)
@@ -191,7 +196,12 @@ internal data class ShellNavigation(
             if(quantityRoute && (quantityMode !in setOf("more","less") || quantityLimit !in setOf(5,10))) return ShellNavigation(recoveryFailed=true)
             val patternRoute = destination==ShellScreen.PATTERN_GAME || destination==ShellScreen.OPTIONS && parent==ShellScreen.PATTERN_GAME
             if(patternRoute && patternLevel !in setOf("ab","aab","abc")) return ShellNavigation(recoveryFailed=true)
+            val nounNumberRoute = destination in setOf(ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE) ||
+                destination == ShellScreen.OPTIONS && parent in setOf(ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE)
+            if(nounNumberRoute && (com.bellfamily.bastischool.learning.grammar.NounNumberContent.words.none { it.vocabulary.value == nounNumberWord } || nounNumberCount !in 2..3))
+                return ShellNavigation(recoveryFailed=true)
             val route = ShellNavigation(destination, parent, mode ?: "verbs", verbId=verbId,
+                nounNumberWord=if(nounNumberRoute)requireNotNull(nounNumberWord)else "food.banana", nounNumberCount=if(nounNumberRoute)nounNumberCount else 2,
                 conservationLimit=if(conservationRoute)conservationLimit else 5,
                 storyMode=if(storyRoute)requireNotNull(storyMode)else "add",storyLimit=if(storyRoute)storyLimit else 5,
                 quantityMode=if(quantityRoute)requireNotNull(quantityMode)else "more",quantityLimit=if(quantityRoute)quantityLimit else 5,

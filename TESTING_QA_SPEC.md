@@ -1,3 +1,19 @@
+## One and Many — locally verified 2026-12-17
+
+Owner-requested everyday singular/plural starter passes full JVM **763/763**, both
+APKs and lint (0 errors/7 warnings/2 informational). Focused Android **11/11** and
+full configured plus EN/DE Home routes **109/109** pass; CI adds eleven cases
+(107 configured). Eight 2×-text phone/short/tablet fixtures, both actual round
+lengths with Options/language/recreation/wrong/correct/completion, and owner audio/
+restore checks reuse the shared boundaries. Every Home entry is recreated in both
+languages. Six genuine final PNGs are device-hash verified; four final UI captures
+and all six source illustrations were visually reviewed. All 89 original emulator
+paths/bytes/settings restored. Initial compiler/fixture failures remain separate;
+no timeout extension or assertion removal. Hosted/physical/child/assistive/audible/
+upgrade/process-death acceptance is not claimed. Optional speaking is unscored;
+picture recognition is not evidence of spoken plural production or broader mastery.
+[Exact scope, failures, source/APK identities and gallery](docs/noun-number-2026-12-17/README.md).
+
 ## Controlled process-death probe — 2026-12-15
 
 Published Options APK `6813f20` matches the tested installed SHA-256; hosted run 220

@@ -26,6 +26,14 @@ within 5/10, pinned starting groups, explicit zero, bilingual audio and four sav
 configurations. Home then had 32 live activities (29 native, three retained web).
 See the [review](docs/one-more-less-2026-11-11/README.md) for current verification.
 
+Current owner-requested language addition (2026-12-17): One and Many / Einzahl
+und Mehrzahl uses everyday bananas, apples, oranges, books, pencils and backpacks
+for paired singular/plural listening and picture recognition in EN/DE. Count
+phrases 1–3 are explicit; optional speaking has no automatic correctness score.
+Local validation passes 763 JVM and 109 Android cases; physical/audio/child
+acceptance remains pending. See the
+[review](docs/noun-number-2026-12-17/README.md).
+
 ## 2. Core design principles
 
 - Audio-first: core activities should be usable without independent reading.

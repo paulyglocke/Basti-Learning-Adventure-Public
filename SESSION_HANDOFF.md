@@ -1,3 +1,42 @@
+# Everyday singular/plural practice — 2026-12-17
+
+Owner requested this new section instead of the proposed Number Stories guidance
+refinement. Published base `081c8a9` passed hosted run 222. **One and Many / Einzahl
+und Mehrzahl** now adds Words & Talking / All Activities Learn + Practice using
+six canonical everyday nouns, explicit EN/DE count phrases 1–3, paired listening,
+optional unscored speaking and saved five-/ten-task picture-recognition rounds.
+Home now has 37 live entries (34 native/three web), Words has six. Existing IDs,
+rounds and wire formats remain compatible. The new owner reuses the established
+choice host/audio/progress/cache. New shell rendering is extracted after hitting
+the JVM method-size limit; no broader route rewrite.
+[Review, complete logs and gallery](docs/noun-number-2026-12-17/README.md).
+
+Full JVM **763/763**, both APKs/lint pass (0 errors, 7 warnings, 2 informational).
+Focused Android **11/11**, 52.383s; full configured selection plus both-language
+Home routes **109/109**, 487.789s, no failures/errors/skips. CI adds eleven cases
+(107 configured); hosted confirmation is pending publication. Coverage includes
+all six nouns’ authored forms/art decoding; balanced frozen plans; exact wrong/answered/
+completed restoration and progress deduplication; eight enlarged EN/DE phone/
+short/tablet fixtures; both real round lengths with Options/language/recreation/
+retry/Help/Replay/Learn return/completion/new-round settings; lazy OFF and silent
+fresh-owner restore in both languages; and every Home entry/framework recreation.
+
+Initial compiler/sealed-model wiring, shell method-size failure, unsupported test
+ImageIO API, scroll-helper typo and stale prototype Home counts remain in raw logs.
+Original Android **7/11** had four uppercase tablet capture-name failures. Only
+artifact filenames changed; the same bounds/assertions then passed. Six final
+PNG hashes match the device; four final UI captures and all six source pictures
+were visually inspected. Component inset/viewport/scroll limits are explicit.
+Installed APK hashes match final local artifacts; tested-source hashes remain
+unchanged. All **89** original emulator files/bytes/settings were restored and
+verified; generated data retained in cache/noun-number-20261217-generated.
+Physical S24/Fire, child, actual assistive/audible/upgrade/process-death acceptance
+remain pending. Recognition does not demonstrate spoken plural production or
+mastery of other plural rules. Owner requested commit and push of this validated
+checkpoint; hosted confirmation of the expanded selection remains pending.
+
+---
+
 # One More / One Less guidance — 2026-12-15–17
 
 Owner authorized this next refinement after published `ffe2643`; hosted run 221

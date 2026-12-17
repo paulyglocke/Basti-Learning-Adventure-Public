@@ -1,0 +1,32 @@
+{
+  "base_commit": "081c8a9d62daeaceb78d66ec27c303c74f443e19",
+  "sha256": {
+    ".github/workflows/build-apk.yml": "f670e45915884436a103e277208deb275361aa20b8756bfcdfe5c0804b754761",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "9f2222d4175ebfb6c3dfc7cc03e3066fd02001e803917fbc4b4c8c1455cc004e",
+    "app/build/outputs/apk/debug/app-debug.apk": "357f891edcb8c2e4ee638ef4152be9e85fe1c7815f3810c19173d560a118925f",
+    "app/src/androidTest/java/com/bellfamily/bastischool/HomeMathsBrowseTest.kt": "114e44d96ae6b2dfbd3f6f454d7256787421e731ce5582761f62d455d58da27a",
+    "app/src/androidTest/java/com/bellfamily/bastischool/HomeRouteTest.kt": "f01e1520d405f4effdb44c4821fcd9e377807edd6535a4d6b04819f670ee0153",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NounNumberLayoutTest.kt": "78b966a776d285c7742ec20847633b62689b0511b892816f60b292c7fc652366",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NounNumberOwnerTest.kt": "a06017862b3545309b04f8147a52684f427c45ad8c28a3b4f861f4fe27c1ea26",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NounNumberRouteTest.kt": "de4b64f043c621d3febfb61c8df0174cc9259c369a75f4b0d7c2e327f24251fc",
+    "app/src/main/assets/school_actions/board/object_bag.png": "a230c9ac7919ea6efd07f8f117a71cc534704e52fe42ee57208bd8ca0f01877d",
+    "app/src/main/assets/school_actions/board/object_book.png": "e4588452019cec8da6971e5ea7a5ee0838d3c1b9edb7c6887cf14a09391fdb0d",
+    "app/src/main/assets/school_actions/board/object_pencil.png": "bf83c1c433c7c4fa2f8ef0448d81ff74ef842b7215675a10da4f92c8d472189e",
+    "app/src/main/assets/vocabulary/food/apple.jpg": "41fae73bfebdd447c861022e88cd29a136dd3f2deb15aa48f7d8ff63e49f415f",
+    "app/src/main/assets/vocabulary/food/banana.jpg": "d56ff1fd9dd61cb19c338eccbbd6cb223b1dca4b19c950afbcc5555bbb1965df",
+    "app/src/main/assets/vocabulary/food/orange.jpg": "e9b19cbdf02dd4b7cd1bdb7e5ff1d5091ec68028c1308f7c7bb8e4ec5036ccb1",
+    "app/src/main/java/com/bellfamily/bastischool/MainActivity.kt": "3c19a4f5dceb3d9249dc3d5b84d631af4c773ff0f9a24691e96a804e422da315",
+    "app/src/main/java/com/bellfamily/bastischool/ShellNavigation.kt": "a2f12f95027dddabdbc61942751728c27574f173bad6774b721913906ede7c77",
+    "app/src/main/java/com/bellfamily/bastischool/learning/grammar/NounNumberContent.kt": "38e92417bfa43463eb24c0d9ac372fd73a856804a74f0ba408fffd9023de0693",
+    "app/src/main/java/com/bellfamily/bastischool/learning/models/NounNumberGroup.kt": "2d9a1844d9109ba2c28ccd8a49c5f885b06ef1196d47848fa5d18515970824ce",
+    "app/src/main/java/com/bellfamily/bastischool/ui/grammar/NounNumberScreen.kt": "1bd70300797aadef12c678b455ac41ba3518f1f0edfb2eb3cd41012412beb32f",
+    "app/src/main/java/com/bellfamily/bastischool/ui/grammar/NounNumberViewModel.kt": "65fed750b4da956fb1007dc811751253c74026aa13fa7262560b6913ba0492b1",
+    "app/src/main/java/com/bellfamily/bastischool/ui/home/HomeActivityArtwork.kt": "fe3516478c1cbd23f234b86f6125334a6bc3b2f90f75e6622eed5b99b5ea8cce",
+    "app/src/main/java/com/bellfamily/bastischool/ui/home/HomeCatalogue.kt": "512336d99575b790b9efca2569ba05c379ce45395a83d00afbeace1f7a250bed",
+    "app/src/test/java/com/bellfamily/bastischool/HomeCardsTest.kt": "eb855da1d1d7929da06b0d1234e4c79162cbb35427e1c6a073f622313a1e7671",
+    "app/src/test/java/com/bellfamily/bastischool/HomeIntegrationTest.kt": "0da9e236e7cb55a9c07a51d314cb957801091d4a1f43a5b2cff784352572ddcc",
+    "app/src/test/java/com/bellfamily/bastischool/NounNumberNavigationTest.kt": "706b03ce9a4f79b700fb15a4704c555fc424f8f5471912dcccd8d653f6b34346",
+    "app/src/test/java/com/bellfamily/bastischool/learning/grammar/NounNumberTest.kt": "2e31b8e67f85d403852df247c3e70feb475228875323eccfbbbf28a095260293",
+    "app/src/testDebug/java/com/bellfamily/bastischool/ui/homeprototype/HomePrototypeModelTest.kt": "e6c3dd43082a41da41c7e84a204d466cb5d61201bc33f316890bb156aef96cc4"
+  }
+}

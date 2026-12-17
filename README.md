@@ -12,13 +12,14 @@ Core learning remains fully offline, without accounts, advertising, Google Play 
 
 ## Current implementation
 
-Current source baseline: `8e3407f` (2026-11-26). Home exposes **36 live entries:
-33 native and three retained web**, with 20 entries in Numbers & Maths. Entry
+Current source (2026-12-17) adds One and Many / Einzahl und Mehrzahl for everyday
+singular/plural practice. Home exposes **37 live entries: 34 native and three
+retained web**, with 20 entries in Numbers & Maths. Entry
 counts include choosers with several modes; they are not counts of screens or skills.
 The [current activity/acceptance inventory](docs/ACTIVITY_ACCEPTANCE.md) lists every
 entry, initial destination, evidence layer and remaining acceptance work.
 
-Native curriculum includes communication/Vocabulary/written initials; 53 verb lessons
+Native curriculum includes [everyday singular/plural practice](docs/noun-number-2026-12-17/README.md), communication/Vocabulary/written initials; 53 verb lessons
 and Animal Actions; Prepositions; Days/Seasons/Months/Clock; Colours/Rainbow;
 Habitats/Animal Groups; Follow/School Skills/Wash Hands; Memory Pairs; and Maths
 from quantity recognition through concrete number bonds, quantity change, number
@@ -42,7 +43,10 @@ Published `ee86a70` then failed [hosted run 216](https://github.com/paulyglocke/
 with 17 Android window/foreground failures; build and browser passed. The
 [CI readiness follow-up](docs/ci-window-focus-2026-12-03/README.md) records the
 controlled lockscreen reproduction, explicit wake/unlock gate and retained
-diagnostics. Its hosted result is still pending. Physical acceptance remains separate.
+diagnostics. The subsequent published base `081c8a9` passed
+[hosted run 222](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/50023107228).
+The new singular/plural checkpoint passes 763 JVM and 109 Android cases locally;
+its hosted and physical acceptance remain separate.
 
 The owner-approved [consolidation plan](docs/CONSOLIDATION_PLAN.md) prioritizes a
 trusted baseline, refinement of existing experiences, maintainability and then a
