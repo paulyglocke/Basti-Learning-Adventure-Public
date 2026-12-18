@@ -612,3 +612,15 @@ Options/recreation retain exact phase/reveal. Starting again from Learn begins
 a fresh hidden one-object example. This self-paced browsing mode does not use
 the picture-recognition round-length setting.
 [Review](docs/noun-say-2026-12-17/README.md).
+
+
+## Everyday word expansion — 2026-12-18
+
+Vocabulary's existing word-set chooser appends Everyday words / Alltagswörter
+after Animals, Classroom and Food & Drink; the Home route count stays 37. The
+existing Explore/Find/Name flows share its selection and illustrations. One and
+Many Learn and Say it first append four new nouns without changing saved shell
+keys or default selection. Learn offers the shared example sentence and manual
+Listen; Recall keeps the inflected target hidden until optional reveal. The
+expanded 5/10 practice pool applies only to new rounds; existing rounds retain
+their frozen identities. [Review](docs/vocabulary-expansion-2026-12-18/README.md).

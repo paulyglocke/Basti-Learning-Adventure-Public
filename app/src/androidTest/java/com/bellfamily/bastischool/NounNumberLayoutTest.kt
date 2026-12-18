@@ -61,7 +61,7 @@ class NounNumberLayoutTest(private val de: Boolean, private val window: String) 
                     onWord={word=it}, onCount={count=it}, onPhrase={listened++}, onContrast={listened++}, onIntroduction={listened++},
                     onPractice={practice=true}, onLearn={practice=false}, onAction={state=SessionReducer.reduce(state,it).state},
                     onReplay={listened++}, onAgain={}, onRetry={}, onHome={}, images=pictures,
-                    artworkFailed=pictures.isEmpty(), artworkBusy=false, onRetryArtwork={pictures=images})
+                    artworkFailed=pictures.isEmpty(), artworkBusy=false, onRetryArtwork={pictures=images}, onExample={listened++})
             } }
         } }
         readable("noun-number-intro")
@@ -69,12 +69,18 @@ class NounNumberLayoutTest(private val de: Boolean, private val window: String) 
             compose.onNodeWithTag("noun-number-word-${item.vocabulary.value}").performScrollTo().assertHeightIsAtLeast(56.dp).performClick()
             compose.onNodeWithTag("noun-number-count-3").performScrollTo().performClick()
             readable("noun-number-phrase-1"); readable("noun-number-phrase-3")
+            readable("noun-number-example-copy")
+            compose.onNodeWithTag("noun-number-example").performScrollTo().assertHeightIsAtLeast(56.dp).performClick()
             compose.onNodeWithTag("noun-number-model-3").assertContentDescriptionEquals(item.group(3).text.display[language])
+            if(item in NounNumberContent.newWords && window=="phone") {
+                compose.onNodeWithTag("noun-number-model-3").performScrollTo().assertIsDisplayed()
+                captureNativeDisplayReview("everyday-plural-${if(de)"de"else"en"}-${item.vocabulary.value.substringAfter('.')}",compose)
+            }
         }
         compose.onNodeWithTag("noun-number-word-food.banana").performScrollTo().performClick()
         compose.onNodeWithTag("noun-number-count-2").performScrollTo().performClick()
         compose.onNodeWithTag("noun-number-model-2").performScrollTo().performClick()
-        assertEquals(1, listened); assertEquals(0, state.current.attempts)
+        assertEquals(11, listened); assertEquals(0, state.current.attempts)
         captureNativeDisplayReview("noun-number-learn-${if(de)"de"else"en"}-${window.lowercase()}", compose) {
             compose.onNodeWithTag("noun-number-model-2").assertIsDisplayed()
         }

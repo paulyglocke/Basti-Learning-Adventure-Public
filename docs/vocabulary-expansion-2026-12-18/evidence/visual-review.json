@@ -1,0 +1,19 @@
+{
+  "device_captures_visually_reviewed": [
+    "everyday-production-en-brush",
+    "everyday-production-de-brush",
+    "everyday-production-en-tooth",
+    "everyday-plural-en-box",
+    "everyday-plural-en-brush",
+    "everyday-plural-en-shoe",
+    "everyday-plural-de-tooth",
+    "noun-say-production-de-revealed"
+  ],
+  "source_assets_visually_reviewed": [
+    "box.png",
+    "brush.png",
+    "shoe.png",
+    "tooth.png"
+  ],
+  "findings": "Single complete objects, three distinct silhouettes in plural groups, explicit EN/DE forms and meaningful examples. Production Activity insets and partial scrolling are separate from logical component fixture size; fixture system-chrome overlap is not production-inset evidence."
+}

@@ -1168,3 +1168,19 @@ owned emulator gracefully closed and process/device absence verified. Future CI
 adds new route/owner; no hosted/full-app/browser result claimed. S24/Fire, child,
 actual TalkBack/switch, audible offline voices and signed upgrade remain NOT RUN.
 See [review/gallery/evidence](docs/length-order-2026-11-25/README.md).
+
+
+## Everyday vocabulary / noun-number v2 — 2026-12-18
+
+Full JVM 773/773; both debug APKs/lint pass (0 errors, 7 warnings, 2 informational).
+Actual published v1 journals protect wrong/solved/completed 5/10 rounds and their
+progress origins, with v2-only Play again. Android: 33 distinct cases pass across
+final layouts 16/16 and 17 unchanged route/owner/startup/Home cases. Initial scoped
+33 had 25 passes and eight stale six-word expected-listen totals; exact dynamic
+count and all ten-word coverage pass. Runtime APK is byte-identical across runs;
+test APK identities, raw failure/pass logs and derived case counts are explicit.
+No full-app or hosted candidate result is claimed. New route and sentence-owner
+cases join CI. Twelve device PNGs are hash-verified, eight visually reviewed;
+production and 2× text component viewport/inset limits are distinguished. Original
+89 app files/bytes/settings restored. Physical/child/assistive/audible/upgrade/OS
+process-death acceptance remains separate. [Review and evidence](docs/vocabulary-expansion-2026-12-18/README.md).

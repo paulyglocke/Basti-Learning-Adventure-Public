@@ -971,6 +971,7 @@ class MainActivity : ComponentActivity() {
             onCount = { count -> changeRoute(navigation.copy(nounNumberCount=count)); nativeNounNumber.phrase(com.bellfamily.bastischool.learning.grammar.NounNumberContent.word(ContentId(navigation.nounNumberWord)).group(count).id) },
             onPhrase = nativeNounNumber::phrase,
             onContrast = { nativeNounNumber.contrast(ContentId(navigation.nounNumberWord), navigation.nounNumberCount) },
+            onExample = { nativeNounNumber.example(ContentId(navigation.nounNumberWord)) },
             onIntroduction = nativeNounNumber::introduction,
             onPractice = { changeRoute(navigation.copy(screen=ShellScreen.NOUN_NUMBER_PRACTICE)) },
             onLearn = { changeRoute(navigation.copy(screen=ShellScreen.NOUN_NUMBER_LEARN)) },

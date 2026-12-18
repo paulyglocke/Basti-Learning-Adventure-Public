@@ -47,7 +47,7 @@ class NounSayRouteTest(private val de:Boolean) {
             prefs.edit().putString("lang",if(de)"de"else"en").putString("audioMode","off").putBoolean("sound",false).putInt("round",5).commit()
             ActivityScenario.launch(MainActivity::class.java).use {scenario ->
                 fun vm():NounNumberViewModel {lateinit var v:NounNumberViewModel;scenario.onActivity {v=ViewModelProvider(it)[NounNumberViewModel::class.java]};return v}
-                fun ready() {compose.waitUntil(20_000) {val v=vm();!v.busy&&!v.saveFailed&&v.images.size==6}}
+                fun ready() {compose.waitUntil(20_000) {val v=vm();!v.busy&&!v.saveFailed&&v.images.size==NounNumberContent.words.size}}
                 fun click(tag:String) {
                     val node=compose.onNodeWithTag(tag)
                     if(compose.onAllNodes(hasTestTag(tag) and hasAnyAncestor(hasScrollAction())).fetchSemanticsNodes().isNotEmpty())node.performScrollTo()
@@ -56,23 +56,23 @@ class NounSayRouteTest(private val de:Boolean) {
                 fun back() {scenario.onActivity {it.onBackPressedDispatcher.onBackPressed()};ready()}
                 fun recreate():Bundle {saved.set(null);scenario.recreate();ready();return checkNotNull(saved.get())}
                 compose.openHomeActivity(if(de)"Einzahl und Mehrzahl"else"One and Many");ready()
-                click("noun-number-word-school.book");click("noun-number-count-3");click("noun-number-say")
+                click("noun-number-word-body.tooth");click("noun-number-count-3");click("noun-number-say")
                 compose.onNodeWithTag("noun-say-model",useUnmergedTree=true).assertDoesNotExist()
                 assertNull(vm().state)
                 val single=recreate();assertEquals("NOUN_NUMBER_SAY",single.getString("screen"));assertEquals("one",single.getString("nounSayPhase"))
-                assertFalse(single.getBoolean("nounSayRevealed"));assertEquals("school.book",single.getString("nounNumberWord"));assertEquals(3,single.getInt("nounNumberCount"))
+                assertFalse(single.getBoolean("nounSayRevealed"));assertEquals("body.tooth",single.getString("nounNumberWord"));assertEquals(3,single.getInt("nounNumberCount"))
                 click("noun-say-next")
                 compose.onNodeWithTag("noun-say-model",useUnmergedTree=true).assertDoesNotExist()
                 captureNativeDisplayReview("noun-say-production-${if(de)"de"else"en"}-hidden",compose)
                 click("shell-options");scenario.recreate();compose.onNodeWithTag("options-screen").assertExists();back()
                 val hidden=recreate();assertEquals("many",hidden.getString("nounSayPhase"));assertFalse(hidden.getBoolean("nounSayRevealed"))
                 click("noun-say-reveal")
-                val model=if(de)"drei Bücher"else"three books"
+                val model=if(de)"drei Zähne"else"three teeth"
                 compose.onNodeWithTag("noun-say-model",useUnmergedTree=true).performScrollTo().assertTextEquals(model)
                 click("noun-say-model-listen")
                 val shown=recreate();assertTrue(shown.getBoolean("nounSayRevealed"));assertEquals("many",shown.getString("nounSayPhase"))
                 click("shell-options");click(if(de)"options-language-en"else"options-language-de");scenario.recreate();back()
-                compose.onNodeWithTag("noun-say-model",useUnmergedTree=true).performScrollTo().assertTextEquals(if(de)"three books"else"drei Bücher")
+                compose.onNodeWithTag("noun-say-model",useUnmergedTree=true).performScrollTo().assertTextEquals(if(de)"three teeth"else"drei Zähne")
                 captureNativeDisplayReview("noun-say-production-${if(de)"en"else"de"}-revealed",compose)
                 click("noun-say-hide");compose.onNodeWithTag("noun-say-model",useUnmergedTree=true).assertDoesNotExist()
                 click("noun-say-next");assertEquals("one",recreate().getString("nounSayPhase"))

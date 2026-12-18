@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "generate",
+  "format": "Original generated PNGs, copied without image edits",
+  "assets": [
+    {
+      "file": "box.png",
+      "prompt": "Use case: scientific-educational. Asset type: canonical single-object vocabulary illustration for an offline English/German school-readiness app for a 6–7 year old. Primary request: exactly ONE plain closed small cardboard storage box, lid shut, warm light brown corrugated cardboard, clearly a box and not a crate or chest; no tape labels. Style: polished realistic coloured-pencil/gouache educational object illustration with subtle fine paper grain, friendly but not babyish, readable at a small size. Square 1024x1024 composition. Single whole object centered, takes about 70 percent of frame, comfortable empty margin all around. Warm pale cream lightly textured paper background, soft diffuse studio light and subtle contact shadow. Restrained natural colour, crisp silhouette. No other objects, no people, no decorative marks, no text, numbers, letters, logos, watermark, border or collage. This individual object will be repeated in groups to teach exact counts, so it must depict exactly one complete object.",
+      "source": "/Users/paulbell/.codex/generated_images/01a25bf5-5e43-7253-b165-108b2283b6a6/exec-a858c9b2-f9ef-4ae0-9805-9ee7aa6a90fc.png"
+    },
+    {
+      "file": "brush.png",
+      "prompt": "Use case: scientific-educational. Asset type: canonical single-object vocabulary illustration for an offline English/German school-readiness app for a 6–7 year old. Primary request: exactly ONE hairbrush, oval wooden head with clearly visible short dark bristles and ONE wooden handle, three-quarter angle showing the bristles; unmistakably a hairbrush, not a paintbrush or toothbrush. Style: polished realistic coloured-pencil/gouache educational object illustration with subtle fine paper grain, friendly but not babyish, readable at a small size. Square 1024x1024 composition. Single whole object centered, takes about 70 percent of frame, comfortable empty margin all around. Warm pale cream lightly textured paper background, soft diffuse studio light and subtle contact shadow. Restrained natural colour, crisp silhouette. No other objects, no people, no decorative marks, no text, numbers, letters, logos, watermark, border or collage. This individual object will be repeated in groups to teach exact counts, so it must depict exactly one complete object.",
+      "source": "/Users/paulbell/.codex/generated_images/01a25bf5-5e43-7253-b165-108b2283b6a6/exec-9b67ca0c-2666-433a-a59c-6eeea9e920a8.png"
+    },
+    {
+      "file": "shoe.png",
+      "prompt": "Use case: scientific-educational. Asset type: canonical single-object vocabulary illustration for an offline English/German school-readiness app for a 6–7 year old. Primary request: exactly ONE blue everyday closed shoe with a white rubber sole and simple hook-and-loop strap, side three-quarter view; single shoe only, no pair, no brand. Style: polished realistic coloured-pencil/gouache educational object illustration with subtle fine paper grain, friendly but not babyish, readable at a small size. Square 1024x1024 composition. Single whole object centered, takes about 70 percent of frame, comfortable empty margin all around. Warm pale cream lightly textured paper background, soft diffuse studio light and subtle contact shadow. Restrained natural colour, crisp silhouette. No other objects, no people, no decorative marks, no text, numbers, letters, logos, watermark, border or collage. This individual object will be repeated in groups to teach exact counts, so it must depict exactly one complete object.",
+      "source": "/Users/paulbell/.codex/generated_images/01a25bf5-5e43-7253-b165-108b2283b6a6/exec-8d00b6eb-7973-4ebb-b611-8a595ef8dfce.png"
+    },
+    {
+      "file": "tooth.png",
+      "prompt": "Use case: scientific-educational. Asset type: canonical single-object vocabulary illustration for an offline English/German school-readiness app for a 6–7 year old. Primary request: exactly ONE healthy ivory-white human molar tooth, broad enamel crown with natural cusps and two visible short tapered roots, simple anatomically recognisable educational depiction, upright three-quarter view, no face, no blood or gums. Style: polished realistic coloured-pencil/gouache educational object illustration with subtle fine paper grain, friendly but not babyish, readable at a small size. Square 1024x1024 composition. Single whole object centered, takes about 70 percent of frame, comfortable empty margin all around. Warm pale cream lightly textured paper background, soft diffuse studio light and subtle contact shadow. Restrained natural colour, crisp silhouette. No other objects, no people, no decorative marks, no text, numbers, letters, logos, watermark, border or collage. This individual object will be repeated in groups to teach exact counts, so it must depict exactly one complete object.",
+      "source": "/Users/paulbell/.codex/generated_images/01a25bf5-5e43-7253-b165-108b2283b6a6/exec-a53b7699-43f3-4b03-b995-b07ac11fa850.png"
+    }
+  ]
+}

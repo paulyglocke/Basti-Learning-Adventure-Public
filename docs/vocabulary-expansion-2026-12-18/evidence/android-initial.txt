@@ -1,0 +1,659 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.NounSayLayoutTest:
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-phone]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-phone](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-phone]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-short]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-short](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-short]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletportrait]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletportrait](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletportrait]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletlandscape]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletlandscape](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletlandscape]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-phone]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-phone](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-phone]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-short]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-short](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-short]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletportrait]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletportrait](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletportrait]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletlandscape]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletlandscape](com.bellfamily.bastischool.NounSayLayoutTest):
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+INSTRUMENTATION_STATUS: test=pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletlandscape]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayRouteTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.NounSayRouteTest:
+INSTRUMENTATION_STATUS: test=phaseAndRevealedWordsSurviveOptionsLanguageAndFrameworkRecreationWithoutAttempts[de=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayRouteTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=phaseAndRevealedWordsSurviveOptionsLanguageAndFrameworkRecreationWithoutAttempts[de=false]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayRouteTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=phaseAndRevealedWordsSurviveOptionsLanguageAndFrameworkRecreationWithoutAttempts[de=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounSayRouteTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=phaseAndRevealedWordsSurviveOptionsLanguageAndFrameworkRecreationWithoutAttempts[de=true]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberOwnerTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.NounNumberOwnerTest:
+INSTRUMENTATION_STATUS: test=exploreIsUnscoredOffIsLazyAndRestorationIsSilentInBothLanguages
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberOwnerTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=exploreIsUnscoredOffIsLazyAndRestorationIsSilentInBothLanguages
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberOwnerTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydaySentencesAndPluralModelsUseCurrentLanguageAndRespectSoundOffWithoutAssessment
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberOwnerTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydaySentencesAndPluralModelsUseCurrentLanguageAndRespectSoundOffWithoutAssessment
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberOwnerTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=sayFirstNeverSpeaksAHiddenModelOrWritesRecognitionEvidence
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberOwnerTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=sayFirstNeverSpeaksAHiddenModelOrWritesRecognitionEvidence
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.NounNumberLayoutTest:
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-phone]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-phone]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-short]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-short]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-tabletPortrait]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-tabletPortrait]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-tabletLandscape]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-tabletLandscape]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-phone]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-phone]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-short]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-short]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-tabletPortrait]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-tabletPortrait]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-tabletLandscape]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberLayoutTest
+INSTRUMENTATION_STATUS: current=21
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-tabletLandscape]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberRouteTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.NounNumberRouteTest:
+INSTRUMENTATION_STATUS: test=everydayLearningAndSavedPracticeSurviveOptionsLanguageWrongAnswersAndCompletion[round=5]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberRouteTest
+INSTRUMENTATION_STATUS: current=22
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayLearningAndSavedPracticeSurviveOptionsLanguageWrongAnswersAndCompletion[round=5]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberRouteTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayLearningAndSavedPracticeSurviveOptionsLanguageWrongAnswersAndCompletion[round=10]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.NounNumberRouteTest
+INSTRUMENTATION_STATUS: current=23
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayLearningAndSavedPracticeSurviveOptionsLanguageWrongAnswersAndCompletion[round=10]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest:
+INSTRUMENTATION_STATUS: test=everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest
+INSTRUMENTATION_STATUS: current=24
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=false]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest
+INSTRUMENTATION_STATUS: current=25
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=true]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest:
+INSTRUMENTATION_STATUS: test=allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest
+INSTRUMENTATION_STATUS: current=26
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest
+INSTRUMENTATION_STATUS: current=27
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest:
+INSTRUMENTATION_STATUS: test=foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest
+INSTRUMENTATION_STATUS: current=28
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyActivityChooserScreenTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.vocabulary.VocabularyActivityChooserScreenTest:
+INSTRUMENTATION_STATUS: test=englishChooserShowsAllOriginalModesAndEachOpensItsActualPhase
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyActivityChooserScreenTest
+INSTRUMENTATION_STATUS: current=29
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=englishChooserShowsAllOriginalModesAndEachOpensItsActualPhase
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyActivityChooserScreenTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=germanChooserWrapsAllThreeLabelsAndHomeStaysAvailable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.vocabulary.VocabularyActivityChooserScreenTest
+INSTRUMENTATION_STATUS: current=30
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=germanChooserWrapsAllThreeLabelsAndHomeStaysAvailable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.MainActivityStartupTest:
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=31
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeRouteTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.HomeRouteTest:
+INSTRUMENTATION_STATUS: test=everyHomeEntryOpensItsExistingDestinationAndReturnsHome[en]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeRouteTest
+INSTRUMENTATION_STATUS: current=32
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everyHomeEntryOpensItsExistingDestinationAndReturnsHome[en]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeRouteTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=everyHomeEntryOpensItsExistingDestinationAndReturnsHome[de]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.HomeRouteTest
+INSTRUMENTATION_STATUS: current=33
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=33
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=everyHomeEntryOpensItsExistingDestinationAndReturnsHome[de]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 268.693
+There were 8 failures:
+1) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-phone](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+2) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-short](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+3) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletportrait](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+4) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletlandscape](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+5) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-phone](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+6) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-short](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+7) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletportrait](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+8) pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletlandscape](com.bellfamily.bastischool.NounSayLayoutTest)
+java.lang.AssertionError: expected:<24> but was:<40>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.bellfamily.bastischool.NounSayLayoutTest.pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable(NounSayLayoutTest.kt:82)
+
+FAILURES!!!
+Tests run: 33,  Failures: 8
+
+
+INSTRUMENTATION_CODE: -1

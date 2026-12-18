@@ -63,12 +63,13 @@ fun VocabularyActivityChooserScreen(
         Text(t("Choose a word set", "Wähle eine Wortgruppe"), Modifier.fillMaxWidth().semantics { heading() },
             style = BastiTypography.answer, color = BastiPalette.ink)
         Column(verticalArrangement = Arrangement.spacedBy(BastiSpacing.small)) {
-            listOf(ContentId("category.animals"), VocabularyContent.classroom, VocabularyContent.food).chunked(2).forEach { rowSets ->
+            VocabularyContent.categories.chunked(2).forEach { rowSets ->
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(BastiSpacing.small)) {
                     rowSets.forEach { set ->
                         val title = when(set) {
                             VocabularyContent.classroom -> t("Classroom things", "Klassenzimmer")
                             VocabularyContent.food -> t("Food & Drink", "Essen & Trinken")
+                            VocabularyContent.everyday -> t("Everyday words", "Alltagswörter")
                             else -> t("Animals", "Tiere")
                         }
                         Surface(onClick = { onCategory(set) }, enabled = ready && !busy && !saveFailed,
@@ -122,11 +123,12 @@ fun VocabularyActivityChooserScreen(
             when(selectedCategory) {
                 VocabularyContent.classroom -> t("Listen and choose the classroom picture.","Höre zu und wähle das Klassenraumbild.")
                 VocabularyContent.food -> t("Listen and choose the matching food or drink.","Höre zu und wähle das passende Essen oder Getränk.")
+                VocabularyContent.everyday -> t("Listen and choose the matching picture.","Höre zu und wähle das passende Bild.")
                 else -> t("Listen and choose the animal picture.", "Höre zu und wähle das Tierbild.")
             },
             ready && !busy && !saveFailed, onChoose)
         VocabularyChoice(VocabularyPhase.NAME, t("What is it?", "Was ist das?"),
-            if(selectedCategory==VocabularyContent.classroom || selectedCategory==VocabularyContent.food) t("Look at the picture and choose its name.","Sieh dir das Bild an und wähle den Namen.") else t("Look at the animal and choose its name.", "Sieh dir das Tier an und wähle seinen Namen."),
+            if(selectedCategory!=ContentId("category.animals")) t("Look at the picture and choose its name.","Sieh dir das Bild an und wähle den Namen.") else t("Look at the animal and choose its name.", "Sieh dir das Tier an und wähle seinen Namen."),
             ready && !busy && !saveFailed, onChoose)
 
         if (busy && !ready) Text(t("Opening Vocabulary…", "Wortschatz wird geöffnet …"),
@@ -153,6 +155,7 @@ private fun ExploreCopy(language: ContentLanguage, category: ContentId, modifier
         Text(when(category) {
             VocabularyContent.classroom -> if(german) "Sieh einen Gegenstand, lerne seinen Namen und höre zu." else "See a classroom thing, learn its name and listen."
             VocabularyContent.food -> if(german) "Sieh ein Essen oder Getränk, lerne den Namen und höre zu." else "See a food or drink, learn its name and listen."
+            VocabularyContent.everyday -> if(german) "Lerne Wörter aus deinem Alltag. Höre die Namen und Sätze." else "Learn words from your day. Listen to names and sentences."
             else -> if(german) "Sieh ein Tier, lerne seinen Namen und höre zu." else "See an animal, learn its name and listen."
         },
             Modifier.fillMaxWidth(), style = BastiTypography.parentInformation, color = BastiPalette.ink)

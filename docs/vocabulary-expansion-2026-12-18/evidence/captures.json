@@ -1,0 +1,110 @@
+[
+  {
+    "name": "everyday-production-en-box",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-production-en-box.png",
+    "sha256": "ac99baf1e00311a228b49cff5be684177741e9d5513cf2608731cd20e094f31e",
+    "device_sha256": "ac99baf1e00311a228b49cff5be684177741e9d5513cf2608731cd20e094f31e",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "c050c6961b08c34f1055ddf44b429c685ab0a790b08b0e1783c3cd7f5d078d86",
+    "runner_log": "android-initial.txt"
+  },
+  {
+    "name": "everyday-production-en-brush",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-production-en-brush.png",
+    "sha256": "66a87d9a77972b2f7baaf5ad3b4e6c9cf6a387af906fb98153c0eacfa53775d8",
+    "device_sha256": "66a87d9a77972b2f7baaf5ad3b4e6c9cf6a387af906fb98153c0eacfa53775d8",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "c050c6961b08c34f1055ddf44b429c685ab0a790b08b0e1783c3cd7f5d078d86",
+    "runner_log": "android-initial.txt"
+  },
+  {
+    "name": "everyday-production-en-shoe",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-production-en-shoe.png",
+    "sha256": "a66ec53e1d861196a6781911c3f0b45f7a77dd12f59639f69bec2d5193c9803f",
+    "device_sha256": "a66ec53e1d861196a6781911c3f0b45f7a77dd12f59639f69bec2d5193c9803f",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "c050c6961b08c34f1055ddf44b429c685ab0a790b08b0e1783c3cd7f5d078d86",
+    "runner_log": "android-initial.txt"
+  },
+  {
+    "name": "everyday-production-en-tooth",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-production-en-tooth.png",
+    "sha256": "67ace938e5c402904b69975a4d88e3c3d9f90aa463150f256d83f3ff83c55cd7",
+    "device_sha256": "67ace938e5c402904b69975a4d88e3c3d9f90aa463150f256d83f3ff83c55cd7",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "c050c6961b08c34f1055ddf44b429c685ab0a790b08b0e1783c3cd7f5d078d86",
+    "runner_log": "android-initial.txt"
+  },
+  {
+    "name": "everyday-production-de-brush",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-production-de-brush.png",
+    "sha256": "e912da5014ee90f6d8e5d617b053e5ae6eec269c0ac3e356a8c450148a6d0dab",
+    "device_sha256": "e912da5014ee90f6d8e5d617b053e5ae6eec269c0ac3e356a8c450148a6d0dab",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "c050c6961b08c34f1055ddf44b429c685ab0a790b08b0e1783c3cd7f5d078d86",
+    "runner_log": "android-initial.txt"
+  },
+  {
+    "name": "everyday-plural-en-box",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-plural-en-box.png",
+    "sha256": "9c7a7317b42251b12169df0ba8e384150a092a498b3ccd86ff3dcda43f5c3aa4",
+    "device_sha256": "9c7a7317b42251b12169df0ba8e384150a092a498b3ccd86ff3dcda43f5c3aa4",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "d8a00a469d76a612ae7561a1439dd105fd0e82877cc02d52f343157edc8c575b",
+    "runner_log": "android-layout.txt"
+  },
+  {
+    "name": "everyday-plural-en-brush",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-plural-en-brush.png",
+    "sha256": "749c40c67317abfea8f94f4dd364a36aabe64dfa156956d8d46cd02b2305a83c",
+    "device_sha256": "749c40c67317abfea8f94f4dd364a36aabe64dfa156956d8d46cd02b2305a83c",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "d8a00a469d76a612ae7561a1439dd105fd0e82877cc02d52f343157edc8c575b",
+    "runner_log": "android-layout.txt"
+  },
+  {
+    "name": "everyday-plural-en-shoe",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-plural-en-shoe.png",
+    "sha256": "36d41dd7754a7f6fb9ea98497d58dd0e03f2fe9cbc0b30e800c4fd928a988e1b",
+    "device_sha256": "36d41dd7754a7f6fb9ea98497d58dd0e03f2fe9cbc0b30e800c4fd928a988e1b",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "d8a00a469d76a612ae7561a1439dd105fd0e82877cc02d52f343157edc8c575b",
+    "runner_log": "android-layout.txt"
+  },
+  {
+    "name": "everyday-plural-en-tooth",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-plural-en-tooth.png",
+    "sha256": "768d66c55a973cff1c212ae95131c0f6f5e77fcb937e4af1bf2aef9596141a52",
+    "device_sha256": "768d66c55a973cff1c212ae95131c0f6f5e77fcb937e4af1bf2aef9596141a52",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "d8a00a469d76a612ae7561a1439dd105fd0e82877cc02d52f343157edc8c575b",
+    "runner_log": "android-layout.txt"
+  },
+  {
+    "name": "everyday-plural-de-tooth",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/everyday-plural-de-tooth.png",
+    "sha256": "d2330e5339437dae2464f337a7b52c767e9a7ea25c35117dc0ef57cc5675d56a",
+    "device_sha256": "d2330e5339437dae2464f337a7b52c767e9a7ea25c35117dc0ef57cc5675d56a",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "d8a00a469d76a612ae7561a1439dd105fd0e82877cc02d52f343157edc8c575b",
+    "runner_log": "android-layout.txt"
+  },
+  {
+    "name": "noun-say-production-de-revealed",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-production-de-revealed.png",
+    "sha256": "88cbc0f0cd5f57c86b017e0c9ee6f6c03a4f373882ab20ba0ec632ad368cc76c",
+    "device_sha256": "88cbc0f0cd5f57c86b017e0c9ee6f6c03a4f373882ab20ba0ec632ad368cc76c",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "c050c6961b08c34f1055ddf44b429c685ab0a790b08b0e1783c3cd7f5d078d86",
+    "runner_log": "android-initial.txt"
+  },
+  {
+    "name": "noun-say-hidden-de-tabletlandscape",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-hidden-de-tabletlandscape.png",
+    "sha256": "cc6ee6c6df90546668c2f7e4ec9eff959e268caf0605ac48d59c1bdb3a8eeb9a",
+    "device_sha256": "cc6ee6c6df90546668c2f7e4ec9eff959e268caf0605ac48d59c1bdb3a8eeb9a",
+    "app_apk_sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "test_apk_sha256": "d8a00a469d76a612ae7561a1439dd105fd0e82877cc02d52f343157edc8c575b",
+    "runner_log": "android-layout.txt"
+  }
+]

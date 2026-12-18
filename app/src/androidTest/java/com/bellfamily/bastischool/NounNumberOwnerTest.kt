@@ -33,13 +33,13 @@ class NounNumberOwnerTest {
             lateinit var vm:NounNumberViewModel
             fun settled() {
                 val deadline=System.nanoTime()+20_000_000_000L
-                do {var done=false;main {done=!vm.busy&&!vm.saveFailed&&vm.images.size==6};if(done)return;Thread.sleep(20)}while(System.nanoTime()<deadline)
+                do {var done=false;main {done=!vm.busy&&!vm.saveFailed&&vm.images.size==NounNumberContent.words.size};if(done)return;Thread.sleep(20)}while(System.nanoTime()<deadline)
                 fail("Noun-number owner did not settle")
             }
             try {
                 main {vm=NounNumberViewModel(app){created++;engine};store.put("say",vm)
                     vm.configure(if(language==ContentLanguage.GERMAN)"de"else"en",mode,10);vm.setVisible(true)};settled()
-                val hidden=NounSayState(ContentId("school.book"),3,NounSayPhase.MANY)
+                val hidden=NounSayState(ContentId("body.tooth"),3,NounSayPhase.MANY)
                 main {
                     vm.sayModel(hidden);assertEquals(0,created)
                     vm.sayQuestion(hidden,automatic=true);vm.sayQuestion(hidden)
@@ -61,6 +61,40 @@ class NounNumberOwnerTest {
             } finally {main {store.clear()}}
         }
     }
+    @Test fun everydaySentencesAndPluralModelsUseCurrentLanguageAndRespectSoundOffWithoutAssessment() {
+        val instrumentation=InstrumentationRegistry.getInstrumentation()
+        val app=instrumentation.targetContext.applicationContext as Application
+        fun main(block:()->Unit)=instrumentation.runOnMainSync(block)
+        for(language in ContentLanguage.entries) for(mode in listOf("all","questions","off")) isolatedNounNumberStores {
+            val store=ViewModelStore();val engine=Engine();var created=0
+            lateinit var vm:NounNumberViewModel
+            try {
+                main { vm=NounNumberViewModel(app){created++;engine};store.put("examples",vm)
+                    vm.configure(if(language==ContentLanguage.GERMAN)"de"else"en",mode,10);vm.setVisible(true) }
+                val deadline=System.nanoTime()+20_000_000_000L
+                while(true) {
+                    var ready=false;main {ready=!vm.busy&&!vm.saveFailed&&vm.images.size==NounNumberContent.words.size}
+                    if(ready)break
+                    check(System.nanoTime()<deadline);Thread.sleep(20)
+                }
+                for(word in NounNumberContent.newWords) main {
+                    vm.phrase(word.group(3).id)
+                    if(mode!="off")assertEquals(word.group(3).text.speech[language],engine.spoken.last().text)
+                    vm.example(word.vocabulary)
+                    if(mode!="off")assertEquals(word.item.example.speech[language],engine.spoken.last().text)
+                }
+                main {
+                    assertEquals(if(mode=="off")0 else 8,engine.spoken.size)
+                    assertEquals(if(mode=="off")0 else 1,created)
+                    assertNull(vm.state);vm.setVisible(false)
+                    vm.example(ContentId("home.box"));assertEquals(if(mode=="off")0 else 8,engine.spoken.size)
+                }
+                assertFalse(java.io.File(app.noBackupFilesDir,"noun-number-session/events.bin").exists())
+                assertTrue((com.bellfamily.bastischool.learning.progress.android.AndroidProgressRepository.create(app).read()
+                    as com.bellfamily.bastischool.learning.progress.ProgressReadResult.Events).records.isEmpty())
+            } finally {main {store.clear()}}
+        }
+    }
     @Test fun exploreIsUnscoredOffIsLazyAndRestorationIsSilentInBothLanguages() {
         val instrumentation=InstrumentationRegistry.getInstrumentation()
         val app=instrumentation.targetContext.applicationContext as Application
@@ -70,7 +104,7 @@ class NounNumberOwnerTest {
             lateinit var vm:NounNumberViewModel
             fun settled(practice:Boolean=false) {
                 val deadline=System.nanoTime()+20_000_000_000L
-                do {var done=false;main {done=!vm.busy&&!vm.saveFailed&&vm.images.size==6&&(!practice||vm.state!=null)};if(done)return;Thread.sleep(20)}while(System.nanoTime()<deadline)
+                do {var done=false;main {done=!vm.busy&&!vm.saveFailed&&vm.images.size==NounNumberContent.words.size&&(!practice||vm.state!=null)};if(done)return;Thread.sleep(20)}while(System.nanoTime()<deadline)
                 fail("Noun-number owner did not settle")
             }
             try {

@@ -35,6 +35,19 @@ picture prompts, optional model reveal/listening and exact Options/recreation
 state, with no automatic speech grading or new assessed progress. Local validation
 passes 768 JVM and 120 Android cases; physical/audio/child acceptance remains pending. [Review](docs/noun-say-2026-12-17/README.md).
 
+The published Say it first checkpoint passed hosted run 224 at `f33a7696`.
+The owner then approved deeper everyday vocabulary expansion. The new
+[box/brush/shoe/tooth pack](docs/vocabulary-expansion-2026-12-18/README.md) is
+implemented locally with shared Vocabulary Explore/Find/Name and noun-number
+Learn/recognition/recall, explicit compatible v1 restoration, original artwork
+and authored EN/DE sentence examples. Validation: 773 JVM; 33 distinct Android
+cases pass across final layouts and unchanged routes/owners; build/lint pass.
+Physical/child/audio acceptance remains separate. Owner requested commit and push;
+hosted confirmation of this checkpoint remains pending.
+The [vocabulary plan](docs/vocabulary-expansion-2026-12-18/VOCABULARY_PLAN.md)
+proposes a small getting-dressed pack next, then body/home/food families connected
+with actions, description and communicating needs. Later packs are not implemented.
+
 ## Established baseline
 
 Current entry/runtime status is reconciled against `8e3407f` on 2026-11-26 in [the inventory](docs/ACTIVITY_ACCEPTANCE.md); individual evidence keeps its tested revision. “Implemented” does not mean physically accepted; current validation layers and device gaps are in [TESTING_QA_SPEC.md](TESTING_QA_SPEC.md).

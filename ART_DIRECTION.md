@@ -217,3 +217,15 @@ emoji or baked-in words. The native Home thumbnail contrasts one banana with two
 Original six source illustrations were visually inspected for single-object
 clarity; component/production/device acceptance remain distinct.
 [Review](docs/noun-number-2026-12-17/README.md).
+
+
+## Everyday vocabulary expansion — 2026-12-18
+
+Four original single-object PNGs (cardboard box, hairbrush, single shoe, molar
+tooth) share the existing cream-paper educational style. Canonical vocabulary
+records supply one offline asset each to Vocabulary, One and Many and Say it
+first. No words, count labels, paired shoes or decorative countable objects are
+baked into the images. Full built-in imagegen prompt set, intended senses and
+source paths: [artwork provenance](docs/vocabulary-expansion-2026-12-18/artwork/README.md).
+All four originals were visually reviewed; child/physical recognition remains a
+separate check. [App review](docs/vocabulary-expansion-2026-12-18/README.md).

@@ -18,7 +18,11 @@ class NounNumberTest {
             listOf("food.orange", "one orange", "two oranges", "three oranges", "eine Orange", "zwei Orangen", "drei Orangen"),
             listOf("school.book", "one book", "two books", "three books", "ein Buch", "zwei Bücher", "drei Bücher"),
             listOf("school.pencil", "one pencil", "two pencils", "three pencils", "ein Bleistift", "zwei Bleistifte", "drei Bleistifte"),
-            listOf("school.bag", "one backpack", "two backpacks", "three backpacks", "ein Rucksack", "zwei Rucksäcke", "drei Rucksäcke"))
+            listOf("school.bag", "one backpack", "two backpacks", "three backpacks", "ein Rucksack", "zwei Rucksäcke", "drei Rucksäcke"),
+            listOf("home.box", "one box", "two boxes", "three boxes", "eine Schachtel", "zwei Schachteln", "drei Schachteln"),
+            listOf("home.brush", "one brush", "two brushes", "three brushes", "eine Bürste", "zwei Bürsten", "drei Bürsten"),
+            listOf("clothing.shoe", "one shoe", "two shoes", "three shoes", "ein Schuh", "zwei Schuhe", "drei Schuhe"),
+            listOf("body.tooth", "one tooth", "two teeth", "three teeth", "ein Zahn", "zwei Zähne", "drei Zähne"))
         assertEquals(expected.map { it[0] }, NounNumberContent.words.map { it.vocabulary.value })
         expected.forEach { forms ->
             val word = NounNumberContent.word(ContentId(forms[0]))
@@ -32,7 +36,7 @@ class NounNumberTest {
             if(word.item.artwork!!.endsWith(".png")) assertArrayEquals(byteArrayOf(-119,80,78,71),bytes.take(4).toByteArray())
             else assertArrayEquals(byteArrayOf(-1,-40),bytes.take(2).toByteArray())
         }
-        assertEquals(18, NounNumberContent.groups.map { it.id }.distinct().size)
+        assertEquals(30, NounNumberContent.groups.map { it.id }.distinct().size)
         assertThrows(IllegalArgumentException::class.java) { NounNumberContent.words.first().group(0) }
         assertThrows(IllegalArgumentException::class.java) { NounNumberContent.contrast(ContentId("food.banana"), 1) }
     }
@@ -44,6 +48,9 @@ class NounNumberTest {
             assertArrayEquals(SessionCheckpoint.encode(s), SessionCheckpoint.encode(start()))
             val tasks = s.plan.tasks
             assertEquals(round.count, tasks.size)
+            val nouns=tasks.map { NounNumberContent.group(it.question.correct).vocabulary }
+            assertEquals(round.count,nouns.distinct().size)
+            assertEquals(if(round==RoundLength.TEN)4 else 2,nouns.count {id -> NounNumberContent.newWords.any { it.vocabulary==id }})
             assertEquals(round.count, tasks.map { it.question.correct }.distinct().size)
             assertTrue(tasks.count { NounNumberContent.group(it.question.correct).count == 1 } in round.count/2..(round.count+1)/2)
             assertTrue(tasks.count { it.question.choices.first() == it.question.correct } in round.count/2..(round.count+1)/2)

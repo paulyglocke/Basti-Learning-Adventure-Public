@@ -79,7 +79,7 @@ class NounSayLayoutTest(private val de:Boolean,private val window:String) {
                 compose.onNodeWithTag("noun-say-next").performScrollTo().performClick()
             }
         }
-        assertEquals(24,listened)
+        assertEquals(NounNumberContent.words.size * 2 * NounSayPhase.entries.size,listened)
         compose.onNodeWithTag("noun-say-question-replay").performScrollTo().performClick();assertEquals(1,questions)
         compose.runOnIdle {images=emptyMap()}
         compose.onNodeWithTag("noun-say-next").assertIsNotEnabled()

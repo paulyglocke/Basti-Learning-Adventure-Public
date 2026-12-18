@@ -36,6 +36,13 @@ acceptance remains pending. See the
 [Say it first mode](docs/noun-say-2026-12-17/README.md) adds an unscored opportunity
 to say the phrase before requesting the model.
 
+The 2026-12-18 [vocabulary expansion](docs/vocabulary-expansion-2026-12-18/README.md)
+adds box/brush/shoe/tooth with original single-object artwork and authored EN/DE
+examples. Vocabulary Booster now has 26 shared words across four sets; One and
+Many/Say it first reuse ten count nouns. Old recognition rounds continue exactly
+as saved; new rounds use the expanded content. The linked vocabulary plan connects
+future small packs with actions, description and communicating daily needs.
+
 
 ## 2. Core design principles
 

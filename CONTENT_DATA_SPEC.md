@@ -662,3 +662,25 @@ target facts. Saved questions are validated against authored content.
 Say it first reuses these exact noun-number records and illustrations. Its neutral
 EN/DE invitation and unscored phase/reveal state add no assessed question, lexical
 form or content-repository revision. [Recall-mode review](docs/noun-say-2026-12-17/README.md).
+
+### Everyday vocabulary expansion — 2026-12-18
+
+`category.everyday` adds four canonical records: `home.box` (Box/Schachtel;
+cardboard box), `home.brush` (Brush/Bürste; hairbrush), `clothing.shoe` and
+`body.tooth`. Each owns authored bilingual labels, find prompts, meaningful
+sentence examples and a single-object offline illustration. Vocabulary Explore,
+Find and Name reuse the pack. New assessed identities are
+`activity.vocabulary.everyday.find/name`, revision 1/content 1.1, with distinct
+word-to-picture/picture-to-word skills and `context.vocabulary.everyday_visual`.
+Four-item cycles cover all words before repeating; task variants distinguish
+repeated targets in 5/10 rounds. Existing animal/classroom/food packs are unchanged.
+
+One and Many new rounds use activity revision 2/content 1.2 with ten shared nouns,
+thirty explicit count phrases, balanced singular/plural targets and answer sides.
+Five questions use two new/three starter nouns; ten meet each noun once. Existing
+v1/content-1.1 frozen rounds restore against the original eighteen-group repository,
+with exact tasks, wording, support, answers and progress origins. They continue as
+v1; only Play again starts v2. Journal/checkpoint wire schemas remain unchanged.
+The v1 reader rejects new-word IDs or altered old authored questions. Learn and
+Say it first browse all ten words; sentence listening remains unscored.
+[Content, vocabulary plan and verification](docs/vocabulary-expansion-2026-12-18/README.md).

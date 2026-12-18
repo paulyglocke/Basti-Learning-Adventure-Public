@@ -1,3 +1,45 @@
+# Everyday vocabulary expansion — 2026-12-18
+
+Owner approved box/brush/shoe/tooth and a deeper everyday vocabulary progression.
+Base `f33a7696` passed hosted run 224. Owner requested commit and push of this
+validated checkpoint; hosted confirmation of the expanded selection is pending.
+Vocabulary Booster appends Everyday words / Alltagswörter (26 canonical words
+across four sets); Explore/Find/Name share the four new images/EN-DE examples.
+One and Many/Say it first reuse ten nouns/thirty explicit count phrases. Learn
+adds shared sentence listening. New five-question rounds mix two new/three starter
+nouns; ten cover all ten, with balanced form/answer positions. Speech stays unscored.
+[Review, gallery and evidence](docs/vocabulary-expansion-2026-12-18/README.md);
+[future vocabulary plan](docs/vocabulary-expansion-2026-12-18/VOCABULARY_PLAN.md).
+
+Noun-number new rounds use revision 2/content 1.2. An explicit original-v1 repository
+and reader preserve exact old frozen plans/support/answers/wording/progress origins;
+Play again alone starts v2. Real published wrong/solved/completed journals at 5/10
+were captured before editing and pass compatibility tests. Existing Vocabulary
+packs/activities and journal/checkpoint schemas remain unchanged. Four canonical
+original imagegen PNGs are ready for review; complete prompts/provenance are linked
+from the review. No new Home entry, engine, recording or speech grading.
+
+Full JVM **773/773**, app/test assembly and lint pass (0 errors, 7 warnings,
+2 informational). Android has **33 distinct passing cases** across final layouts
+**16/16** (194.814s) and 17 unchanged route/owner/startup/Home cases. Initial scoped
+33 had 25 passes/eight failures solely at the old 24-listen assertion (now 40 for
+ten words); final layouts also repeat eight initially successful One and Many
+cases. Both test APK identities and unchanged runtime SHA are explicit. Initial
+JVM 1/773 failure was forged-fixture setup versioning, fixed before the green run.
+Raw initial/final logs and XML are retained. No full-app/hosted candidate/browser
+result claimed. CI adds two new route cases and one owner case (121 configured).
+
+Twelve device PNGs hash-verified; eight visually reviewed plus four original assets.
+Production/fixture insets, logical viewport and partial scroll captures are labelled.
+All 89 original emulator app files/bytes/settings restored and verified; generated
+data retained under cache/vocabulary-expansion-20261218-generated. Physical/child,
+actual assistive access, audible offline voices, signed upgrade and true OS process
+death remain separate. Next: check hosted results; then the small
+getting-dressed pack (sock/coat/hat/glove) with useful action/sentence reuse, following
+the vocabulary plan rather than a large disconnected noun dump.
+
+---
+
 # Say it first — 2026-12-17–18
 
 Owner authorized unscored singular/plural recall after publishing `2d5a12f`;

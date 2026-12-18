@@ -26,6 +26,8 @@ object VocabularyContent {
     private val animals = ContentId("category.animals")
     val classroom = ContentId("category.classroom")
     val food = ContentId("category.food")
+    val everyday = ContentId("category.everyday")
+    val categories = java.util.Collections.unmodifiableList(listOf(animals, classroom, food, everyday))
     private fun word(visual: TemporaryAnimalVisual, en: String, de: String, exampleEn: String, exampleDe: String,
                      findEn: String, findDe: String) = VocabularyDefinition(visual.animal, ContentText.plain(en,de),
         animals, visual, ContentText.plain(exampleEn,exampleDe), ContentText.plain(findEn,findDe))
@@ -57,6 +59,15 @@ object VocabularyContent {
         foodWord("orange","Orange","Orange","The orange is round.","Die Orange ist rund.","Find the orange.","Finde die Orange."),
         foodWord("sandwich","Sandwich","Sandwich","My sandwich has cheese and lettuce.","Mein Sandwich hat Käse und Salat.","Find the sandwich.","Finde das Sandwich.")
     ), listOf(VocabularyCategory(food,ContentText.plain("Food & drink","Essen & Trinken"))))
+    val everydayPack = VocabularyPack(listOf(
+        everydayWord("home.box", "box", "Box", "Schachtel", "I open the box.", "Ich öffne die Schachtel.", "Find the box.", "Finde die Schachtel."),
+        everydayWord("home.brush", "brush", "Brush", "Bürste", "I brush my hair.", "Ich bürste meine Haare.", "Find the brush.", "Finde die Bürste."),
+        everydayWord("clothing.shoe", "shoe", "Shoe", "Schuh", "I put on my shoes.", "Ich ziehe meine Schuhe an.", "Find the shoe.", "Finde den Schuh."),
+        everydayWord("body.tooth", "tooth", "Tooth", "Zahn", "My teeth help me bite.", "Meine Zähne helfen mir beim Abbeißen.", "Find the tooth.", "Finde den Zahn.")
+    ), listOf(VocabularyCategory(everyday, ContentText.plain("Everyday words", "Alltagswörter"))))
+    private fun everydayWord(id:String,asset:String,en:String,de:String,exampleEn:String,exampleDe:String,findEn:String,findDe:String) =
+        VocabularyDefinition(ContentId(id), ContentText.plain(en,de), everyday, null,
+            ContentText.plain(exampleEn,exampleDe), ContentText.plain(findEn,findDe), "vocabulary/everyday/$asset.png")
     private fun foodWord(key:String,en:String,de:String,exampleEn:String,exampleDe:String,findEn:String,findDe:String) =
         VocabularyDefinition(ContentId("food.$key"),ContentText.plain(en,de),food,null,
             ContentText.plain(exampleEn,exampleDe),ContentText.plain(findEn,findDe),"vocabulary/food/$key.jpg")
@@ -66,9 +77,14 @@ object VocabularyContent {
             "school_actions/board/${if(key in setOf("book","pencil","paper","bag","cup")) "object_$key" else "place_$key"}.png")
     val repository get() = pack.repository
     val items get() = pack.items
-    fun items(category:ContentId) = when(category) {animals -> items; classroom -> classroomPack.items; food -> foodPack.items; else -> throw IllegalArgumentException("Unknown vocabulary category")}
-    fun repository(category:ContentId) = when(category) {animals -> repository; classroom -> classroomPack.repository; food -> foodPack.repository; else -> throw IllegalArgumentException("Unknown vocabulary category")}
-    fun item(id: ContentId) = (items + classroomPack.items + foodPack.items).firstOrNull {it.id==id} ?: throw IllegalArgumentException("Unknown vocabulary item")
+    private fun wordPack(category:ContentId) = when(category) {
+        animals -> pack; classroom -> classroomPack; food -> foodPack; everyday -> everydayPack
+        else -> throw IllegalArgumentException("Unknown vocabulary category")
+    }
+    fun items(category:ContentId) = wordPack(category).items
+    fun repository(category:ContentId) = wordPack(category).repository
+    fun item(id: ContentId) = categories.asSequence().flatMap { items(it).asSequence() }.firstOrNull {it.id==id}
+        ?: throw IllegalArgumentException("Unknown vocabulary item")
     val completion = ContentText.plain("Adventure complete! Well done!","Abenteuer geschafft! Sehr gut!")
     fun activity(phase: VocabularyPhase): ActivityId {
         require(phase != VocabularyPhase.EXPLORE)
@@ -77,7 +93,8 @@ object VocabularyContent {
     fun activity(phase:VocabularyPhase,category:ContentId):ActivityId {
         require(phase != VocabularyPhase.EXPLORE)
         if(category==animals)return activity(phase)
-        val section=when(category) {classroom -> "classroom";food -> "food";else -> throw IllegalArgumentException("Unknown vocabulary category")}
+        wordPack(category)
+        val section=category.value.substringAfter('.')
         return ActivityId("activity.vocabulary.$section.${phase.name.lowercase()}")
     }
     fun question(phase: VocabularyPhase, correct: ContentId, choices: List<ContentId>): ChoiceQuestion {
@@ -96,8 +113,8 @@ object VocabularyContent {
     fun question(phase:VocabularyPhase,category:ContentId,correct:ContentId,choices:List<ContentId>,variant:Int=0):ChoiceQuestion {
         if(category==animals)return question(phase,correct,choices)
         activity(phase,category)
-        val pack=if(category==classroom)classroomPack else foodPack
-        val section=if(category==classroom)"classroom" else "food"
+        val pack=wordPack(category)
+        val section=category.value.substringAfter('.')
         val target=pack.item(correct)
         require(choices.size==4 && choices.distinct().size==4 && correct in choices)
         choices.forEach(pack::item)
@@ -125,7 +142,7 @@ object VocabularyContent {
     }
     private fun generateWordCycle(phase:VocabularyPhase,category:ContentId,id:SessionId,round:RoundLength,seed:Long):GenerationResult {
         activity(phase,category)
-        val pack=if(category==classroom)classroomPack else foodPack
+        val pack=wordPack(category)
         val random=java.util.Random(seed)
         val ids=pack.items.map {it.id}
         val targets=mutableListOf<ContentId>()
@@ -171,6 +188,17 @@ object VocabularyContent {
             require(targets.chunked(foodPack.items.size).all {it.distinct().size==it.size})
             require(targets.zipWithNext().none {(a,b)->a==b})
             require(state.plan.tasks.map {it.question.correct to it.question.choices.toSet()}.distinct().size==targets.size)
+        }
+        if(category==everyday) {
+            val targets=state.plan.tasks.map {it.question.correct}
+            require(targets.size==state.plan.policy.round.count)
+            require(targets.chunked(everydayPack.items.size).all {it.distinct().size==it.size})
+            require(targets.zipWithNext().none {(a,b)->a==b})
+            val seen=mutableMapOf<ContentId,Int>()
+            state.plan.tasks.forEach { task ->
+                val q=task.question; val variant=seen[q.correct] ?: 0; seen[q.correct]=variant+1
+                require(q.definition==question(phase,category,q.correct,q.choices,variant).definition)
+            }
         }
         state.plan.tasks.forEach { task ->
             val actual=task.question

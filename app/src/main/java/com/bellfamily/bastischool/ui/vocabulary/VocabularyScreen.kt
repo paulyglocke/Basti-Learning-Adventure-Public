@@ -173,6 +173,7 @@ private fun ExploreWordControls(
         Text(when(selection.category) {
             VocabularyContent.classroom -> t("Explore classroom things","Klassenzimmer entdecken")
             VocabularyContent.food -> t("Explore food and drink","Essen und Trinken entdecken")
+            VocabularyContent.everyday -> t("Explore everyday words","Alltagswörter entdecken")
             else -> t("Explore animals","Tiere entdecken")
         },style=MaterialTheme.typography.titleLarge)
         Text(selection.item.text.display[language],style=MaterialTheme.typography.headlineMedium,
@@ -187,6 +188,7 @@ private fun ExploreWordControls(
         Text(when(selection.category) {
             VocabularyContent.classroom -> t("Choose another classroom thing","Wähle etwas anderes aus dem Klassenzimmer")
             VocabularyContent.food -> t("Choose another food or drink","Wähle ein anderes Essen oder Getränk")
+            VocabularyContent.everyday -> t("Choose another everyday word","Wähle ein anderes Alltagswort")
             else -> t("Choose another animal","Wähle ein anderes Tier")
         },style=MaterialTheme.typography.titleMedium)
         NativeChoiceRows(VocabularyContent.items(selection.category)) { item ->

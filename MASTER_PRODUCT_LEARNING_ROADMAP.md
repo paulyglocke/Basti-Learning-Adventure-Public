@@ -424,6 +424,12 @@ A subsequent owner-approved [Say it first mode](docs/noun-say-2026-12-17/README.
 offers hidden-picture recall opportunities before optional model reveal/listening.
 It does not score speech or infer correctness/participation.
 
+The owner-approved [everyday vocabulary expansion](docs/vocabulary-expansion-2026-12-18/README.md)
+adds box, brush, shoe and tooth across the shared Vocabulary and noun-number
+activities. The [vocabulary plan](docs/vocabulary-expansion-2026-12-18/VOCABULARY_PLAN.md)
+sets out small practical word families and a progression from naming to useful
+sentences, description and real-world application. Later packs remain planned.
+
 
 ---
 

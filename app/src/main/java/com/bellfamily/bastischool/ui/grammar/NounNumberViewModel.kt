@@ -87,6 +87,10 @@ class NounNumberViewModel @JvmOverloads constructor(application: Application,
         if(!ready() || practice) return
         boundary(); audio.option("noun-number-explore", vocabulary, language, NounNumberContent.contrast(vocabulary, pluralCount))
     }
+    fun example(vocabulary: ContentId) {
+        if(!ready() || practice) return
+        boundary(); audio.option("noun-number-explore", vocabulary, language, NounNumberContent.word(vocabulary).item.example)
+    }
     fun cancel() = boundary()
     fun sayQuestion(say: NounSayState, automatic: Boolean = false) {
         if(!ready() || practice) return

@@ -28,5 +28,9 @@ object VocabularyArtwork {
         ContentId("food.cheese") to "vocabulary/food/cheese.jpg",
         ContentId("food.orange") to "vocabulary/food/orange.jpg",
         ContentId("food.sandwich") to "vocabulary/food/sandwich.jpg",
+        ContentId("home.box") to "vocabulary/everyday/box.png",
+        ContentId("home.brush") to "vocabulary/everyday/brush.png",
+        ContentId("clothing.shoe") to "vocabulary/everyday/shoe.png",
+        ContentId("body.tooth") to "vocabulary/everyday/tooth.png",
     ))
 }

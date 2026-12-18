@@ -1,3 +1,26 @@
+# Everyday vocabulary expansion — build and QA 2026-12-18
+
+Validated checkpoint based on published `f33a7696` (base hosted run 224 passed).
+Adds shared box/brush/shoe/tooth vocabulary, new Vocabulary quizzes and noun-number
+revision 2 with explicit published-v1 continuation. [Implementation, curriculum
+plan, gallery and complete evidence](docs/vocabulary-expansion-2026-12-18/README.md).
+
+Full JVM **773/773**, app/test assembly and lint pass (0 errors, 7 warnings,
+2 informational). Android: **33 distinct cases pass** across final layouts
+**16/16** (194.814s) and **17** unchanged route/owner/startup/Home cases. Initial
+33 had 25 passes/eight failures solely at an old six-word expected-listen total;
+corrected coverage and all raw initial/final logs are retained. The app APK stayed
+byte-identical across Android selections. One initial forged-fixture setup failure
+preceded the green JVM run. No full-app/hosted candidate/browser claim.
+
+Twelve screenshots device-hash verified; eight visually reviewed and all four
+original imagegen assets inspected. Data/settings restoration matches all 89
+original files. Physical/child/assistive/audible/upgrade/OS-process acceptance is
+separate. Owner requested commit/push; hosted candidate confirmation is pending. Full handoff is in
+SESSION_HANDOFF.md.
+
+---
+
 # V1 verification and fixes
 
 ## P1 visual-system checkpoint — 2026-10-04

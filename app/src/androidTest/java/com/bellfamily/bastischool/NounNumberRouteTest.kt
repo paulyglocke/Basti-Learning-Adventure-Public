@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
 import com.bellfamily.bastischool.learning.models.*
+import com.bellfamily.bastischool.learning.grammar.NounNumberContent
 import com.bellfamily.bastischool.learning.progress.*
 import com.bellfamily.bastischool.learning.progress.android.AndroidProgressRepository
 import com.bellfamily.bastischool.learning.session.*
@@ -45,7 +46,7 @@ class NounNumberRouteTest(private val round: Int) {
             prefs.edit().putString("lang","en").putString("audioMode","off").putBoolean("sound",false).putInt("round",round).commit()
             ActivityScenario.launch(MainActivity::class.java).use { scenario ->
                 fun vm(): NounNumberViewModel { lateinit var vm:NounNumberViewModel;scenario.onActivity {vm=ViewModelProvider(it)[NounNumberViewModel::class.java]};return vm }
-                fun settled(practice:Boolean=false) {compose.waitUntil(20_000) {val v=vm();!v.busy&&!v.saveFailed&&v.images.size==6&&(!practice||v.state!=null)}}
+                fun settled(practice:Boolean=false) {compose.waitUntil(20_000) {val v=vm();!v.busy&&!v.saveFailed&&v.images.size==NounNumberContent.words.size&&(!practice||v.state!=null)}}
                 fun click(tag:String) {
                     val node=compose.onNodeWithTag(tag)
                     if(compose.onAllNodes(hasTestTag(tag) and hasAnyAncestor(hasScrollAction())).fetchSemanticsNodes().isNotEmpty())node.performScrollTo()
