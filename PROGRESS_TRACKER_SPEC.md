@@ -464,3 +464,14 @@ returning from unsolved practice to Learn retain existing support accounting.
 Completion is deduplicated. Recognition within six nouns/counts 1–3 does not prove
 spoken plural production, reading, generalisation or mastery of other plural rules.
 [Review](docs/noun-number-2026-12-17/README.md).
+
+
+### Say it first is unscored — 2026-12-17
+
+Advancing, revealing, hiding and listening in Say it first create no attempts,
+completion records, participation claims or expressive-language mastery evidence.
+The app cannot establish that the child spoke or used a correct plural. Existing
+picture-recognition evidence stays separate; its plan/progress is not rewritten
+by recall-mode actions. The established return-to-Learn hint accounting and
+language policy still apply to that recognition journal.
+[Review](docs/noun-say-2026-12-17/README.md).

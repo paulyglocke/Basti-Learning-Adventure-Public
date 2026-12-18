@@ -1687,3 +1687,14 @@ never supplies the correct side. Invite saying the phrase without scoring speech
 Use the established retry, Replay, Help, explicit Next and shared completion flow.
 No speed pressure or assumption that picture selection demonstrates production.
 [Review](docs/noun-number-2026-12-17/README.md).
+
+
+### Say it first — 2026-12-17
+
+One and Many now offers an open-ended recall opportunity before showing a model.
+Show one object, then two/three of the same kind; invite the child to say what is
+shown. Model reveal and hearing the example are optional, separate actions.
+Advance/skip remains child-controlled, with no required spoken acknowledgement,
+recording, timing, correctness judgement or automatic speech grading. Reuse the
+same six everyday words/art and repeatable one-to-many cycle.
+[Review](docs/noun-say-2026-12-17/README.md).

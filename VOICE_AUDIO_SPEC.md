@@ -998,3 +998,15 @@ selection, Options, language and background cancel obsolete requests. Restoring
 practice is silent. Saying a phrase is invited, with no microphone/recording or
 automatic pronunciation/grammar assessment. Offline voice availability/quality
 remains physical acceptance. [Review](docs/noun-number-2026-12-17/README.md).
+
+
+### Say it first — 2026-12-17
+
+Entry/next/word/group actions may speak only the neutral independently authored
+EN/DE invitation; Hear the question repeats it. Before reveal, no target phrase
+is requested from TTS. Revealing displays text without automatically speaking;
+Hear the example is explicit, guarded by revealed/current state and the existing
+ALL/QUESTIONS/OFF policy. Hiding, phase/word/group changes, navigation, Options,
+background and language changes keep owned cancellation. Restoring is silent;
+no heard-once flags or microphone are introduced.
+[Review](docs/noun-say-2026-12-17/README.md).

@@ -657,3 +657,8 @@ choices contrast one with two/three of the same item. Five/ten-task frozen round
 balance singular/plural targets and correct-side placement, without duplicate
 target facts. Saved questions are validated against authored content.
 [Review](docs/noun-number-2026-12-17/README.md).
+
+
+Say it first reuses these exact noun-number records and illustrations. Its neutral
+EN/DE invitation and unscored phase/reveal state add no assessed question, lexical
+form or content-repository revision. [Recall-mode review](docs/noun-say-2026-12-17/README.md).

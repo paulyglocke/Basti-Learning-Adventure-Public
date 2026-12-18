@@ -596,3 +596,19 @@ shared completion/balloons and 5/10 settings remain available. Returning to Lear
 from an unsolved practice item records existing hint support, without an attempt.
 Controls wrap/stack with text scaling. No timer or speech-correctness scoring.
 [Review](docs/noun-number-2026-12-17/README.md).
+
+
+### Say it first — 2026-12-17
+
+Learn offers Say it first / Erst selbst sagen using the selected everyday noun
+and 2/3 group size. It starts with one pictured object and a neutral speaking
+invitation. Show the words reveals the phrase; Hear the example is a separate
+manual action. Next can be used without revealing/speaking: one becomes many,
+then the next familiar object starts at one. Changing word/group restarts hidden;
+Try without the words hides the model again. No Check, correctness, score or
+completion award is added. Before reveal, image semantics describe quantity and
+the canonical bare noun rather than the target phrase. Back returns to Learn;
+Options/recreation retain exact phase/reveal. Starting again from Learn begins
+a fresh hidden one-object example. This self-paced browsing mode does not use
+the picture-recognition round-length setting.
+[Review](docs/noun-say-2026-12-17/README.md).

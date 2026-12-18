@@ -1,0 +1,18 @@
+{
+  "base_commit": "2d5a12ff46568f3ff427e46747dda4011b9a6a1d",
+  "sha256": {
+    ".github/workflows/build-apk.yml": "3d871719c4071700950c76b399855ca4c05da574ceae4b226d8b0b3240e00450",
+    "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "96d38c031f5c847dbeae7cabe4fda4b4b7c577dbfa444c658a4f9d8737558622",
+    "app/build/outputs/apk/debug/app-debug.apk": "a1393ce4549f1251f39db47ad775cfda20d006c8ee869b2919680d9b25540a25",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NounNumberOwnerTest.kt": "770667e3fea75a3bc600132e6a96750271ced7d21be5bf69deed181d0e2d9565",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NounSayLayoutTest.kt": "d34eb5f787e3e5e312dcc4430be4926b7e9d0bbe0847e27991dd488e7cee1032",
+    "app/src/androidTest/java/com/bellfamily/bastischool/NounSayRouteTest.kt": "02627d7086d0790f54776fa53257c0d4ebab2d65c1d381a48caea2ba14e8beea",
+    "app/src/main/java/com/bellfamily/bastischool/MainActivity.kt": "8f5479193f3ac2bd64bbc74405b7311bc426efa8a4d4e78dde7d90938968608b",
+    "app/src/main/java/com/bellfamily/bastischool/ShellNavigation.kt": "640a7faab07d39e2d2008e2baa573d9d4346070966cf7963c59547ea3c30a46e",
+    "app/src/main/java/com/bellfamily/bastischool/learning/grammar/NounSay.kt": "3f21ca62a82720561ade0391eeb8e462ccfc677ff436dfd25053dafa381e37e7",
+    "app/src/main/java/com/bellfamily/bastischool/ui/grammar/NounNumberScreen.kt": "692edf469db6d99ec85f589ec213722d6eb9037293b0308859dd8610e302ffe6",
+    "app/src/main/java/com/bellfamily/bastischool/ui/grammar/NounNumberViewModel.kt": "8fe9e99a6e251d459f98e46d077d61600b38cf744f907f98cdbe9c8d8c2b224f",
+    "app/src/main/java/com/bellfamily/bastischool/ui/grammar/NounSayScreen.kt": "db23a38f03b1814bc8dc7e5bc088ac238eda79150810aad91f32714af52e31e4",
+    "app/src/test/java/com/bellfamily/bastischool/NounSayTest.kt": "833bfa5603de895bb7eb73d1a0e8d5eba0c0bdcc999b3fbf669b3945077c6338"
+  }
+}

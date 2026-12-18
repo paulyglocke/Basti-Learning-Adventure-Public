@@ -420,6 +420,10 @@ guidance refinement. This bounded language section uses six everyday nouns,
 explicit EN/DE one/two/three forms, paired listening and picture recognition.
 Optional speaking is unscored; broader plural-rule/expressive-language mastery is
 not inferred. [Implementation and acceptance](docs/noun-number-2026-12-17/README.md).
+A subsequent owner-approved [Say it first mode](docs/noun-say-2026-12-17/README.md)
+offers hidden-picture recall opportunities before optional model reveal/listening.
+It does not score speech or infer correctness/participation.
+
 
 ---
 

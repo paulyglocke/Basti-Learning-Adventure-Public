@@ -5,6 +5,8 @@ import com.bellfamily.bastischool.ui.common.SupportTextSetting
 import com.bellfamily.bastischool.ui.home.*
 import com.bellfamily.bastischool.ui.grammar.NounNumberViewModel
 import com.bellfamily.bastischool.ui.grammar.NounNumberScreen
+import com.bellfamily.bastischool.ui.grammar.NounSayScreen
+import com.bellfamily.bastischool.learning.grammar.NounSay
 import com.bellfamily.bastischool.ui.options.NativeOptions
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import android.app.Activity
@@ -321,7 +323,7 @@ class MainActivity : ComponentActivity() {
             savedInstanceState?.getString("homePage"), savedInstanceState?.getString("verbId"),
             savedInstanceState?.getString("memoryMode"), savedInstanceState?.getInt("memoryPairs",2) ?: 2, savedInstanceState?.getString("patternLevel"),
             savedInstanceState?.getString("quantityMode"), savedInstanceState?.getInt("quantityLimit",5) ?: 5,
-            savedInstanceState?.getString("storyMode"), savedInstanceState?.getInt("storyLimit",5) ?: 5, savedInstanceState?.getInt("conservationLimit",5) ?: 5, savedInstanceState?.getString("nounNumberWord"), savedInstanceState?.getInt("nounNumberCount",2) ?: 2)
+            savedInstanceState?.getString("storyMode"), savedInstanceState?.getInt("storyLimit",5) ?: 5, savedInstanceState?.getInt("conservationLimit",5) ?: 5, savedInstanceState?.getString("nounNumberWord"), savedInstanceState?.getInt("nounNumberCount",2) ?: 2, savedInstanceState?.getString("nounSayPhase"), savedInstanceState?.getBoolean("nounSayRevealed",false) ?: false)
         if (!navigation.ownsWebSession) restoredSession = null
         checkpoint = LegacyCheckpoint(restoredSession)
         tts = TextToSpeech(this) { status ->
@@ -357,7 +359,7 @@ class MainActivity : ComponentActivity() {
         // need a second copy in the shell. Completion screens retain the shell title
         // because their content is a summary rather than the active activity heading.
         val contentOwnsTitle = when (screen) {
-            ShellScreen.NOUN_NUMBER_LEARN -> true
+            ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_SAY -> true
             ShellScreen.NOUN_NUMBER_PRACTICE -> nativeNounNumber.state?.phase != SessionPhase.COMPLETED
             ShellScreen.LENGTH_ORDER -> nativeLengthOrder.state?.completed != true
             ShellScreen.LENGTH_COMPARE -> nativeLength.state?.completed != true
@@ -423,7 +425,7 @@ class MainActivity : ComponentActivity() {
                                 when (screen) {
                                     ShellScreen.HOME -> if (language == "de") "Bastis Lernabenteuer" else "Basti's Learning Adventure"
                                     ShellScreen.OPTIONS -> if (language == "de") "Optionen" else "Options"
-                                    ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE -> if(language == "de") "Einzahl und Mehrzahl" else "One and Many"
+                                    ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE, ShellScreen.NOUN_NUMBER_SAY -> if(language == "de") "Einzahl und Mehrzahl" else "One and Many"
                                     ShellScreen.LENGTH_ORDER -> if(language=="de") "Nach Länge ordnen" else "Order by Length"
                                     ShellScreen.LENGTH_COMPARE -> if(language=="de") "Länger / kürzer" else "Longer / Shorter"
                                     ShellScreen.CONSERVATION_CHOOSER, ShellScreen.CONSERVATION_GAME -> if(language=="de") "Gleich viele" else "Same Amount"
@@ -859,6 +861,7 @@ class MainActivity : ComponentActivity() {
                             modifier = Modifier.padding(padding), onPop = ::popCelebration,
                             images = nativeVocabulary.images)
                         ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE -> NounNumberActivity(padding,language)
+                        ShellScreen.NOUN_NUMBER_SAY -> NounSayActivity(padding,language)
                         ShellScreen.VOCABULARY_CHOOSER -> VocabularyActivityChooserScreen(
                             if (language == "de") ContentLanguage.GERMAN else ContentLanguage.ENGLISH,
                             nativeVocabulary.images,
@@ -975,7 +978,37 @@ class MainActivity : ComponentActivity() {
             onAgain = { celebrationSound.cancel(); nativeNounNumber.again() }, onRetry = nativeNounNumber::retrySave,
             onHome = { changeRoute(navigation.home()) }, images = nativeNounNumber.images,
             artworkFailed = nativeNounNumber.artworkFailed, artworkBusy = nativeNounNumber.artworkBusy,
-            onRetryArtwork = nativeNounNumber::retryArtwork, modifier = Modifier.padding(padding), onPop = ::popCelebration)
+            onRetryArtwork = nativeNounNumber::retryArtwork, modifier = Modifier.padding(padding), onPop = ::popCelebration,
+            onSay = {
+                changeRoute(navigation.openNounSay())
+                nativeNounNumber.sayQuestion(navigation.nounSayState, automatic=true)
+            })
+    }
+
+    @Composable
+    private fun NounSayActivity(padding: PaddingValues, language: String) {
+        val displayed = navigation.nounSayState
+        NounSayScreen(displayed, if(language=="de")ContentLanguage.GERMAN else ContentLanguage.ENGLISH,
+            nativeNounNumber.images, nativeNounNumber.busy, nativeNounNumber.saveFailed, nativeNounNumber.audioFailed,
+            nativeNounNumber.artworkFailed, nativeNounNumber.artworkBusy,
+            onAction = { action ->
+                val next = navigation.updateNounSay(displayed, action)
+                if(next != navigation) {
+                    changeRoute(next)
+                    if(action is NounSay.Action.Word || action is NounSay.Action.Count || action == NounSay.Action.Next)
+                        nativeNounNumber.sayQuestion(next.nounSayState, automatic=true)
+                }
+            },
+            onQuestion = {
+                if(navigation.screen == ShellScreen.NOUN_NUMBER_SAY && navigation.nounSayState == displayed)
+                    nativeNounNumber.sayQuestion(displayed)
+            },
+            onModel = {
+                if(navigation.screen == ShellScreen.NOUN_NUMBER_SAY && navigation.nounSayState == displayed)
+                    nativeNounNumber.sayModel(displayed)
+            }, onRetry = nativeNounNumber::retrySave, onRetryArtwork = nativeNounNumber::retryArtwork,
+            onLearn = { changeRoute(navigation.copy(screen=ShellScreen.NOUN_NUMBER_LEARN)) },
+            onHome = { changeRoute(navigation.home()) }, modifier=Modifier.padding(padding))
     }
 
     private fun popCelebration(completion: String) {
@@ -1239,7 +1272,7 @@ class MainActivity : ComponentActivity() {
     private fun syncNounNumber(route: ShellNavigation = navigation) {
         nativeNounNumber.configure(prefs.getString("lang", "en") ?: "en",
             prefs.getString("audioMode", if(prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5))
-        nativeNounNumber.setVisible(foreground && route.screen in setOf(ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE),
+        nativeNounNumber.setVisible(foreground && route.screen in setOf(ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE, ShellScreen.NOUN_NUMBER_SAY),
             route.screen == ShellScreen.NOUN_NUMBER_PRACTICE)
     }
 
@@ -1475,6 +1508,8 @@ class MainActivity : ComponentActivity() {
         webView?.evaluateJavascript("suspendAudio()", null)
     }
     override fun onSaveInstanceState(outState: Bundle) {
+        outState.putString("nounSayPhase", navigation.nounSayPhase.key)
+        outState.putBoolean("nounSayRevealed", navigation.nounSayRevealed)
         outState.putString("nounNumberWord", navigation.nounNumberWord)
         outState.putInt("nounNumberCount", navigation.nounNumberCount)
         outState.putString("screen", navigation.screen.name)

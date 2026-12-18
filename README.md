@@ -25,6 +25,10 @@ Habitats/Animal Groups; Follow/School Skills/Wash Hands; Memory Pairs; and Maths
 from quantity recognition through concrete number bonds, quantity change, number
 stories, conservation, patterns and direct length comparison/ordering. These starter
 implementations do not imply broader curriculum or generalised mastery.
+One and Many also offers [Say it first](docs/noun-say-2026-12-17/README.md):
+try a pictured phrase before choosing to reveal or hear its model, without speech
+grading. Local validation passes 768 JVM and 120 Android cases; physical/audio
+acceptance remains separate.
 
 Numbers, Easy Maths and Mixed Adventure remain local WebView destinations. Historical
 WEB verb checkpoints remain compatible. Retain legacy content, recovery and browser

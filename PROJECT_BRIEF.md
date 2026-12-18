@@ -32,7 +32,10 @@ for paired singular/plural listening and picture recognition in EN/DE. Count
 phrases 1–3 are explicit; optional speaking has no automatic correctness score.
 Local validation passes 763 JVM and 109 Android cases; physical/audio/child
 acceptance remains pending. See the
-[review](docs/noun-number-2026-12-17/README.md).
+[review](docs/noun-number-2026-12-17/README.md). The new
+[Say it first mode](docs/noun-say-2026-12-17/README.md) adds an unscored opportunity
+to say the phrase before requesting the model.
+
 
 ## 2. Core design principles
 

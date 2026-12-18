@@ -29,6 +29,12 @@ Local validation passes 763 JVM and 109 Android cases; physical/audio/child
 acceptance remains separate.
 [Review and evidence](docs/noun-number-2026-12-17/README.md).
 
+The published singular/plural starter passed hosted run 223 at `2d5a12f`. Owner
+authorized the next **Say it first / Erst selbst sagen** refinement: hidden
+picture prompts, optional model reveal/listening and exact Options/recreation
+state, with no automatic speech grading or new assessed progress. Local validation
+passes 768 JVM and 120 Android cases; physical/audio/child acceptance remains pending. [Review](docs/noun-say-2026-12-17/README.md).
+
 ## Established baseline
 
 Current entry/runtime status is reconciled against `8e3407f` on 2026-11-26 in [the inventory](docs/ACTIVITY_ACCEPTANCE.md); individual evidence keeps its tested revision. “Implemented” does not mean physically accepted; current validation layers and device gaps are in [TESTING_QA_SPEC.md](TESTING_QA_SPEC.md).

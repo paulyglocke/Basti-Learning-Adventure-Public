@@ -24,7 +24,7 @@ fun NounNumberScreen(state: SessionState?, language: ContentLanguage, practice: 
     onContrast: () -> Unit, onIntroduction: () -> Unit, onPractice: () -> Unit, onLearn: () -> Unit,
     onAction: (SessionAction) -> Unit, onReplay: () -> Unit, onAgain: () -> Unit, onRetry: () -> Unit,
     onHome: () -> Unit, images: Map<ContentId, ImageBitmap>, artworkFailed: Boolean, artworkBusy: Boolean,
-    onRetryArtwork: () -> Unit, modifier: Modifier = Modifier, onPop: (String) -> Unit = {}) {
+    onRetryArtwork: () -> Unit, modifier: Modifier = Modifier, onPop: (String) -> Unit = {}, onSay: () -> Unit = {}) {
     fun t(en: String, de: String) = if(language == ContentLanguage.GERMAN) de else en
     val picturesReady = images.size == NounNumberContent.words.size
     val ready = !busy && !saveFailed && (picturesReady || state?.phase == SessionPhase.COMPLETED) && (!practice || state?.language == language)
@@ -78,6 +78,8 @@ fun NounNumberScreen(state: SessionState?, language: ContentLanguage, practice: 
                 Modifier.testTag("noun-number-contrast"), ready)
             NativeActionButton(t("Practise", "Üben"), NativeActionRole.PRIMARY, onPractice,
                 Modifier.testTag("noun-number-practise"), ready)
+            NativeActionButton(t("Say it first", "Erst selbst sagen"), NativeActionRole.SECONDARY, onSay,
+                Modifier.testTag("noun-number-say"), ready)
             Text(t("Choose an object", "Wähle einen Gegenstand"), style = MaterialTheme.typography.titleMedium)
             NativeChoiceRows(NounNumberContent.words) { word ->
                 NativeActionButton(word.item.text.display[language], NativeActionRole.SECONDARY, { onWord(word.vocabulary) },
@@ -123,7 +125,7 @@ fun NounNumberScreen(state: SessionState?, language: ContentLanguage, practice: 
 
 /** All objects have equal size. Separate cells preserve exact count and whole silhouettes. */
 @Composable
-private fun NounNumberPicture(group: NounNumberGroup, image: ImageBitmap?) {
+internal fun NounNumberPicture(group: NounNumberGroup, image: ImageBitmap?) {
     Row(Modifier.fillMaxWidth().height(100.dp).clearAndSetSemantics {},
         horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
         repeat(3) { index ->

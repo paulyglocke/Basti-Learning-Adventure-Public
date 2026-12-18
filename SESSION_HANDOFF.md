@@ -1,3 +1,43 @@
+# Say it first — 2026-12-17–18
+
+Owner authorized unscored singular/plural recall after publishing `2d5a12f`;
+that base passed hosted run 223. Learn now offers **Say it first / Erst selbst
+sagen**: one object, then two/three, then another familiar noun. Words/model speech
+stay hidden until requested; Show words and Hear example are separate. Next/skip
+needs no spoken acknowledgement. No correctness, score, participation claim,
+completion reward, microphone, new journal or content revision. Existing six nouns,
+pictures, owned audio/cache and recognition plan/progress remain separate.
+[Review, complete logs and gallery](docs/noun-say-2026-12-17/README.md).
+
+Pure phase/reveal state uses the existing shell word/group fields and two new Bundle
+keys. Options/language/recreation retain exact visible work, silently. Explicit
+entry from Learn starts hidden at one. Stale/repeated actions cannot affect another
+picture. Before reveal, accessibility provides quantity and bare noun, not the full
+inflected target phrase. Actual spoken accuracy is never inferred.
+
+Full JVM **768/768**, both APKs/lint pass (0 errors, 7 warnings, 2 informational).
+Focused Android **22/22**, 141.623s; full configured plus EN/DE Home routes
+**120/120**, 550.988s, no failures/errors/skips. CI adds eleven cases (118 configured).
+Coverage: every noun/count/phase; model absence in text/speech before reveal;
+reveal/listen/hide/advance; eight enlarged bilingual phone/short/tablet fixtures;
+real hidden/revealed Options/language/framework recreation; exact recognition
+checkpoint bytes across recall actions; no assessment writes; lazy OFF, owned
+cancellation and rejected late callbacks. Existing matching/recovery and every
+Home entry remain covered. Initial JVM 1/768 failure exposed an invalid-word
+lookup exception; explicit state membership validation fixes the boundary. Original
+log/XML retained, with no weakened assertions or increased waits.
+
+Server interruption recovered on 2026-12-18: tested source/APK/PNG hashes unchanged;
+no test rerun needed. Six PNGs device-hash verified; four final UI captures visually
+reviewed, with component inset/viewport/scroll limits stated. Installed app/test
+APKs match the tested artifacts. All **89** original emulator files/bytes/settings
+restored and verified; generated data retained in cache/noun-say-20261217-generated.
+Physical/child/assistive/audible/upgrade/process-death acceptance remains pending.
+Owner requested commit and push of this validated checkpoint; hosted confirmation
+of the expanded selection remains pending.
+
+---
+
 # Everyday singular/plural practice — 2026-12-17
 
 Owner requested this new section instead of the proposed Number Stories guidance

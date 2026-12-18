@@ -10,6 +10,8 @@ import com.bellfamily.bastischool.audio.*
 import com.bellfamily.bastischool.audio.android.AndroidSystemSpeechEngine
 import com.bellfamily.bastischool.learning.addition.AdditionAudio
 import com.bellfamily.bastischool.learning.grammar.NounNumberContent
+import com.bellfamily.bastischool.learning.grammar.NounSay
+import com.bellfamily.bastischool.learning.grammar.NounSayState
 import com.bellfamily.bastischool.learning.models.*
 import com.bellfamily.bastischool.learning.progress.AtomicProgressStorage
 import com.bellfamily.bastischool.learning.progress.android.*
@@ -86,6 +88,16 @@ class NounNumberViewModel @JvmOverloads constructor(application: Application,
         boundary(); audio.option("noun-number-explore", vocabulary, language, NounNumberContent.contrast(vocabulary, pluralCount))
     }
     fun cancel() = boundary()
+    fun sayQuestion(say: NounSayState, automatic: Boolean = false) {
+        if(!ready() || practice) return
+        boundary()
+        audio.effects(SessionId("noun-number-say:${say.group.id.value}"), language, listOf(SessionEffect.Narrate(
+            NounSay.question, NarrationKind.INSTRUCTION, if(automatic) SpeechTrigger.AUTOMATIC else SpeechTrigger.REPLAY)))
+    }
+    fun sayModel(say: NounSayState) {
+        if(!ready() || practice || !say.revealed) return
+        boundary(); audio.option("noun-number-say", say.group.id, language, say.group.text)
+    }
     fun action(action: SessionAction) {
         if(!ready() || !practice || state?.language != language) return
         if(action is SessionAction.Answer && images.size != NounNumberContent.words.size) return

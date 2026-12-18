@@ -1,3 +1,19 @@
+## Say it first — locally verified 2026-12-18
+
+Full JVM **768/768**, both APKs/lint pass (0 errors/7 warnings/2 informational).
+Focused Android **22/22**, full configured plus EN/DE Home routes **120/120** pass,
+no failures/errors/skips. CI adds eleven cases (118 configured). Coverage includes
+all nouns/counts/phases, hidden model semantics/speech, reveal/hide/skip, stale
+button guards, eight enlarged bilingual layouts, actual framework phase/reveal
+restoration and language/Options origin, no fabricated progress, unchanged existing
+recognition checkpoints, owned cancellation/late callbacks and lazy OFF. Initial
+invalid-word JVM failure is retained; no timeout/assertion relaxation. Six final
+PNG hashes match the device; four final UI captures inspected. After interruption,
+source/APK/PNG hashes still match and all 89 original emulator files/settings were
+restored and verified. Hosted candidate/physical/child/assistive/audible/upgrade/
+process-death acceptance remains separate; no spoken correctness is inferred.
+[Scope, evidence and gallery](docs/noun-say-2026-12-17/README.md).
+
 ## One and Many — locally verified 2026-12-17
 
 Owner-requested everyday singular/plural starter passes full JVM **763/763**, both

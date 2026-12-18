@@ -4,7 +4,7 @@ import android.app.Application
 import androidx.lifecycle.ViewModelStore
 import androidx.test.platform.app.InstrumentationRegistry
 import com.bellfamily.bastischool.audio.*
-import com.bellfamily.bastischool.learning.grammar.NounNumberContent
+import com.bellfamily.bastischool.learning.grammar.*
 import com.bellfamily.bastischool.learning.models.*
 import com.bellfamily.bastischool.learning.session.*
 import com.bellfamily.bastischool.ui.grammar.NounNumberViewModel
@@ -17,9 +17,49 @@ class NounNumberOwnerTest {
         override var onReadinessChanged:((EngineReadiness)->Unit)?=null
         val spoken=mutableListOf<EngineSpeechRequest>()
         var closed=false
-        override fun speak(request:EngineSpeechRequest,result:(EngineResult)->Unit) {spoken+=request;result(EngineResult.Completed)}
-        override fun stop() {}
+        var stops=0
+        var completeImmediately=true
+        var pending:((EngineResult)->Unit)?=null
+        override fun speak(request:EngineSpeechRequest,result:(EngineResult)->Unit) {spoken+=request;if(completeImmediately)result(EngineResult.Completed)else pending=result}
+        override fun stop() {stops++}
         override fun close() {closed=true}
+    }
+    @Test fun sayFirstNeverSpeaksAHiddenModelOrWritesRecognitionEvidence() {
+        val instrumentation=InstrumentationRegistry.getInstrumentation()
+        val app=instrumentation.targetContext.applicationContext as Application
+        fun main(block:()->Unit)=instrumentation.runOnMainSync(block)
+        for(language in ContentLanguage.entries) for(mode in listOf("all","questions","off")) isolatedNounNumberStores {
+            val store=ViewModelStore();val engine=Engine();var created=0
+            lateinit var vm:NounNumberViewModel
+            fun settled() {
+                val deadline=System.nanoTime()+20_000_000_000L
+                do {var done=false;main {done=!vm.busy&&!vm.saveFailed&&vm.images.size==6};if(done)return;Thread.sleep(20)}while(System.nanoTime()<deadline)
+                fail("Noun-number owner did not settle")
+            }
+            try {
+                main {vm=NounNumberViewModel(app){created++;engine};store.put("say",vm)
+                    vm.configure(if(language==ContentLanguage.GERMAN)"de"else"en",mode,10);vm.setVisible(true)};settled()
+                val hidden=NounSayState(ContentId("school.book"),3,NounSayPhase.MANY)
+                main {
+                    vm.sayModel(hidden);assertEquals(0,created)
+                    vm.sayQuestion(hidden,automatic=true);vm.sayQuestion(hidden)
+                    assertEquals(if(mode=="off")0 else 2,engine.spoken.size)
+                    if(mode!="off")assertTrue(engine.spoken.all {it.text==NounSay.question.speech[language]&&it.context.language==language})
+                    engine.completeImmediately=false;vm.sayModel(hidden.copy(revealed=true))
+                    assertEquals(if(mode=="off")0 else 3,engine.spoken.size)
+                    if(mode!="off")assertEquals(hidden.group.text.speech[language],engine.spoken.last().text)
+                    val stops=engine.stops;vm.cancel();if(mode!="off")assertTrue(engine.stops>stops)
+                    engine.pending?.invoke(EngineResult.Completed);assertFalse(vm.audioFailed)
+                    vm.setVisible(false);vm.sayQuestion(hidden);vm.sayModel(hidden.copy(revealed=true))
+                    assertEquals(if(mode=="off")0 else 3,engine.spoken.size);assertNull(vm.state)
+                    assertEquals(if(mode=="off")0 else 1,created)
+                }
+                assertFalse(java.io.File(app.noBackupFilesDir,"noun-number-session/events.bin").exists())
+                val events=(com.bellfamily.bastischool.learning.progress.android.AndroidProgressRepository.create(app).read()
+                    as com.bellfamily.bastischool.learning.progress.ProgressReadResult.Events).records
+                assertTrue(events.isEmpty())
+            } finally {main {store.clear()}}
+        }
     }
     @Test fun exploreIsUnscoredOffIsLazyAndRestorationIsSilentInBothLanguages() {
         val instrumentation=InstrumentationRegistry.getInstrumentation()

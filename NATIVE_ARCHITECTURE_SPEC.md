@@ -1026,3 +1026,15 @@ the shell Bundle. Options retains origin and exact work. Practice Back returns t
 Learn; Learn Back returns Home. New owners restore practice silently. Rendering is
 a separate composable to avoid the shell dispatcher's JVM method-size limit.
 [Implementation and validation](docs/noun-number-2026-12-17/README.md).
+
+
+### Say it first — 2026-12-17
+
+NOUN_NUMBER_SAY adds unscored recall opportunities inside One and Many. A pure
+NounSayState/reducer holds canonical word, 2/3 group, one/many phase and reveal
+flag. The existing shell Bundle saves these together (two additive phase/reveal
+keys); no new journal or progress schema. Actions carry the rendered state so
+stale/repeated events cannot change another picture. Options/recreation restore
+phase and reveal silently. The existing NounNumber owner/audio/cache serves this
+route; model audio requires an explicitly revealed state. Recognition's journal
+and frozen content remain unchanged. [Review](docs/noun-say-2026-12-17/README.md).

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Say it first — review</title>
+<style>body{font-family:system-ui;max-width:1150px;margin:2rem auto;padding:0 1rem;background:#f2f6f3;color:#193e35}section{display:flex;flex-wrap:wrap;gap:1rem}figure{margin:0;flex:1 1 440px;background:white;padding:1rem;border-radius:12px}img{width:100%;height:auto}figcaption{margin-bottom:1rem;line-height:1.5}</style>
+<h1>Say it first / Erst selbst sagen</h1>
+<p>Six genuine final emulator display PNGs. See the <a href="README.md">implementation review</a> and <a href="evidence/captures.json">device/local hash provenance</a>. Production captures use the real app shell and insets. Component hosts use explicit density, viewport dimensions and 2× text; they occupy part of the emulator display and do not establish physical-device acceptance.</p>
+<h2>Production screens</h2><section>
+<figure><figcaption>English, three books, before reveal. The child sees the picture and a neutral invitation; the model phrase and model-listen action remain hidden.</figcaption><img src="evidence/noun-say-production-en-hidden.png" alt="English Say it first with three books, no model phrase and a Show the words button"></figure>
+<figure><figcaption>German, after explicit model reveal and Options/language/recreation: <strong>drei Bücher</strong>. Hearing the model is a separate choice.</figcaption><img src="evidence/noun-say-production-de-revealed.png" alt="German Say it first showing three books and the explicitly revealed phrase drei Bücher"></figure>
+</section><h2>Enlarged text component checks</h2><section>
+<figure><figcaption>English phone fixture, two bananas, before reveal. Scrolled to the picture.</figcaption><img src="evidence/noun-say-hidden-en-phone.png" alt="English phone fixture with two bananas before model reveal"></figure>
+<figure><figcaption>English phone fixture after model reveal. Phrase readability and reachable controls are separately asserted.</figcaption><img src="evidence/noun-say-revealed-en-phone.png" alt="English phone fixture with the revealed banana phrase"></figure>
+<figure><figcaption>German tablet landscape fixture with two bananas and no model phrase. Space outside the fixed host belongs to the original capture.</figcaption><img src="evidence/noun-say-hidden-de-tabletlandscape.png" alt="German tablet fixture with two bananas before model reveal"></figure>
+<figure><figcaption>German short-window fixture after reveal: <strong>zwei Bananen</strong>. This scrolled view shows part of the picture and controls; scrolling reveals the remainder. Fixture status-bar overlap is not a production inset result.</figcaption><img src="evidence/noun-say-revealed-de-short.png" alt="German short fixture with revealed zwei Bananen and manual model listening"></figure>
+</section></html>

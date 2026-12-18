@@ -1,0 +1,38 @@
+[
+  {
+    "name": "noun-say-production-en-hidden",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-production-en-hidden.png",
+    "sha256": "d323df2d9d9cf502baf8163739ff69bb693b04fd939b72e9e15dffb8dda19f93",
+    "device_sha256": "d323df2d9d9cf502baf8163739ff69bb693b04fd939b72e9e15dffb8dda19f93"
+  },
+  {
+    "name": "noun-say-production-de-revealed",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-production-de-revealed.png",
+    "sha256": "eaf30ae5a068717c66d2bcd8a1ae4242a32756c756fe3f3f7efb8cd0dec22b2d",
+    "device_sha256": "eaf30ae5a068717c66d2bcd8a1ae4242a32756c756fe3f3f7efb8cd0dec22b2d"
+  },
+  {
+    "name": "noun-say-hidden-en-phone",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-hidden-en-phone.png",
+    "sha256": "c8767fef013a5b932aa23c1ffdd18c17334061b9632f0865e9f9d36a7a934053",
+    "device_sha256": "c8767fef013a5b932aa23c1ffdd18c17334061b9632f0865e9f9d36a7a934053"
+  },
+  {
+    "name": "noun-say-revealed-en-phone",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-revealed-en-phone.png",
+    "sha256": "9641c6444355f74f4e391951a0ebd42f239b632642571f41e07f42236504fa8b",
+    "device_sha256": "9641c6444355f74f4e391951a0ebd42f239b632642571f41e07f42236504fa8b"
+  },
+  {
+    "name": "noun-say-hidden-de-tabletlandscape",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-hidden-de-tabletlandscape.png",
+    "sha256": "8b2c5cbd20c4407940d196f87e6c6245b5d8aac40070a629981691a2ee0d2fd6",
+    "device_sha256": "8b2c5cbd20c4407940d196f87e6c6245b5d8aac40070a629981691a2ee0d2fd6"
+  },
+  {
+    "name": "noun-say-revealed-de-short",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/noun-say-revealed-de-short.png",
+    "sha256": "392d477439a4b1b99d23b2976ebdbc584ded30e5181f46342a0430ee2d75fb25",
+    "device_sha256": "392d477439a4b1b99d23b2976ebdbc584ded30e5181f46342a0430ee2d75fb25"
+  }
+]
