@@ -442,10 +442,13 @@ defines small delivery checkpoints, beginning with essential-artwork assessment
 protection and one unscored bag journey, followed by sound play, clothing,
 instruction transfer, spatial copying and adult-led companions. It preserves
 existing content versions and separates engineering maintenance from curriculum.
-The first local milestone now implements the Vocabulary artwork protection and
-one native School Start/bag journey. The [delivery review](docs/school-start-2026-12-18/README.md)
-records its exact scope, verification and remaining acceptance checks. Later
-sound-play/clothing/transfer/spatial/companion checkpoints remain planned.
+The first local milestone implemented Vocabulary artwork protection and one native
+School Start/bag journey. Its [delivery review](docs/school-start-2026-12-18/README.md)
+records scope, verification and acceptance checks. The first unscored German word
+sound-play slice now uses six existing illustrated words; its [content and review
+record](docs/german-sound-play-2026-12-21/README.md) documents the Duden word divisions
+and outstanding offline voice listening review. Clothing/transfer/spatial/companion
+checkpoints remain planned.
 
 
 ---
