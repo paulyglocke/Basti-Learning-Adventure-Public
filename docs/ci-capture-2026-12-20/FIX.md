@@ -28,4 +28,7 @@ An initial compile attempt used a hidden View accessor; the implementation was c
 
 Final local validation: **780/780 JVM tests**, final debug app/test builds and lint passed; full configured Android selection **150/150 passed**, zero failures/errors/skips, in 13m22s. An earlier 149-case run on the first candidate failed two existing route tests because the original dedicated emulator data contained zero-byte session files and route changes did not show those ViewModels. Both issues were fixed; those two route tests passed directly and the final full run passed. Final reports and APK identities are linked from the [follow-up investigation](README.md). Browser (63/63), Python (57/57), release guards (6/6), and process recovery probe (6/6) also passed. All 89 original emulator files/settings were restored and verified.
 
-The final local checks are complete. Commit/push is authorized; hosted workflow verification on the new commit remains pending.
+The final local checks are complete. Hosted push run 227 on
+[`1b3bf10`](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/50777705175)
+passed build, browser and Android instrumentation; distribution was skipped by
+its workflow gate.

@@ -39,6 +39,7 @@ browser passed. The local presentation regression is now fixed and reproduced wi
 a nonfocusable cover; the final 150-case emulator selection passes. Two older route
 tests were also repaired after discovering zero-byte journals in original emulator
 data. [Diagnosis, original hosted report and final local evidence](../ci-capture-2026-12-20/README.md).
-Hosted verification on the new commit remains pending.
+Hosted push run 227 passed build, browser and Android instrumentation; distribution
+was skipped by its workflow gate. [Run 227](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/50777705175).
 
 Physical S24/Fire acceptance, actual TalkBack navigation and audible installed offline voice quality remain owner-managed checks. Instrumentation fake-engine checks do not prove acoustic output. Off-screen independence, medical screening and admission readiness are not measured by this journey. P2 sound play and later curriculum are not part of this milestone.

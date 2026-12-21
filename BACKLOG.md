@@ -14,9 +14,10 @@ retains the bounded later curriculum checkpoints.
 The hosted screenshot-capture regression from [run 226](docs/ci-capture-2026-12-20/README.md)
 has a local test-only presentation synchronizer fix and an exact nonfocusable-cover
 reproduction. Run 226 remains historical evidence; its precise compositor timing
-cause is unproven. The full final 150-case emulator selection is running before
-commit/push. Keep the independent exact-pixel assertion and verify hosted CI on the
-new commit.
+cause is unproven. The full final 150-case emulator selection passed. Push run 227
+passed build, browser and Android instrumentation; distribution was skipped by its
+workflow gate. Keep the independent exact-pixel assertion. See the
+[complete local and hosted evidence](docs/ci-capture-2026-12-20/README.md).
 
 Then: P2 German syllable/rhyme work; P3 a separate four-word clothing pack with
 explicit Vocabulary and noun-number v1/v2 compatibility; P4 hear-then-act using

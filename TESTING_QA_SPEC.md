@@ -13,8 +13,9 @@ initializes as empty and has a JVM regression. Verbs/Number Bonds route changes
 configure and show their owners; their two formerly timing-out route tests pass.
 Installed app/test hashes match the final local APKs and all 89 original emulator
 files/settings were restored. [Full local report and historical run 226 evidence](docs/ci-capture-2026-12-20/README.md).
-Hosted verification on the new commit is pending; no clinical, physical-device,
-assistive-technology or audible-output acceptance is inferred.
+Hosted push run 227 passed build, browser and Android instrumentation; distribution
+was skipped by its workflow gate. No clinical, physical-device, assistive-technology
+or audible-output acceptance is inferred.
 
 ## Say it first — locally verified 2026-12-18
 

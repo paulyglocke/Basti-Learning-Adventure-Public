@@ -24,8 +24,10 @@ selection passed with zero failures. The Gradle wrapper finished successfully in
 complete wrapper log is [`full-ci-wrapper.log`](evidence/fix/full-ci-wrapper.log).
 The installed app/test APK hashes matched local artifacts and are recorded in
 [`final-installed-apks.json`](evidence/fix/final-installed-apks.json). Original
-emulator files/settings were restored and verified. Hosted verification on the
-new commit remains pending.
+emulator files/settings were restored and verified. Hosted push run 227 on
+[`1b3bf10`](https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/50777705175)
+passed build, browser and Android instrumentation; distribution was skipped by
+its workflow gate. The original run 226 failure is fixed in the reviewed commit.
 
 Checked at the owner's request on 20 December 2026, before committing/pushing the local School Start milestone. Read-only GitHub investigation; no workflow rerun or remote change.
 
