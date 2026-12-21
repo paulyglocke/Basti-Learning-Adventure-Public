@@ -1,0 +1,81 @@
+{
+  "p0": {
+    "passed": 15,
+    "seconds": 29.428,
+    "cases": [
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest#allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest#explicitRetryReopensFailuresAndKeepsSuccessfulBitmaps",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest#missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkOwnerTest#missingAndCorruptEssentialPicturesCannotCreateEvidenceAndRetryPreservesTheRound",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkScreenTest#artworkInAllModesPreservesIdentitySemanticsListenRetryAndFailureState[German=false,orientation=1]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkScreenTest#artworkInAllModesPreservesIdentitySemanticsListenRetryAndFailureState[German=true,orientation=1]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkScreenTest#artworkInAllModesPreservesIdentitySemanticsListenRetryAndFailureState[German=true,orientation=0]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkScreenTest#artworkInAllModesPreservesIdentitySemanticsListenRetryAndFailureState[German=true,orientation=8]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyScreenTest#germanPictureToWordTenLargeFontCompletionIsReachable",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyScreenTest#allExploreWordsAndSentencesAreReachableWithoutAttempts",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyScreenTest#englishFindFiveSeparatesPictureAnswerListenRetryHelpAndCompletion",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyTextChoiceTest#nameChoicesKeepAuthoredLabelsIdentityLockingAndIndependentListen[German=false,orientation=1]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyTextChoiceTest#nameChoicesKeepAuthoredLabelsIdentityLockingAndIndependentListen[German=true,orientation=1]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyTextChoiceTest#nameChoicesKeepAuthoredLabelsIdentityLockingAndIndependentListen[German=true,orientation=0]",
+      "com.bellfamily.bastischool.ui.vocabulary.VocabularyTextChoiceTest#nameChoicesKeepAuthoredLabelsIdentityLockingAndIndependentListen[German=true,orientation=8]"
+    ]
+  },
+  "p1": {
+    "passed": 20,
+    "seconds": 115.732,
+    "cases": [
+      "com.bellfamily.bastischool.SchoolStartOwnerTest#hiddenModelsStaySilentOffIsLazyAndRestoringOrChangingLanguageCancelsWithoutNarration",
+      "com.bellfamily.bastischool.SchoolStartOwnerTest#coldExplicitEntrySpeaksWithoutWaitingForPicturesButRestorationDoesNotReplay",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=2]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=1]",
+      "com.bellfamily.bastischool.SchoolStartLayoutTest#allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=2]",
+      "com.bellfamily.bastischool.SchoolStartRouteTest#optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes[de=false]",
+      "com.bellfamily.bastischool.SchoolStartRouteTest#optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes[de=true]"
+    ]
+  },
+  "routes": {
+    "passed": 5,
+    "seconds": 65.069,
+    "cases": [
+      "com.bellfamily.bastischool.HomeRouteTest#everyHomeEntryOpensItsExistingDestinationAndReturnsHome[en]",
+      "com.bellfamily.bastischool.HomeRouteTest#everyHomeEntryOpensItsExistingDestinationAndReturnsHome[de]",
+      "com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest#everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=false]",
+      "com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest#everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=true]",
+      "com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest#foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice"
+    ]
+  },
+  "home": {
+    "passed": 14,
+    "seconds": 107.867,
+    "cases": [
+      "com.bellfamily.bastischool.HomeMathsBrowseTest#allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=false-font=1]",
+      "com.bellfamily.bastischool.HomeMathsBrowseTest#allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=true-font=2]",
+      "com.bellfamily.bastischool.HomeMathsBrowseTest#allTwentyChoicesStayReachableUnderReadableBilingualSections[short-de=true-font=1.5]",
+      "com.bellfamily.bastischool.HomeMathsBrowseTest#allTwentyChoicesStayReachableUnderReadableBilingualSections[tablet-de=true-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-phone-font=1]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-phone-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-short-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-tabletPortrait-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-tabletLandscape-font=1]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-phone-font=1]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-phone-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-short-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-tabletPortrait-font=2]",
+      "com.bellfamily.bastischool.HomeActivityCardLayoutTest#allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-tabletLandscape-font=1]"
+    ]
+  },
+  "distinct_passed": 54
+}

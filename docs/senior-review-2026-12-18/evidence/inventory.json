@@ -1,0 +1,952 @@
+{
+  "commit": "3f6f151be4369fee0de23c630d1dcbf757d168cf",
+  "tracked": {
+    "docs": {
+      "files": 3006,
+      "bytes": 421315449
+    },
+    "app": {
+      "files": 1252,
+      "bytes": 420628622
+    },
+    "verification": {
+      "files": 6,
+      "bytes": 473070
+    },
+    "SESSION_HANDOFF.md": {
+      "files": 1,
+      "bytes": 370410
+    },
+    "BUILD_NOTES.md": {
+      "files": 1,
+      "bytes": 242582
+    },
+    "TESTING_QA_SPEC.md": {
+      "files": 1,
+      "bytes": 102336
+    },
+    "content": {
+      "files": 3,
+      "bytes": 101053
+    },
+    "NATIVE_ARCHITECTURE_SPEC.md": {
+      "files": 1,
+      "bytes": 97576
+    },
+    "scripts": {
+      "files": 10,
+      "bytes": 76244
+    },
+    "MASTER_PRODUCT_LEARNING_ROADMAP.md": {
+      "files": 1,
+      "bytes": 75565
+    },
+    "tests": {
+      "files": 8,
+      "bytes": 64401
+    },
+    "CONTENT_DATA_SPEC.md": {
+      "files": 1,
+      "bytes": 57564
+    },
+    "UX_NAVIGATION_SPEC.md": {
+      "files": 1,
+      "bytes": 51740
+    },
+    "releases": {
+      "files": 2,
+      "bytes": 50118
+    },
+    "gradle": {
+      "files": 2,
+      "bytes": 43841
+    },
+    "VOICE_AUDIO_SPEC.md": {
+      "files": 1,
+      "bytes": 35669
+    },
+    "GAME_DESIGN_SPEC.md": {
+      "files": 1,
+      "bytes": 35435
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 30129
+    },
+    "PROGRESS_TRACKER_SPEC.md": {
+      "files": 1,
+      "bytes": 27444
+    },
+    "BACKLOG.md": {
+      "files": 1,
+      "bytes": 27150
+    },
+    "PROJECT_BRIEF.md": {
+      "files": 1,
+      "bytes": 20250
+    },
+    "PREPOSITIONS_CONTENT_AUDIT.md": {
+      "files": 1,
+      "bytes": 19335
+    },
+    "MONTHS_V1_RESEARCH.md": {
+      "files": 1,
+      "bytes": 15787
+    },
+    "TECHNICAL_AUDIT.md": {
+      "files": 1,
+      "bytes": 15084
+    },
+    "ART_DIRECTION.md": {
+      "files": 1,
+      "bytes": 11980
+    },
+    ".github": {
+      "files": 1,
+      "bytes": 9088
+    },
+    "gradlew": {
+      "files": 1,
+      "bytes": 8762
+    },
+    "tools": {
+      "files": 3,
+      "bytes": 8026
+    },
+    "gradlew.bat": {
+      "files": 1,
+      "bytes": 2966
+    },
+    "MIGRATION_PHASE_1.md": {
+      "files": 1,
+      "bytes": 2539
+    },
+    "AGENTS.md": {
+      "files": 1,
+      "bytes": 2411
+    },
+    "package-lock.json": {
+      "files": 1,
+      "bytes": 2208
+    },
+    "CODEX_START_HERE.md": {
+      "files": 1,
+      "bytes": 1842
+    },
+    ".gitattributes": {
+      "files": 1,
+      "bytes": 799
+    },
+    "settings.gradle": {
+      "files": 1,
+      "bytes": 337
+    },
+    ".gitignore": {
+      "files": 1,
+      "bytes": 303
+    },
+    "playwright.config.js": {
+      "files": 1,
+      "bytes": 244
+    },
+    "build.gradle": {
+      "files": 1,
+      "bytes": 214
+    },
+    "package.json": {
+      "files": 1,
+      "bytes": 155
+    },
+    "gradle.properties": {
+      "files": 1,
+      "bytes": 128
+    }
+  },
+  "asset_groups": {
+    "SceneDescriptions": {
+      "files": 332,
+      "bytes": 202549309
+    },
+    "Prepositions": {
+      "files": 53,
+      "bytes": 104341738
+    },
+    "Animals": {
+      "files": 44,
+      "bytes": 28704457
+    },
+    "VerbMotion": {
+      "files": 79,
+      "bytes": 24348937
+    },
+    "vocabulary": {
+      "files": 13,
+      "bytes": 10801874
+    },
+    "Seasons": {
+      "files": 4,
+      "bytes": 9327603
+    },
+    "Wilma": {
+      "files": 11,
+      "bytes": 8052028
+    },
+    "school_actions": {
+      "files": 16,
+      "bytes": 2917641
+    },
+    "school_skills": {
+      "files": 6,
+      "bytes": 1711303
+    },
+    "wash_hands": {
+      "files": 5,
+      "bytes": 403999
+    },
+    "app.js": {
+      "files": 1,
+      "bytes": 44660
+    },
+    "index.html": {
+      "files": 1,
+      "bytes": 40597
+    },
+    "verb-catalogue.js": {
+      "files": 1,
+      "bytes": 39497
+    },
+    "verb-motion.js": {
+      "files": 1,
+      "bytes": 25172
+    },
+    ".DS_Store": {
+      "files": 1,
+      "bytes": 14340
+    },
+    "legacy-session.js": {
+      "files": 1,
+      "bytes": 5496
+    },
+    "verb-motion.css": {
+      "files": 1,
+      "bytes": 2319
+    },
+    "verb-motion-content.js": {
+      "files": 1,
+      "bytes": 283
+    }
+  },
+  "assets": {
+    "files": 571,
+    "bytes": 393331253,
+    "images": 297,
+    "image_errors": [],
+    "extensions": {
+      "": 4,
+      ".md": 145,
+      ".png": 207,
+      ".json": 117,
+      ".webp": 78,
+      ".txt": 1,
+      ".js": 5,
+      ".html": 1,
+      ".css": 1,
+      ".jpg": 12
+    },
+    "duplicates": [
+      {
+        "sha256": "4334209f63866e57feef5c20e852119927f7feca7291f7c60a5d7bd20975ec1c",
+        "paths": [
+          "SceneDescriptions/classroom_school/metadata/README.md",
+          "SceneDescriptions/countryside_farm/metadata/README.md",
+          "SceneDescriptions/jungle_rainforest/metadata/README.md",
+          "SceneDescriptions/mountains_alpine/metadata/README.md",
+          "SceneDescriptions/park_playground/metadata/README.md",
+          "SceneDescriptions/sky_flying/metadata/README.md",
+          "SceneDescriptions/woodland_forest/metadata/README.md",
+          "SceneDescriptions/zoo_wildlife/metadata/README.md"
+        ],
+        "bytes": 103,
+        "reclaimable_bytes": 721
+      },
+      {
+        "sha256": "c92bd17b82bfbecfe0d895cd8646f5ae2ff3f7f1c7917fac3f0a3369e271788b",
+        "paths": [
+          "SceneDescriptions/classroom_school/prompts/README.md",
+          "SceneDescriptions/countryside_farm/prompts/README.md",
+          "SceneDescriptions/jungle_rainforest/prompts/README.md",
+          "SceneDescriptions/mountains_alpine/prompts/README.md",
+          "SceneDescriptions/park_playground/prompts/README.md",
+          "SceneDescriptions/sky_flying/prompts/README.md",
+          "SceneDescriptions/woodland_forest/prompts/README.md",
+          "SceneDescriptions/zoo_wildlife/prompts/README.md"
+        ],
+        "bytes": 126,
+        "reclaimable_bytes": 882
+      },
+      {
+        "sha256": "f1b22e4ca25eaa6d4ee1061bab6baf9f5a7c4a1d9936862d432619a581152621",
+        "paths": [
+          "SceneDescriptions/classroom_school/reference/README.md",
+          "SceneDescriptions/countryside_farm/reference/README.md",
+          "SceneDescriptions/jungle_rainforest/reference/README.md",
+          "SceneDescriptions/mountains_alpine/reference/README.md",
+          "SceneDescriptions/ocean_underwater/reference/README.md",
+          "SceneDescriptions/park_playground/reference/README.md",
+          "SceneDescriptions/sky_flying/reference/README.md",
+          "SceneDescriptions/woodland_forest/reference/README.md"
+        ],
+        "bytes": 164,
+        "reclaimable_bytes": 1148
+      }
+    ],
+    "largest": [
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_006_compare_groups.png",
+        "bytes": 3134693,
+        "sha256": "4b7467121dde2f6183e567dda20c19aae8df1b79206fad7025d513884b7ffc9e",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_003_positions.png",
+        "bytes": 3094755,
+        "sha256": "3618f1cd6a6497d3ce9970e992368839555b12c960dfa7d07bb2a3192f2a0ba2",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/mountains_alpine/canonical/mountains_006_homes_places.png",
+        "bytes": 2991938,
+        "sha256": "2ef1a2bf50af023093ce4ac9b9d62d15d2b8a8c442c248d72e124446ff9bf772",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_002_actions.png",
+        "bytes": 2988113,
+        "sha256": "b1f05b4b90ec5799023b0c5c772449ba6498229b32158acc2f2f3537869d3925",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_001_actions.png",
+        "bytes": 2953338,
+        "sha256": "80a252c56a4c6c7bbd1e6436312bc27e41868f45c16fd2509f7c0af32d071147",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/mountains_alpine/canonical/mountains_005_big_small_groups.png",
+        "bytes": 2941243,
+        "sha256": "0d1ae8d3efb935abe1114f4b8bd5dbc2ff56c31090aecd068c22e2e3f21634fb",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_002_colours_features.png",
+        "bytes": 2937904,
+        "sha256": "be20fc496264f05d515d361d0223bc63f3a6eda78fa48484de1bf8d7e5926728",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/mountains_alpine/canonical/mountains_004_busy_routines.png",
+        "bytes": 2932376,
+        "sha256": "2b9c9ddeb966e65da6db835ddd32126bda310be88de7a3205ac6d27ee9e52484",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_004_autumn_prep.png",
+        "bytes": 2922952,
+        "sha256": "1abc11064c1fa0e2f34890b4d1d523a6d477a5bbd301b5412e97bb1920291828",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_004_animal_homes.png",
+        "bytes": 2917830,
+        "sha256": "7645aa0cfbf214ddce6b8f5f10beee388caf94b3af38eaa2e51247b590fba792",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_001_features.png",
+        "bytes": 2911664,
+        "sha256": "8c539d00f3a0ed68377521e097bceec4ae90b23c5258208833695c02de508242",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/mountains_alpine/canonical/mountains_001_features.png",
+        "bytes": 2905998,
+        "sha256": "531cd1dbf167a3fc24dcb0f0cc0c0a76762570c5e906665bed2f90dc9f1def8f",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/freshwater_pond/canonical/freshwater_001_pond.png",
+        "bytes": 2899285,
+        "sha256": "26fe3b823cd65767b4afe1ae991f481e09f76c84d7b6b2fe5cf58f38bf534b79",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_007_story_actions.png",
+        "bytes": 2894203,
+        "sha256": "efcdb789b4e1cba33ac29c3f05b55d9f360863f91ea0d2922c4ba05980a76c84",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/zoo_wildlife/canonical/zoo_007_habitats.png",
+        "bytes": 2892074,
+        "sha256": "725facd6ab5d7a10847bef5d60f65f0d3c16498cbb58144d7505170416aeb678",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/underground/canonical/underground_001_cutaway.png",
+        "bytes": 2871292,
+        "sha256": "115f9b68c7fbf60e0856e353c9f29e394c81eec91f6838d69e02b62cbea930fa",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_008_clue_finding.png",
+        "bytes": 2866881,
+        "sha256": "096344d3383ed76235e599a76c1b323e2ce250857157abb11bbeab743c8a7e0c",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_009_actions_directions.png",
+        "bytes": 2866855,
+        "sha256": "e5f69b83ba9d9e4fefadd99d2ea56ec80cb52dacf72a5064f4aa1c5b1e0917e8",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_008_homes_choices.png",
+        "bytes": 2827032,
+        "sha256": "87d91f6b62868dbe9c24c7823641bd836b62f3a060d5bd8da985f2a15000bfbf",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/countryside_farm/canonical/farm_009_animal_care.png",
+        "bytes": 2811777,
+        "sha256": "b10a9fd56a620d22fc63dbecac781475efb4284d171863c7098e9bbf0c94ced8",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/woodland_forest/canonical/woodland_009_find_animals.png",
+        "bytes": 2810433,
+        "sha256": "52b93b0724a3a4f961e7e17b7e0b468133bef7ae2c30e8dea8cc809a10ca5eee",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/park_playground/canonical/park_003_positions.png",
+        "bytes": 2807125,
+        "sha256": "4a56fa883c3e784c1a8c8159558b1cec7bba72c5b15bb1a2ec600f88fb1e3bc3",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_003_positions.png",
+        "bytes": 2806418,
+        "sha256": "4dd15f9b755fea71bd2046b2c736eab12ac8d78d73876204fa83cce6b9a8f0c1",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_006_big_small_groups.png",
+        "bytes": 2796878,
+        "sha256": "c774f1a9f1d96ca1b3b04c5606736855c626ffecd9a35edbc7e8518286930aee",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/zoo_wildlife/canonical/zoo_009_water_and_shade.png",
+        "bytes": 2783031,
+        "sha256": "2509207959729292f9487e4b2a8d06820ff384274f30ea797e871bee6ecfc334",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/countryside_farm/canonical/farm_001_tasks.png",
+        "bytes": 2775476,
+        "sha256": "273e85f05748bc5e4150b2dc414b3fe3c752b9ba067d20c29460ebd80014aee1",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/mountains_alpine/canonical/mountains_002_actions.png",
+        "bytes": 2745126,
+        "sha256": "b45a04233f75a2512f57262a07312ef61ad4cef100c2073baa6b807af54b7e21",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/zoo_wildlife/canonical/zoo_003_positions.png",
+        "bytes": 2722730,
+        "sha256": "6949454c3ac53681b2df2263caabbc35b353379557e35939b4a8f059d765b614",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/jungle_rainforest/canonical/jungle_005_busy_actions.png",
+        "bytes": 2722218,
+        "sha256": "227ab219ae8f99135bf553d926b236823e8ee79f841bf891bf700943e0b6d3f7",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      },
+      {
+        "path": "SceneDescriptions/zoo_wildlife/canonical/zoo_008_feature_clues.png",
+        "bytes": 2720516,
+        "sha256": "77fd2c6f30949136a8f808266a3ce52a41a61058ffec44152a2748a0d6165738",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "mode": "RGB",
+        "frames": 1,
+        "error": ""
+      }
+    ]
+  },
+  "main_kotlin": {
+    "files": 303,
+    "lines": 33320,
+    "largest": [
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/learning/scenedescription/BundledSceneDescriptions.kt",
+        "lines": 2069
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/MainActivity.kt",
+        "lines": 1537
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/habitats/HabitatExploreScreens.kt",
+        "lines": 602
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/months/MonthsViewModel.kt",
+        "lines": 429
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/home/HomeBrowseScreen.kt",
+        "lines": 318
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/followinstructions/FollowViewModel.kt",
+        "lines": 315
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/seasons/SeasonsScreen.kt",
+        "lines": 313
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/months/MonthsSeasonWheelScreen.kt",
+        "lines": 305
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ShellNavigation.kt",
+        "lines": 258
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/learning/animals/HabitatExploreContent.kt",
+        "lines": 238
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/seasons/SeasonsViewModel.kt",
+        "lines": 219
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/learning/vocabulary/VocabularyContent.kt",
+        "lines": 218
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/learning/verbs/VerbRecords.kt",
+        "lines": 212
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/wilma/WilmaScreen.kt",
+        "lines": 209
+      },
+      {
+        "path": "app/src/main/java/com/bellfamily/bastischool/ui/seasons/SeasonsActivityChooserScreen.kt",
+        "lines": 209
+      }
+    ]
+  },
+  "javascript": [
+    {
+      "path": "app/src/main/assets/verb-motion-content.js",
+      "lines": 5,
+      "bytes": 283
+    },
+    {
+      "path": "app/src/main/assets/verb-catalogue.js",
+      "lines": 2,
+      "bytes": 39497
+    },
+    {
+      "path": "app/src/main/assets/legacy-session.js",
+      "lines": 95,
+      "bytes": 5496
+    },
+    {
+      "path": "app/src/main/assets/verb-motion.js",
+      "lines": 632,
+      "bytes": 25172
+    },
+    {
+      "path": "app/src/main/assets/app.js",
+      "lines": 545,
+      "bytes": 44660
+    }
+  ],
+  "apk": {
+    "path": "app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 428669742,
+    "sha256": "8e83ce086a9b72c70b487c20c897bfd7dc27656839609c47094cfc243d81805b",
+    "crc_error": null,
+    "groups": {
+      "assets/SceneDescriptions": {
+        "files": 330,
+        "raw_bytes": 202537013,
+        "compressed_bytes": 202014294
+      },
+      "assets/Prepositions": {
+        "files": 53,
+        "raw_bytes": 104341738,
+        "compressed_bytes": 104325140
+      },
+      "assets/Animals": {
+        "files": 43,
+        "raw_bytes": 28698309,
+        "compressed_bytes": 28692904
+      },
+      "assets/VerbMotion": {
+        "files": 79,
+        "raw_bytes": 24348937,
+        "compressed_bytes": 24348373
+      },
+      "res": {
+        "files": 95,
+        "raw_bytes": 18897742,
+        "compressed_bytes": 18881223
+      },
+      "assets/vocabulary": {
+        "files": 13,
+        "raw_bytes": 10801874,
+        "compressed_bytes": 10800972
+      },
+      "assets/Seasons": {
+        "files": 4,
+        "raw_bytes": 9327603,
+        "compressed_bytes": 9327603
+      },
+      "assets/Wilma": {
+        "files": 11,
+        "raw_bytes": 8052028,
+        "compressed_bytes": 8051530
+      },
+      "classes.dex": {
+        "files": 1,
+        "raw_bytes": 16989260,
+        "compressed_bytes": 6379994
+      },
+      "assets/verb_motion": {
+        "files": 6,
+        "raw_bytes": 4019338,
+        "compressed_bytes": 4015585
+      },
+      "assets/school_actions": {
+        "files": 16,
+        "raw_bytes": 2917641,
+        "compressed_bytes": 2917220
+      },
+      "classes18.dex": {
+        "files": 1,
+        "raw_bytes": 4856460,
+        "compressed_bytes": 1791946
+      },
+      "assets/school_skills": {
+        "files": 6,
+        "raw_bytes": 1711303,
+        "compressed_bytes": 1711081
+      },
+      "resources.arsc": {
+        "files": 1,
+        "raw_bytes": 421604,
+        "compressed_bytes": 421604
+      },
+      "assets/wash_hands": {
+        "files": 5,
+        "raw_bytes": 403999,
+        "compressed_bytes": 403218
+      },
+      "classes6.dex": {
+        "files": 1,
+        "raw_bytes": 888448,
+        "compressed_bytes": 370492
+      },
+      "classes8.dex": {
+        "files": 1,
+        "raw_bytes": 994084,
+        "compressed_bytes": 342170
+      },
+      "classes16.dex": {
+        "files": 1,
+        "raw_bytes": 707056,
+        "compressed_bytes": 275463
+      },
+      "classes10.dex": {
+        "files": 1,
+        "raw_bytes": 575632,
+        "compressed_bytes": 244754
+      },
+      "classes17.dex": {
+        "files": 1,
+        "raw_bytes": 569140,
+        "compressed_bytes": 241993
+      },
+      "classes5.dex": {
+        "files": 1,
+        "raw_bytes": 532712,
+        "compressed_bytes": 229547
+      },
+      "classes14.dex": {
+        "files": 1,
+        "raw_bytes": 485628,
+        "compressed_bytes": 202327
+      },
+      "classes9.dex": {
+        "files": 1,
+        "raw_bytes": 411016,
+        "compressed_bytes": 171896
+      },
+      "classes15.dex": {
+        "files": 1,
+        "raw_bytes": 371276,
+        "compressed_bytes": 159538
+      },
+      "classes4.dex": {
+        "files": 1,
+        "raw_bytes": 342856,
+        "compressed_bytes": 146838
+      },
+      "classes12.dex": {
+        "files": 1,
+        "raw_bytes": 338976,
+        "compressed_bytes": 140448
+      },
+      "classes3.dex": {
+        "files": 1,
+        "raw_bytes": 320728,
+        "compressed_bytes": 136461
+      },
+      "classes7.dex": {
+        "files": 1,
+        "raw_bytes": 309124,
+        "compressed_bytes": 125974
+      },
+      "classes11.dex": {
+        "files": 1,
+        "raw_bytes": 263400,
+        "compressed_bytes": 112297
+      },
+      "classes13.dex": {
+        "files": 1,
+        "raw_bytes": 234040,
+        "compressed_bytes": 102420
+      },
+      "META-INF": {
+        "files": 51,
+        "raw_bytes": 192345,
+        "compressed_bytes": 68792
+      },
+      "lib": {
+        "files": 4,
+        "raw_bytes": 37392,
+        "compressed_bytes": 37392
+      },
+      "assets/app.js": {
+        "files": 1,
+        "raw_bytes": 44660,
+        "compressed_bytes": 16496
+      },
+      "assets/index.html": {
+        "files": 1,
+        "raw_bytes": 40597,
+        "compressed_bytes": 11962
+      },
+      "classes2.dex": {
+        "files": 1,
+        "raw_bytes": 33984,
+        "compressed_bytes": 11151
+      },
+      "assets/verb-catalogue.js": {
+        "files": 1,
+        "raw_bytes": 39497,
+        "compressed_bytes": 10906
+      },
+      "kotlin": {
+        "files": 7,
+        "raw_bytes": 29945,
+        "compressed_bytes": 10468
+      },
+      "assets/verb-motion.js": {
+        "files": 1,
+        "raw_bytes": 25172,
+        "compressed_bytes": 9720
+      },
+      "assets/legacy-session.js": {
+        "files": 1,
+        "raw_bytes": 5496,
+        "compressed_bytes": 2115
+      },
+      "AndroidManifest.xml": {
+        "files": 1,
+        "raw_bytes": 7356,
+        "compressed_bytes": 2017
+      },
+      "assets/verb-motion.css": {
+        "files": 1,
+        "raw_bytes": 2319,
+        "compressed_bytes": 913
+      },
+      "DebugProbesKt.bin": {
+        "files": 1,
+        "raw_bytes": 1738,
+        "compressed_bytes": 782
+      },
+      "assets/verb-motion-content.js": {
+        "files": 1,
+        "raw_bytes": 283,
+        "compressed_bytes": 215
+      }
+    }
+  }
+}

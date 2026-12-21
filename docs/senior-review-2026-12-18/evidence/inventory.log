@@ -1,0 +1,25 @@
+{
+  "commit": "3f6f151be4369fee0de23c630d1dcbf757d168cf",
+  "assets": {
+    "files": 571,
+    "bytes": 393331253,
+    "images": 297,
+    "image_errors": [],
+    "extensions": {
+      "": 4,
+      ".md": 145,
+      ".png": 207,
+      ".json": 117,
+      ".webp": 78,
+      ".txt": 1,
+      ".js": 5,
+      ".html": 1,
+      ".css": 1,
+      ".jpg": 12
+    },
+    "duplicates": [
+      {
+        "sha256": "4334209f63866e57feef5c20e852119927f7feca7291f7c60a5d7bd20975ec1c",
+        "paths": [
+         
+Inventory saved: 571 assets; 297 images; 0 image errors

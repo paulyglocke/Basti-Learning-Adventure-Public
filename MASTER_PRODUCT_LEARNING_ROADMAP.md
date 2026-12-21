@@ -430,6 +430,23 @@ activities. The [vocabulary plan](docs/vocabulary-expansion-2026-12-18/VOCABULAR
 sets out small practical word families and a progression from naming to useful
 sentences, description and real-world application. Later packs remain planned.
 
+The owner subsequently prioritised school readiness for **Brandenburg school entry
+in 2027**, informed by official Einschulungsuntersuchung guidance from all 16
+states. The [research and curriculum proposal](docs/school-readiness-2026-12-18/README.md)
+connects existing language, quantities, instructions and practical-life activities
+with German sound play and adult-led paper/movement/application opportunities.
+This is a researched direction, not implemented screening or a readiness score;
+individual health/developmental assessment remains with the appropriate services.
+The [implementation plan](docs/school-readiness-2026-12-18/IMPLEMENTATION_PLAN.md)
+defines small delivery checkpoints, beginning with essential-artwork assessment
+protection and one unscored bag journey, followed by sound play, clothing,
+instruction transfer, spatial copying and adult-led companions. It preserves
+existing content versions and separates engineering maintenance from curriculum.
+The first local milestone now implements the Vocabulary artwork protection and
+one native School Start/bag journey. The [delivery review](docs/school-start-2026-12-18/README.md)
+records its exact scope, verification and remaining acceptance checks. Later
+sound-play/clothing/transfer/spatial/companion checkpoints remain planned.
+
 
 ---
 

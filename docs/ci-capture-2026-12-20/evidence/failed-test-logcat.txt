@@ -1,0 +1,220 @@
+12-19 13:32:03.468  4580  4595 I TestRunner: started: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-19 13:32:03.473  4580  4595 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@7f9d9c5]
+12-19 13:32:03.500  1180  1180 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-19 13:32:03.500  1180  1180 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-19 13:32:03.500  1180  1180 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-19 13:32:03.500  1180  1180 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-19 13:32:03.515  4692  4692 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-19 13:32:03.516  4580  4595 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-19 13:32:03.517   914  1042 D EGL_emulation: app_time_stats: avg=281.06ms min=13.99ms max=616.95ms count=4
+12-19 13:32:03.519  1180  1576 D EGL_emulation: app_time_stats: avg=523.19ms min=47.63ms max=998.75ms count=2
+12-19 13:32:03.549   561  1984 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@f1e7843, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-19 13:32:03.661   561   690 I ImeTracker: com.google.android.apps.nexuslauncher:d7478c27: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-19 13:32:03.662   561   690 I ImeTracker: com.google.android.apps.nexuslauncher:d7478c27: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-19 13:32:03.664   914  1015 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@d4590ff
+12-19 13:32:03.666  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-19 13:32:03.678  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-19 13:32:03.678  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-19 13:32:03.703  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-19 13:32:03.703  1337  1337 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-19 13:32:03.705   561  1932 W InputManager-JNI: Input channel object '6885be8 Splash Screen com.bellfamily.bastischool.test (client)' was disposed without first being removed with the input manager!
+12-19 13:32:03.706   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-19 13:32:03.753  4692  4692 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@b94796
+12-19 13:32:03.757  1337  1337 W NotificationCenter: NotificationCenter$ListenerData.notifyOnExecutor():672 Heavy notify work detected on UI thread: |kga->jjc| takes 54ms
+12-19 13:32:03.763  1180  1180 W SplitSelectStateCtor: Missing session instanceIds
+12-19 13:32:03.764   914  1016 D SplashScreenView: Build android.window.SplashScreenView{dc2d9cf V.E...... ......ID 0,0-0,0}
+12-19 13:32:03.764   914  1016 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-19 13:32:03.764   914  1016 D SplashScreenView: Branding: view: android.view.View{f6dff5c G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-19 13:32:03.797  1180  1180 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-19 13:32:03.809  1180  1180 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=164, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.bellfamily.bastischool/.ui.testing.LayoutTestActivity }
+12-19 13:32:03.810  1180  1180 D SearchTargetUtil: query= size=15
+12-19 13:32:03.810  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=okc thunder ajay mitchell injury update,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=okc thunder ajay mitchell injury update searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 7ce94475-4aba-4ca2-9474-27543533acdf
+12-19 13:32:03.810  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=us navy super hornet emergency,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=us navy super hornet emergency searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 1353fd4e-560f-4fde-b955-1cbe3f9fb2e5
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=scarlett johansson ray gunn music,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=scarlett johansson ray gunn music searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 368d3db6-68a5-4151-8f36-e5819e73c364
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=claude conjectures biology,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=claude conjectures biology searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 43db9002-31fb-4714-8d8b-047679695ca6
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=snow storm christmas week,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=snow storm christmas week searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: a11cc80c-7a8c-4a90-9e41-339323ed8bcf
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=travis kelce eric bieniemy chiefs,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=travis kelce eric bieniemy chiefs searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 01656634-fa23-4380-9082-b6e1ec01255c
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=vampire party game,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=vampire party game searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: c7754edc-6223-4ad6-b702-1767dd9ac544
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=congress passes veterans bill,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=congress passes veterans bill searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 53e03542-e0f1-4525-bd64-7efbf8d40972
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=survivor 51 sia prize,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=survivor 51 sia prize searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 85e1dffe-0e54-42cf-98a1-27f7b0fc2919
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=anthropic rattle programming language,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=anthropic rattle programming language searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 4c3ac962-e8c9-4f90-8014-1911ca138ca3
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=gemini helium ai,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=gemini helium ai searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 06c5233b-4d9d-451a-91a8-d4b231c37ccc
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kith lord of the rings,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=kith lord of the rings searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 75cbbf6a-1c6c-4bf3-a3de-0c87fbb93960
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=roberto martinez usmnt coach,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=roberto martinez usmnt coach searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 480957ee-ca7f-41f0-8d80-82f481b76c24
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=tommy tuberville stairs,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=tommy tuberville stairs searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: b99575c0-cb35-4b9e-aebc-7958135c8dde
+12-19 13:32:03.811  1180  1180 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=vince gill music industry challenges,input_query=android.app.search.Query@5dc5f58,group_id=web797083,response_id=9dc2ea28-c620-4f0e-a298-6ec25e6db403,support_query_builder=false,} searchAction=vince gill music industry challenges searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=true,suggestion_action_rpc=2,}ParentID: null targetID: 8fe5ea52-e9e6-474b-9763-c7e6ecaad908
+12-19 13:32:03.832   561  1944 W InputManager-JNI: Input channel object 'a39dc2c com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-19 13:32:03.844  1180  1180 I TopTaskTracker: onTaskRemoved: taskId=163
+12-19 13:32:03.844  1180  1180 I TopTaskTracker: onTaskRemoved: taskId=163
+12-19 13:32:03.851  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: PRE_ON_CREATE
+12-19 13:32:03.851  4580  4580 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-19 13:32:03.864  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: CREATED
+12-19 13:32:03.864  4580  4580 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379
+12-19 13:32:03.870  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: STARTED
+12-19 13:32:03.870  4580  4580 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379
+12-19 13:32:03.871  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: RESUMED
+12-19 13:32:03.871  4580  4580 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379
+12-19 13:32:03.911   561   835 W IPCThreadState: Sending oneway calls to frozen process.
+12-19 13:32:03.911   561   835 W IPCThreadState: Sending oneway calls to frozen process.
+12-19 13:32:04.018  3357  3532 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[c1dd60fb-dc3c]>Handler" thread_id=67 ]
+12-19 13:32:04.020  3357  3423 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=56 ]
+12-19 13:32:04.024  1237  1795 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-19 13:32:04.024  1237  1795 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-19 13:32:04.078   561   583 W ziparchive: Unable to open '/data/app/~~DosvzQ4meQTLoV_23bUy9w==/com.bellfamily.bastischool-KchqFkCWsm9D0VrNee8Dbg==/base.dm': No such file or directory
+12-19 13:32:04.079   561   583 I ActivityTaskManager: Displayed com.bellfamily.bastischool/.ui.testing.LayoutTestActivity for user 0: +528ms
+12-19 13:32:04.112  3357  3532 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=67 ]
+12-19 13:32:04.163   561   690 I ImeTracker: com.bellfamily.bastischool:d0d87ba: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-19 13:32:04.163   561   690 I ImeTracker: com.bellfamily.bastischool:d0d87ba: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-19 13:32:04.176  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157
+12-19 13:32:04.177  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-19 13:32:04.177  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.bellfamily.bastischool, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-19 13:32:04.178  1337  1337 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-19 13:32:04.178  1337  1337 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-19 13:32:04.244  4580  4580 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-19 13:32:04.254  1180  1180 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-19 13:32:04.293  1180  1180 D BaseDepthController: setSurface:
+12-19 13:32:04.293  1180  1180 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-19 13:32:04.293  1180  1180 D BaseDepthController: 	mSurface: null
+12-19 13:32:04.293  1180  1180 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-19 13:32:04.294  1180  1180 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-19 13:32:04.294  1180  1180 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-19 13:32:04.294  1180  1180 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-19 13:32:04.294  1180  1180 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-19 13:32:04.294  1180  1180 D StatsLog: LAUNCHER_ONSTOP
+12-19 13:32:04.327  1180  1180 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-19 13:32:04.327  1180  1180 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-19 13:32:04.330  1180  1180 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-19 13:32:04.421  1180  1878 D OneSearchSuggestProvider: Shut down the binder channel
+12-19 13:32:04.422  1180  5551 I IPCThreadState: oneway function results for code 2 on binder at 0x7cbed7534a70 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-19 13:32:04.476   362   419 I netd    : tetherGetStats() -> {[]} <0.31ms>
+12-19 13:32:04.521   914  1015 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@289b548
+12-19 13:32:04.528   561   576 W InputManager-JNI: Input channel object '37c9f9a Splash Screen com.bellfamily.bastischool (client)' was disposed without first being removed with the input manager!
+12-19 13:32:04.653   914  1042 D EGL_emulation: app_time_stats: avg=269.59ms min=8.17ms max=920.07ms count=4
+12-19 13:32:04.692  1180  1576 D EGL_emulation: app_time_stats: avg=293.21ms min=162.40ms max=481.62ms count=4
+12-19 13:32:04.756  1416  1666 W MediaProvider: isAppCloneUserPair for user 0: false
+12-19 13:32:04.780  1237  6517 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 798 [CONTEXT service_id=218 ]
+12-19 13:32:04.783  1237  6517 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 8 uptime_millis: 8 exec_start_elapsed_seconds: 798 [CONTEXT service_id=218 ]
+12-19 13:32:04.784   561  1946 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10210, packageName = null, attributionTag = null, token = android.os.Binder@f1e7843, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-19 13:32:04.789   914  1016 D SplashScreenView: Build android.window.SplashScreenView{9145bbc V.E...... ......ID 0,0-0,0}
+12-19 13:32:04.789   914  1016 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-19 13:32:04.789   914  1016 D SplashScreenView: Branding: view: android.view.View{1068745 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-19 13:32:04.794  1180  1180 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=165, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-19 13:32:04.795  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: PAUSED
+12-19 13:32:04.795  4580  4580 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379
+12-19 13:32:04.820   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-19 13:32:04.851  4692  4708 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-19 13:32:04.863  4692  4708 I EGL_emulation: Opening libGLESv2_emulation.so
+12-19 13:32:04.883  4692  4708 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-19 13:32:05.001  4580  4580 D VRI[LayoutTestActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-19 13:32:05.017  1180  1180 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-19 13:32:05.020   561   583 W ziparchive: Unable to open '/data/app/~~UX9NEtXGOi8GC3m9QS4VLA==/com.bellfamily.bastischool.test-GzXvGwN_dV5_LNTSyJTiFg==/base.dm': No such file or directory
+12-19 13:32:05.021   561   583 I ActivityTaskManager: Displayed com.bellfamily.bastischool.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +228ms
+12-19 13:32:05.022   434   434 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-19 13:32:05.044  1180  1180 D StatsLog: LAUNCHER_ONRESUME
+12-19 13:32:05.047  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: STOPPED
+12-19 13:32:05.047  4580  4580 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379
+12-19 13:32:05.050  4580  4580 D LifecycleMonitor: Lifecycle status change: com.bellfamily.bastischool.ui.testing.LayoutTestActivity@3936379 in: DESTROYED
+12-19 13:32:05.051  4580  4580 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-19 13:32:05.051  4580  4580 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@4a47eed
+12-19 13:32:05.055  1180  1180 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-19 13:32:05.057  1180  1204 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-19 13:32:05.058   561  1946 W InputManager-JNI: Input channel object 'cf6fdf9 com.bellfamily.bastischool/com.bellfamily.bastischool.ui.testing.LayoutTestActivity (client)' was disposed without first being removed with the input manager!
+12-19 13:32:05.059   561  1477 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-19 13:32:05.060  1434  1580 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-19 13:32:05.060  1434  1580 I AiAiEcho: EchoTargets:
+12-19 13:32:05.060  1434  1580 I AiAiEcho: Filtered by AiAi flag check:
+12-19 13:32:05.060  1434  1580 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-19 13:32:05.060  1434  1580 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-19 13:32:05.060  1434  1580 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-19 13:32:05.060  1434  1580 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: 	... 8 more
+12-19 13:32:05.062  1180  1878 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=257, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@e4e9ace
+12-19 13:32:05.075   914  1015 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7bd21a7
+12-19 13:32:05.081   561  1984 W InputManager-JNI: Input channel object 'a9ac568 Splash Screen com.bellfamily.bastischool.test (client)' was disposed without first being removed with the input manager!
+12-19 13:32:05.085  1530  1530 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-19 13:32:05.089  1180  1180 D BaseDepthController: setSurface:
+12-19 13:32:05.089  1180  1180 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-19 13:32:05.089  1180  1180 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xbde9665
+12-19 13:32:05.090  4580  4595 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@7f9d9c5]
+12-19 13:32:05.090  4580  4595 E TestRunner: failed: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)
+12-19 13:32:05.091  4580  4595 E TestRunner: ----- begin exception -----
+12-19 13:32:05.091  4580  4595 E TestRunner: java.lang.AssertionError: Saved display pixels must belong to capture-transition-0 expected:<-65536> but was:<-328966>
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.Assert.fail(Assert.java:89)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.Assert.failNotEquals(Assert.java:835)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.Assert.assertEquals(Assert.java:120)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at com.bellfamily.bastischool.NativeReviewCaptureTest.assertCapturedCenter(NativeReviewCaptureTest.kt:100)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at com.bellfamily.bastischool.NativeReviewCaptureTest.repeatedTransitionsCaptureTheCurrentPixels(NativeReviewCaptureTest.kt:93)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:272)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:271)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.withDisposableContent(ComposeUiTest.android.kt:505)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1$1.invoke(ComposeUiTest.android.kt:333)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withComposeIdlingResource(ComposeUiTest.android.kt:385)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withComposeIdlingResource(ComposeUiTest.android.kt:219)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt:332)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withWindowRecomposer(ComposeUiTest.android.kt:359)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withWindowRecomposer(ComposeUiTest.android.kt:219)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(ComposeUiTest.android.kt:331)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withTestCoroutines(ComposeUiTest.android.kt:372)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withTestCoroutines(ComposeUiTest.android.kt:219)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1.invoke(ComposeUiTest.android.kt:330)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.EspressoLink.withStrategy(EspressoLink.android.kt:66)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt:329)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry.withRegistry(IdlingResourceRegistry.jvm.kt:155)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(ComposeUiTest.android.kt:328)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.ComposeRootRegistry.withRegistry(ComposeRootRegistry.android.kt:146)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:327)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 13:32:05.091  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+12-19 13:32:05.095  4580  4595 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2594)
+12-19 13:32:05.095  4580  4595 E TestRunner: ----- end exception -----
+12-19 13:32:05.096  4580  4595 I TestRunner: finished: repeatedTransitionsCaptureTheCurrentPixels(com.bellfamily.bastischool.NativeReviewCaptureTest)

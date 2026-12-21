@@ -4,6 +4,32 @@ This is the execution queue, not the full curriculum. Product direction lives in
 
 Completed implementation history and validation evidence belong in [BUILD_NOTES.md](BUILD_NOTES.md) and [SESSION_HANDOFF.md](SESSION_HANDOFF.md), not as a growing list of checked-off backlog items.
 
+## School readiness delivery — 2026-12-20
+
+P0 + P1 are complete locally; implementation history and checks live in the
+[delivery review](docs/school-start-2026-12-18/README.md).
+The [Brandenburg plan](docs/school-readiness-2026-12-18/IMPLEMENTATION_PLAN.md)
+retains the bounded later curriculum checkpoints.
+
+The hosted screenshot-capture regression from [run 226](docs/ci-capture-2026-12-20/README.md)
+has a local test-only presentation synchronizer fix and an exact nonfocusable-cover
+reproduction. Run 226 remains historical evidence; its precise compositor timing
+cause is unproven. The full final 150-case emulator selection is running before
+commit/push. Keep the independent exact-pixel assertion and verify hosted CI on the
+new commit.
+
+Then: P2 German syllable/rhyme work; P3 a separate four-word clothing pack with
+explicit Vocabulary and noun-number v1/v2 compatibility; P4 hear-then-act using
+existing instruction content; P5 spatial copying/paper companion; P6 broader
+movement/independence/turn-taking companions. The plan defines dependencies,
+acceptance, saved-state/audio semantics and a bounded first release.
+
+Run typed progress recovery/history lifetime/export design, asset budgets and
+small shell/CI/documentation improvements alongside learning delivery. They are
+separate changes; no broad framework rewrite or legacy deletion is a prerequisite
+for the first unscored journey. Existing support phrases and three-action classroom
+sequences should be reused, not reimplemented as newly missing areas.
+
 ## Active delivery sequence — 2026-11-26
 
 Follow [the approved consolidation plan](docs/CONSOLIDATION_PLAN.md). The published
@@ -43,7 +69,7 @@ Learn/recognition/recall, explicit compatible v1 restoration, original artwork
 and authored EN/DE sentence examples. Validation: 773 JVM; 33 distinct Android
 cases pass across final layouts and unchanged routes/owners; build/lint pass.
 Physical/child/audio acceptance remains separate. Owner requested commit and push;
-hosted confirmation of this checkpoint remains pending.
+hosted run 225 at `3f6f151` has now passed.
 The [vocabulary plan](docs/vocabulary-expansion-2026-12-18/VOCABULARY_PLAN.md)
 proposes a small getting-dressed pack next, then body/home/food families connected
 with actions, description and communicating needs. Later packs are not implemented.

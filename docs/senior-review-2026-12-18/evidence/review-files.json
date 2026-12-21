@@ -1,0 +1,15 @@
+{
+  "docs/senior-review-2026-12-18/README.md": "0c8a308981893d01d7248c6c8222405964ab9ae220583a937b83df5c3c32647e",
+  "docs/senior-review-2026-12-18/SENIOR_ENGINEER_NOTES.md": "7ead7d6ef8ec393fa0527d7665c87166054eaba00db9a2e6ad298672f0ef958b",
+  "docs/senior-review-2026-12-18/evidence/android-coverage.json": "ea63ac124d8b6ca1c0236b0279e9d3c1e6a9b2d953822917cf24ce5b1a7b89c5",
+  "docs/senior-review-2026-12-18/evidence/asset-hygiene.csv": "871d3c5911a67730cf18ffc9006e16e9ef6096a1063560b85b7e1b7eda615eb2",
+  "docs/senior-review-2026-12-18/evidence/asset-hygiene.log": "f792bdc644e3bde1a6fe5a229749de4da4e5e3bbf77b7f29b789cf199fbbd25d",
+  "docs/senior-review-2026-12-18/evidence/assets.csv": "c997c6099abe7e56608490ce42be4cd1dadead8e3fce2e5fee1f2978add1a274",
+  "docs/senior-review-2026-12-18/evidence/github-ci-225.json": "abbf2daa1feb22b997109fa473718d9c5357a84ed3481a0b471601858ae72c7f",
+  "docs/senior-review-2026-12-18/evidence/inventory.json": "1e9948e2bc9fa311e38383e15e5cf4d00855e9562cc85a67958a1d8509a60565",
+  "docs/senior-review-2026-12-18/evidence/inventory.log": "cd295206fa393c327f37130bc3c926b0425ca310e58d544a347ff34b775d766c",
+  "docs/senior-review-2026-12-18/evidence/tooling-tests.txt": "f3c1d4c474c611971179e4b7b9c765403e331920a0cc261da18b8edff81c45dc",
+  "docs/senior-review-2026-12-18/gallery.py": "6c3e22f402a32162f8cdd15015477754709a9fd1af985866d496e90a1c8e35aa",
+  "docs/senior-review-2026-12-18/index.html": "1d25e31fcef8d34aaffd265204abd6c424712c82eac95892183ba4db710fff94",
+  "docs/senior-review-2026-12-18/inventory.py": "01626308f667e81b86e88542498d665c44efe3c313b0fb168b3e047984738bb8"
+}

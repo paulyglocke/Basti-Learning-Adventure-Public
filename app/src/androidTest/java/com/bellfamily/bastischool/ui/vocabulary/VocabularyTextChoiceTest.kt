@@ -59,6 +59,7 @@ class VocabularyTextChoiceTest(private val german: Boolean, private val orientat
         var saveFailed by mutableStateOf(false)
         val answers = mutableListOf<SessionAction.Answer>()
         val heard = mutableListOf<ContentId>()
+        val images=VocabularyArtworkLoader {compose.activity.assets.open(it)}.load()
         compose.setContent {
             val density = LocalDensity.current
             CompositionLocalProvider(LocalDensity provides Density(density.density, 1.5f)) {
@@ -69,7 +70,7 @@ class VocabularyTextChoiceTest(private val german: Boolean, private val orientat
                             if (action is SessionAction.Answer) answers += action
                             state = SessionReducer.reduce(state, action).state
                         }, onOption = { heard += it }, onAgain = {}, onRetry = {}, onHome = {},
-                        modifier = Modifier.size(if (landscape) 700.dp else 280.dp, if (landscape) 240.dp else 480.dp))
+                        modifier = Modifier.size(if (landscape) 700.dp else 280.dp, if (landscape) 240.dp else 480.dp), images=images)
                 }
             }
         }

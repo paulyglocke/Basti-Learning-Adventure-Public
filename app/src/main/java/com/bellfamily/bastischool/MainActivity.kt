@@ -6,6 +6,8 @@ import com.bellfamily.bastischool.ui.home.*
 import com.bellfamily.bastischool.ui.grammar.NounNumberViewModel
 import com.bellfamily.bastischool.ui.grammar.NounNumberScreen
 import com.bellfamily.bastischool.ui.grammar.NounSayScreen
+import com.bellfamily.bastischool.ui.schoolstart.*
+import com.bellfamily.bastischool.learning.schoolstart.*
 import com.bellfamily.bastischool.learning.grammar.NounSay
 import com.bellfamily.bastischool.ui.options.NativeOptions
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
@@ -195,7 +197,8 @@ private val homeCards = listOf(
     HomeCard("", "Same Amount", "Gleich viele", "Move pictures and compare how many there are before and now.", "Verschiebe Bilder und vergleiche die Anzahl vorher und jetzt.", mode = "conservation"),
     HomeCard("", "Longer / Shorter", "Länger / kürzer", "Line up two strips and compare their lengths.", "Lege zwei Streifen an eine Linie und vergleiche ihre Längen.", mode = "lengthComparison"),
     HomeCard("", "Order by Length", "Nach Länge ordnen", "Arrange three strips from shortest to longest.", "Ordne drei Streifen von kurz nach lang.", mode = "lengthOrder"),
-    HomeCard("", "One and Many", "Einzahl und Mehrzahl", "Hear and practise one banana, two bananas and other everyday words.", "Höre und übe eine Banane, zwei Bananen und andere Alltagswörter.", "nounNumber")
+    HomeCard("", "One and Many", "Einzahl und Mehrzahl", "Hear and practise one banana, two bananas and other everyday words.", "Höre und übe eine Banane, zwei Bananen und andere Alltagswörter.", "nounNumber"),
+    HomeCard("", "Getting Ready for School", "Mein Schulstart", "Explore, talk and try things together.", "Entdecken, sprechen und gemeinsam ausprobieren.", "schoolStart")
 )
 
 /** Filter only after the historical group boundaries, preserving live entry order. */
@@ -244,6 +247,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var nativeFollow: FollowViewModel
     private lateinit var nativeSeasons: SeasonsViewModel
     private lateinit var nativeVocabulary: VocabularyViewModel
+    private lateinit var nativeSchoolStart: SchoolStartViewModel
     private lateinit var nativeNounNumber: NounNumberViewModel
     private lateinit var nativeLetters: LettersViewModel
     private lateinit var nativeWilma: WilmaViewModel
@@ -277,6 +281,7 @@ class MainActivity : ComponentActivity() {
         nativeSeasons = ViewModelProvider(this, ViewModelProvider.AndroidViewModelFactory.getInstance(application))[SeasonsViewModel::class.java]
         nativeVocabulary = ViewModelProvider(this, ViewModelProvider.AndroidViewModelFactory.getInstance(application))[VocabularyViewModel::class.java]
         nativeNounNumber = ViewModelProvider(this)[NounNumberViewModel::class.java]
+        nativeSchoolStart = ViewModelProvider(this)[SchoolStartViewModel::class.java]
         nativeLetters = ViewModelProvider(this, ViewModelProvider.AndroidViewModelFactory.getInstance(application))[LettersViewModel::class.java]
         nativeWilma = ViewModelProvider(this, ViewModelProvider.AndroidViewModelFactory.getInstance(application))[WilmaViewModel::class.java]
         nativeTellMe = ViewModelProvider(this, ViewModelProvider.AndroidViewModelFactory.getInstance(application))[TellMeViewModel::class.java]
@@ -323,7 +328,9 @@ class MainActivity : ComponentActivity() {
             savedInstanceState?.getString("homePage"), savedInstanceState?.getString("verbId"),
             savedInstanceState?.getString("memoryMode"), savedInstanceState?.getInt("memoryPairs",2) ?: 2, savedInstanceState?.getString("patternLevel"),
             savedInstanceState?.getString("quantityMode"), savedInstanceState?.getInt("quantityLimit",5) ?: 5,
-            savedInstanceState?.getString("storyMode"), savedInstanceState?.getInt("storyLimit",5) ?: 5, savedInstanceState?.getInt("conservationLimit",5) ?: 5, savedInstanceState?.getString("nounNumberWord"), savedInstanceState?.getInt("nounNumberCount",2) ?: 2, savedInstanceState?.getString("nounSayPhase"), savedInstanceState?.getBoolean("nounSayRevealed",false) ?: false)
+            savedInstanceState?.getString("storyMode"), savedInstanceState?.getInt("storyLimit",5) ?: 5, savedInstanceState?.getInt("conservationLimit",5) ?: 5, savedInstanceState?.getString("nounNumberWord"), savedInstanceState?.getInt("nounNumberCount",2) ?: 2, savedInstanceState?.getString("nounSayPhase"), savedInstanceState?.getBoolean("nounSayRevealed",false) ?: false,
+            savedInstanceState?.getInt("schoolStartVersion",0) ?: 0, savedInstanceState?.getString("schoolStartPack"),
+            savedInstanceState?.getString("schoolStartWord"), savedInstanceState?.getString("schoolStartStage"), savedInstanceState?.getBoolean("schoolStartRevealed",false) ?: false)
         if (!navigation.ownsWebSession) restoredSession = null
         checkpoint = LegacyCheckpoint(restoredSession)
         tts = TextToSpeech(this) { status ->
@@ -359,7 +366,7 @@ class MainActivity : ComponentActivity() {
         // need a second copy in the shell. Completion screens retain the shell title
         // because their content is a summary rather than the active activity heading.
         val contentOwnsTitle = when (screen) {
-            ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_SAY -> true
+            ShellScreen.SCHOOL_START_HUB, ShellScreen.SCHOOL_START_JOURNEY, ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_SAY -> true
             ShellScreen.NOUN_NUMBER_PRACTICE -> nativeNounNumber.state?.phase != SessionPhase.COMPLETED
             ShellScreen.LENGTH_ORDER -> nativeLengthOrder.state?.completed != true
             ShellScreen.LENGTH_COMPARE -> nativeLength.state?.completed != true
@@ -424,6 +431,7 @@ class MainActivity : ComponentActivity() {
                             } else Text(
                                 when (screen) {
                                     ShellScreen.HOME -> if (language == "de") "Bastis Lernabenteuer" else "Basti's Learning Adventure"
+                                    ShellScreen.SCHOOL_START_HUB, ShellScreen.SCHOOL_START_JOURNEY -> SchoolStartContent.title.display[if(language=="de")ContentLanguage.GERMAN else ContentLanguage.ENGLISH]
                                     ShellScreen.OPTIONS -> if (language == "de") "Optionen" else "Options"
                                     ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE, ShellScreen.NOUN_NUMBER_SAY -> if(language == "de") "Einzahl und Mehrzahl" else "One and Many"
                                     ShellScreen.LENGTH_ORDER -> if(language=="de") "Nach Länge ordnen" else "Order by Length"
@@ -859,9 +867,11 @@ class MainActivity : ComponentActivity() {
                             onHome = { changeRoute(navigation.home()) },
                             onChooseActivity = { changeRoute(navigation.openVocabulary()) },
                             modifier = Modifier.padding(padding), onPop = ::popCelebration,
-                            images = nativeVocabulary.images)
+                            images = nativeVocabulary.images, artworkBusy = nativeVocabulary.artworkBusy,
+                            onRetryArtwork = nativeVocabulary::retryArtwork)
                         ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE -> NounNumberActivity(padding,language)
                         ShellScreen.NOUN_NUMBER_SAY -> NounSayActivity(padding,language)
+                        ShellScreen.SCHOOL_START_HUB, ShellScreen.SCHOOL_START_JOURNEY -> SchoolStartActivity(padding,language)
                         ShellScreen.VOCABULARY_CHOOSER -> VocabularyActivityChooserScreen(
                             if (language == "de") ContentLanguage.GERMAN else ContentLanguage.ENGLISH,
                             nativeVocabulary.images,
@@ -958,6 +968,27 @@ class MainActivity : ComponentActivity() {
         ShellScreen.MONTHS_SEASONS -> MonthsMode.SEASONS_MATCH
         ShellScreen.MONTHS_SEASONS_WHEEL -> MonthsMode.SEASONS_WHEEL
         else -> MonthsMode.EXPLORE
+    }
+
+    @Composable
+    private fun SchoolStartActivity(padding: PaddingValues, language: String) {
+        val lang=if(language=="de")ContentLanguage.GERMAN else ContentLanguage.ENGLISH
+        if(navigation.screen==ShellScreen.SCHOOL_START_HUB) {
+            SchoolStartHubScreen(lang, onBag={changeRoute(navigation.openSchoolBag()); nativeSchoolStart.instruction(navigation.schoolStart, automatic=true)},
+                onHome={changeRoute(navigation.home())}, modifier=Modifier.padding(padding))
+        } else {
+            val displayed=navigation.schoolStart
+            SchoolStartJourneyScreen(displayed,lang,nativeSchoolStart.images,nativeSchoolStart.artworkBusy,nativeSchoolStart.artworkFailed,nativeSchoolStart.audioFailed,
+                onAction={action ->
+                    val next=navigation.updateSchoolStart(displayed,action)
+                    if(next!=navigation) {
+                        changeRoute(next)
+                        if(action is SchoolStartFlow.Action.Word || action is SchoolStartFlow.Action.Stage || action==SchoolStartFlow.Action.Next)
+                            nativeSchoolStart.instruction(next.schoolStart, automatic=true)
+                    }
+                }, onInstruction={nativeSchoolStart.instruction(displayed)}, onModel={nativeSchoolStart.model(displayed)},
+                onRetry=nativeSchoolStart::retryArtwork, onHub={changeRoute(navigation.openSchoolStart())}, modifier=Modifier.padding(padding))
+        }
     }
 
     @Composable
@@ -1139,6 +1170,7 @@ class MainActivity : ComponentActivity() {
             prefs.getInt("round", 5))
         nativeLetters.setVisible(foreground && route.screen == ShellScreen.LETTERS)
         syncNounNumber(route)
+        syncSchoolStart(route)
         nativeSeasons.setVisible(foreground && route.screen in setOf(ShellScreen.SEASONS, ShellScreen.SEASONS_CHOOSER))
         nativeVocabulary.setVisible(foreground && route.screen in setOf(ShellScreen.VOCABULARY, ShellScreen.VOCABULARY_CHOOSER))
         nativeColourSort.setVisible(foreground && route.screen in setOf(ShellScreen.COLOUR_SORT, ShellScreen.COLOUR_SORT_FROM_CHOOSER))
@@ -1171,6 +1203,18 @@ class MainActivity : ComponentActivity() {
         nativeQuantityMatch.setVisible(foreground && route.screen == ShellScreen.QUANTITY_MATCH)
         nativeCompareQuantity.setVisible(foreground && route.screen == ShellScreen.COMPARE_QUANTITY)
         nativeNumberOrder.setVisible(foreground && route.screen == ShellScreen.NUMBER_ORDER)
+        nativeVerbs.configure(prefs.getString("lang", "en") ?: "en",
+            prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all",
+            prefs.getInt("round", 5))
+        nativeVerbs.setVisible(foreground && route.screen == ShellScreen.VERB_QUIZ)
+        nativeBuildFive.configure(prefs.getString("lang", "en") ?: "en",
+            prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all",
+            prefs.getInt("round", 5))
+        nativeBuildFive.setVisible(foreground && route.screen == ShellScreen.BUILD_FIVE)
+        nativeBuildTen.configure(prefs.getString("lang", "en") ?: "en",
+            prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all",
+            prefs.getInt("round", 5))
+        nativeBuildTen.setVisible(foreground && route.screen == ShellScreen.BUILD_TEN)
         nativeAddition.setVisible(foreground && route.screen == ShellScreen.ADD_TOGETHER)
         nativeAdditionChallenge.configure(prefs.getString("lang", "en") ?: "en",
             prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all",
@@ -1231,6 +1275,7 @@ class MainActivity : ComponentActivity() {
             BackAction.DAYS_HUB -> changeRoute(navigation.openDaysSeasons())
             BackAction.SEASONS_CHOOSER -> changeRoute(navigation.openSeasons())
             BackAction.WILMA_CHOOSER -> { nativeWilma.suspendSpeech(); changeRoute(navigation.openWilmaChooser()) }
+            BackAction.SCHOOL_START_HUB -> changeRoute(navigation.openSchoolStart())
             BackAction.NOUN_NUMBER_LEARN -> changeRoute(navigation.copy(screen=ShellScreen.NOUN_NUMBER_LEARN))
             BackAction.VOCABULARY_CHOOSER -> changeRoute(navigation.openVocabulary())
             BackAction.COLOURS_CHOOSER -> changeRoute(navigation.openColoursChooser())
@@ -1277,8 +1322,16 @@ class MainActivity : ComponentActivity() {
             route.screen == ShellScreen.NOUN_NUMBER_PRACTICE)
     }
 
+    private fun syncSchoolStart(route: ShellNavigation = navigation) {
+        nativeSchoolStart.configure(prefs.getString("lang", "en") ?: "en",
+            prefs.getString("audioMode", if(prefs.getBoolean("sound",true))"all"else"off") ?: "all")
+        nativeSchoolStart.show(foreground && route.screen in setOf(ShellScreen.SCHOOL_START_HUB, ShellScreen.SCHOOL_START_JOURNEY),
+            route.schoolStart.takeIf {route.screen==ShellScreen.SCHOOL_START_JOURNEY})
+    }
+
     private fun configurePositions() {
         syncNounNumber()
+        syncSchoolStart()
         celebrationSound.cancel()
         nativePositions.configure(prefs.getString("lang", "en") ?: "en",
             prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all",
@@ -1505,10 +1558,16 @@ class MainActivity : ComponentActivity() {
 
     private fun cancelAudio() {
         nativeNounNumber.cancel()
+        nativeSchoolStart.cancel()
         speech.stop()
         webView?.evaluateJavascript("suspendAudio()", null)
     }
     override fun onSaveInstanceState(outState: Bundle) {
+        outState.putInt("schoolStartVersion", SchoolStartFlow.VERSION)
+        outState.putString("schoolStartPack", navigation.schoolStart.pack)
+        outState.putString("schoolStartWord", navigation.schoolStart.word.value)
+        outState.putString("schoolStartStage", navigation.schoolStart.stage.key)
+        outState.putBoolean("schoolStartRevealed", navigation.schoolStart.revealed)
         outState.putString("nounSayPhase", navigation.nounSayPhase.key)
         outState.putBoolean("nounSayRevealed", navigation.nounSayRevealed)
         outState.putString("nounNumberWord", navigation.nounNumberWord)
@@ -1529,8 +1588,8 @@ class MainActivity : ComponentActivity() {
         if (navigation.ownsWebSession) outState.putString("legacySession", checkpoint.read())
         super.onSaveInstanceState(outState)
     }
-    override fun onPause() { celebrationSound.cancel(); foreground = false; nativeNounNumber.setVisible(false); nativePositions.setVisible(false); nativeLetters.setVisible(false); nativeSeasons.setVisible(false); nativeWilma.setVisible(false); nativeVocabulary.setVisible(false); nativeMonths.setVisible(false); nativeClock.setVisible(false); nativeSubitising.setVisible(false); nativeQuantityMatch.setVisible(false); nativeCompareQuantity.setVisible(false); nativeNumberOrder.setVisible(false); nativeAddition.setVisible(false); nativeAdditionChallenge.setVisible(false); nativeSubtraction.setVisible(false); nativeMixedAddition.setVisible(false); nativeMakeFive.setVisible(false); nativeFollow.setVisible(false); nativeColours.setVisible(false, false); nativeRainbowOrder.setVisible(false); nativeColourMatch.setVisible(false); nativeFourColourSort.setVisible(false); nativeColourSort.setVisible(false); nativeAnimalGroups.setVisible(false); nativeOceanExplore.setVisible(false); nativeWoodlandExplore.setVisible(false); nativeUndergroundExplore.setVisible(false); nativeFreshwaterExplore.setVisible(false); nativeHabitatMatching.setVisible(false); nativeWashHands.setVisible(false); cancelAudio(); updateWebActivity(); super.onPause() }
-    override fun onResume() { super.onResume(); foreground = true; syncNounNumber(); nativePositions.setVisible(navigation.screen == ShellScreen.PREPOSITIONS); nativeLetters.setVisible(navigation.screen == ShellScreen.LETTERS); nativeSeasons.setVisible(navigation.screen in setOf(ShellScreen.SEASONS, ShellScreen.SEASONS_CHOOSER)); nativeWilma.setVisible(navigation.screen in setOf(ShellScreen.WILMA_CHOOSER, ShellScreen.WILMA)); nativeVocabulary.setVisible(navigation.screen in setOf(ShellScreen.VOCABULARY, ShellScreen.VOCABULARY_CHOOSER)); nativeMonths.setVisible(navigation.screen in monthScreens, monthsMode(navigation.screen)); nativeClock.setVisible(navigation.screen in listOf(ShellScreen.CLOCK, ShellScreen.CLOCK_MAKE), navigation.screen == ShellScreen.CLOCK_MAKE); nativeSubitising.setVisible(navigation.screen == ShellScreen.SUBITISING); nativeQuantityMatch.setVisible(navigation.screen == ShellScreen.QUANTITY_MATCH); nativeCompareQuantity.setVisible(navigation.screen == ShellScreen.COMPARE_QUANTITY); nativeNumberOrder.setVisible(navigation.screen == ShellScreen.NUMBER_ORDER); nativeAddition.setVisible(navigation.screen == ShellScreen.ADD_TOGETHER); nativeAdditionChallenge.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeAdditionChallenge.setVisible(navigation.screen == ShellScreen.ADD_CHALLENGE); nativeSubtraction.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeSubtraction.setVisible(navigation.screen == ShellScreen.SUBTRACTION); nativeMixedAddition.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeMixedAddition.setVisible(navigation.screen == ShellScreen.MIXED_ADDITION); nativeMakeFive.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeMakeFive.setVisible(navigation.screen == ShellScreen.MAKE_FIVE); nativeFollow.setVisible(navigation.screen in setOf(ShellScreen.FOLLOW_LEVELS, ShellScreen.FOLLOW_INSTRUCTIONS, ShellScreen.FOLLOW_TWO), when (navigation.screen) { ShellScreen.FOLLOW_INSTRUCTIONS -> FollowLevel.ONE; ShellScreen.FOLLOW_TWO -> FollowLevel.TWO; else -> null }); nativeColours.setVisible(navigation.screen in setOf(ShellScreen.COLOURS_CHOOSER, ShellScreen.COLOURS_EXPLORE, ShellScreen.COLOURS_FIND, ShellScreen.RAINBOW_EXPLORE), navigation.screen == ShellScreen.COLOURS_FIND); nativeRainbowOrder.setVisible(navigation.screen == ShellScreen.RAINBOW_ORDER); nativeColourMatch.setVisible(navigation.screen == ShellScreen.COLOURS_MATCH); nativeFourColourSort.setVisible(navigation.screen == ShellScreen.FOUR_COLOUR_SORT); nativeColourSort.setVisible(navigation.screen in setOf(ShellScreen.COLOUR_SORT, ShellScreen.COLOUR_SORT_FROM_CHOOSER)); nativeAnimalGroups.setVisible(navigation.screen == ShellScreen.ANIMAL_GROUPS); nativeOceanExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeOceanExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.OCEAN_EXPLORE)); nativeWoodlandExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeWoodlandExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.WOODLAND_EXPLORE)); nativeUndergroundExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeUndergroundExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.UNDERGROUND_EXPLORE)); nativeFreshwaterExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeFreshwaterExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.FRESHWATER_EXPLORE)); nativeHabitatMatching.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeHabitatMatching.setVisible(navigation.screen == ShellScreen.HABITAT_MATCH); nativeWashHands.setVisible(navigation.screen == ShellScreen.WASH_HANDS); updateWebActivity() }
+    override fun onPause() { celebrationSound.cancel(); foreground = false; nativeSchoolStart.show(false,null); nativeNounNumber.setVisible(false); nativePositions.setVisible(false); nativeLetters.setVisible(false); nativeSeasons.setVisible(false); nativeWilma.setVisible(false); nativeVocabulary.setVisible(false); nativeMonths.setVisible(false); nativeClock.setVisible(false); nativeSubitising.setVisible(false); nativeQuantityMatch.setVisible(false); nativeCompareQuantity.setVisible(false); nativeNumberOrder.setVisible(false); nativeAddition.setVisible(false); nativeAdditionChallenge.setVisible(false); nativeSubtraction.setVisible(false); nativeMixedAddition.setVisible(false); nativeMakeFive.setVisible(false); nativeFollow.setVisible(false); nativeColours.setVisible(false, false); nativeRainbowOrder.setVisible(false); nativeColourMatch.setVisible(false); nativeFourColourSort.setVisible(false); nativeColourSort.setVisible(false); nativeAnimalGroups.setVisible(false); nativeOceanExplore.setVisible(false); nativeWoodlandExplore.setVisible(false); nativeUndergroundExplore.setVisible(false); nativeFreshwaterExplore.setVisible(false); nativeHabitatMatching.setVisible(false); nativeWashHands.setVisible(false); cancelAudio(); updateWebActivity(); super.onPause() }
+    override fun onResume() { super.onResume(); foreground = true; syncNounNumber(); syncSchoolStart(); nativePositions.setVisible(navigation.screen == ShellScreen.PREPOSITIONS); nativeLetters.setVisible(navigation.screen == ShellScreen.LETTERS); nativeSeasons.setVisible(navigation.screen in setOf(ShellScreen.SEASONS, ShellScreen.SEASONS_CHOOSER)); nativeWilma.setVisible(navigation.screen in setOf(ShellScreen.WILMA_CHOOSER, ShellScreen.WILMA)); nativeVocabulary.setVisible(navigation.screen in setOf(ShellScreen.VOCABULARY, ShellScreen.VOCABULARY_CHOOSER)); nativeMonths.setVisible(navigation.screen in monthScreens, monthsMode(navigation.screen)); nativeClock.setVisible(navigation.screen in listOf(ShellScreen.CLOCK, ShellScreen.CLOCK_MAKE), navigation.screen == ShellScreen.CLOCK_MAKE); nativeSubitising.setVisible(navigation.screen == ShellScreen.SUBITISING); nativeQuantityMatch.setVisible(navigation.screen == ShellScreen.QUANTITY_MATCH); nativeCompareQuantity.setVisible(navigation.screen == ShellScreen.COMPARE_QUANTITY); nativeNumberOrder.setVisible(navigation.screen == ShellScreen.NUMBER_ORDER); nativeAddition.setVisible(navigation.screen == ShellScreen.ADD_TOGETHER); nativeAdditionChallenge.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeAdditionChallenge.setVisible(navigation.screen == ShellScreen.ADD_CHALLENGE); nativeSubtraction.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeSubtraction.setVisible(navigation.screen == ShellScreen.SUBTRACTION); nativeMixedAddition.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeMixedAddition.setVisible(navigation.screen == ShellScreen.MIXED_ADDITION); nativeMakeFive.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeMakeFive.setVisible(navigation.screen == ShellScreen.MAKE_FIVE); nativeFollow.setVisible(navigation.screen in setOf(ShellScreen.FOLLOW_LEVELS, ShellScreen.FOLLOW_INSTRUCTIONS, ShellScreen.FOLLOW_TWO), when (navigation.screen) { ShellScreen.FOLLOW_INSTRUCTIONS -> FollowLevel.ONE; ShellScreen.FOLLOW_TWO -> FollowLevel.TWO; else -> null }); nativeColours.setVisible(navigation.screen in setOf(ShellScreen.COLOURS_CHOOSER, ShellScreen.COLOURS_EXPLORE, ShellScreen.COLOURS_FIND, ShellScreen.RAINBOW_EXPLORE), navigation.screen == ShellScreen.COLOURS_FIND); nativeRainbowOrder.setVisible(navigation.screen == ShellScreen.RAINBOW_ORDER); nativeColourMatch.setVisible(navigation.screen == ShellScreen.COLOURS_MATCH); nativeFourColourSort.setVisible(navigation.screen == ShellScreen.FOUR_COLOUR_SORT); nativeColourSort.setVisible(navigation.screen in setOf(ShellScreen.COLOUR_SORT, ShellScreen.COLOUR_SORT_FROM_CHOOSER)); nativeAnimalGroups.setVisible(navigation.screen == ShellScreen.ANIMAL_GROUPS); nativeOceanExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeOceanExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.OCEAN_EXPLORE)); nativeWoodlandExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeWoodlandExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.WOODLAND_EXPLORE)); nativeUndergroundExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeUndergroundExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.UNDERGROUND_EXPLORE)); nativeFreshwaterExplore.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all"); nativeFreshwaterExplore.setVisible(navigation.screen in setOf(ShellScreen.HABITATS_CHOOSER, ShellScreen.FRESHWATER_EXPLORE)); nativeHabitatMatching.configure(prefs.getString("lang", "en") ?: "en", prefs.getString("audioMode", if (prefs.getBoolean("sound", true)) "all" else "off") ?: "all", prefs.getInt("round", 5)); nativeHabitatMatching.setVisible(navigation.screen == ShellScreen.HABITAT_MATCH); nativeWashHands.setVisible(navigation.screen == ShellScreen.WASH_HANDS); updateWebActivity() }
     override fun onDestroy() { celebrationSound.close(); disposeWebView(); tts?.shutdown(); tts = null; super.onDestroy() }
 }
 

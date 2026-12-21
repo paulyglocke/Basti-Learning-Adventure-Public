@@ -684,3 +684,14 @@ v1; only Play again starts v2. Journal/checkpoint wire schemas remain unchanged.
 The v1 reader rejects new-word IDs or altered old authored questions. Learn and
 Say it first browse all ten words; sentence listening remains unscored.
 [Content, vocabulary plan and verification](docs/vocabulary-expansion-2026-12-18/README.md).
+
+
+### School-bag journey — 2026-12-20
+
+`SchoolStartContent` references the existing `school.bag/book/pencil/paper` canonical
+records and original art. It authors separate bilingual sentence models and adult-led
+real-object invitations. Paper uses “a sheet of paper” / “ein Blatt Papier”; no new
+count-noun form or assessed bank is introduced. Pack key `school-bag`, browsing
+version 1 and stable listen/say/together stage keys are task-restoration data only.
+Vocabulary/noun-number content revisions, historical questions and progress origins
+are unchanged. [Review](docs/school-start-2026-12-18/README.md).

@@ -1,0 +1,6 @@
+release_missing_credentials PASS (exit 1)
+bundle_missing_credentials PASS (exit 1)
+overflow_rejected PASS (exit 1)
+noninteger_rejected PASS (exit 1)
+maximum_code_configures PASS (exit 0)
+release_graph_guard PASS (exit 0)

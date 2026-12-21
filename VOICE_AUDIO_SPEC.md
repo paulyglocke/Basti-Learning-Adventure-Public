@@ -1010,3 +1010,17 @@ ALL/QUESTIONS/OFF policy. Hiding, phase/word/group changes, navigation, Options,
 background and language changes keep owned cancellation. Restoring is silent;
 no heard-once flags or microphone are introduced.
 [Review](docs/noun-say-2026-12-17/README.md).
+
+
+### School Start — 2026-12-20
+
+School Start reuses lazy DefaultAudioController and AdditionAudio. Fresh explicit
+journey entry and word/stage changes request the current short instruction under
+ALL/QUESTIONS policy; this may speak before artwork decoding finishes. Decoding
+never queues/replays narration. Replay reads the current word, neutral Say prompt
+or real-object invitation. SAY never speaks the hidden sentence model; Reveal only
+changes text. Model Listen is explicit and validates revealed/current state and
+essential artwork. OFF never allocates its engine. Options, hiding, background,
+word/stage/reveal/language changes and disposal cancel pending/active audio.
+Restoration and return are silent. No speech recording or grading is introduced.
+[Review](docs/school-start-2026-12-18/README.md).

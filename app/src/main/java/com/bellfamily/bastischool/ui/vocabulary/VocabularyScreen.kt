@@ -42,7 +42,8 @@ fun VocabularyScreen(selection:VocabularySelection?,state:SessionState?,language
     busy:Boolean,saveFailed:Boolean,audioFailed:Boolean,onSelect:(ContentId)->Unit,onPhase:(VocabularyPhase)->Unit,
     onReplay:()->Unit,onExample:()->Unit,onAction:(SessionAction)->Unit,onOption:(ContentId)->Unit,
     onAgain:()->Unit,onRetry:()->Unit,onHome:()->Unit,modifier:Modifier=Modifier,onPop:(String)->Unit={},
-    images:Map<ContentId,ImageBitmap> = emptyMap(),onChooseActivity:()->Unit={}) {
+    images:Map<ContentId,ImageBitmap> = emptyMap(),onChooseActivity:()->Unit={},
+    artworkBusy:Boolean=false,onRetryArtwork:()->Unit={}) {
     fun t(en:String,de:String)=if(language==ContentLanguage.GERMAN)de else en
     val ready=!busy && !saveFailed && selection!=null
     if(selection != null && selection.phase != VocabularyPhase.EXPLORE && state?.phase == SessionPhase.COMPLETED) {
@@ -59,6 +60,15 @@ fun VocabularyScreen(selection:VocabularySelection?,state:SessionState?,language
     }
     Column(modifier.fillMaxSize().background(BastiPalette.background).verticalScroll(rememberScrollState()).padding(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
         NativeActivityTitle(t("Vocabulary Booster","Wortschatz"))
+        val requiredPictures = if(selection?.phase == VocabularyPhase.EXPLORE) setOf(selection.selected)
+            else selection?.let { VocabularyArtworkReadiness.required(it.phase,state) }.orEmpty()
+        if(requiredPictures.any {it !in images}) {
+            Text(if(artworkBusy)t("Opening pictures…","Bilder werden geöffnet…")
+                else t("Some pictures could not be opened. Please try again.","Einige Bilder konnten nicht geöffnet werden. Versuche es erneut."),
+                Modifier.testTag("vocabulary-artwork-status"))
+            NativeActionButton(t("Try pictures again","Bilder erneut laden"),NativeActionRole.SECONDARY,onRetryArtwork,
+                Modifier.testTag("vocabulary-artwork-retry"),!artworkBusy)
+        }
         if(saveFailed) {
             Text(t("Progress could not be saved or restored. Saved records are kept.","Der Fortschritt konnte nicht gespeichert oder wiederhergestellt werden. Gespeicherte Einträge bleiben erhalten."))
             NativeActionButton(t("Try again", "Erneut versuchen"), NativeActionRole.SECONDARY, onClick=onRetry,enabled=!busy,modifier=Modifier.heightIn(min=56.dp).testTag("vocabulary-load"))
@@ -96,8 +106,9 @@ fun VocabularyScreen(selection:VocabularySelection?,state:SessionState?,language
                     Row(horizontalArrangement=Arrangement.spacedBy(8.dp)) {row.forEach { id ->
                         val item=VocabularyContent.item(id)
                         Column(Modifier.weight(1f),verticalArrangement=Arrangement.spacedBy(4.dp)) {
-                            val canAnswer=canAct && state.current.answer==AnswerState.UNANSWERED
-                            val answer:()->Unit={state.nextAttempt?.let {onAction(SessionAction.Answer(it,id))};Unit}
+                            val canAnswer=canAct && state.current.answer==AnswerState.UNANSWERED &&
+                                VocabularyArtworkReadiness.ready(selection.phase,state,images.keys)
+                            val answer:()->Unit={if(canAnswer)state.nextAttempt?.let {onAction(SessionAction.Answer(it,id))};Unit}
                             if(selection.phase==VocabularyPhase.NAME) NativeTextChoice(
                                 label=item.text.display[language],
                                 onClick=answer,
@@ -109,7 +120,7 @@ fun VocabularyScreen(selection:VocabularySelection?,state:SessionState?,language
                                         } else false
                                     }.testTag("answer-${id.value}"),
                             ) else Button(answer,
-                                enabled=canAct && state.current.answer==AnswerState.UNANSWERED,
+                                enabled=canAnswer,
                                 modifier=Modifier.fillMaxWidth().heightIn(min=72.dp).testTag("answer-${id.value}")) {
                                 if(selection.phase==VocabularyPhase.FIND) Column(horizontalAlignment=Alignment.CenterHorizontally) {
                                     AnimalPicture(item,language,images[id],Modifier.fillMaxWidth(),small=true)

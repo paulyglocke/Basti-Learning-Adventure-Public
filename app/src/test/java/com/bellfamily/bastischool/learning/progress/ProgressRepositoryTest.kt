@@ -25,6 +25,14 @@ class ProgressRepositoryTest {
         assertEquals(1234L, saved.record.recordedAtMillis)
         assertEquals(listOf(saved.record), F.records(F.repository(directory())))
     }
+    @Test fun zeroByteCheckpointPlaceholderIsInitializedAsAnEmptyStore() {
+        val directory = directory().apply { mkdirs() }
+        File(directory, "events.bin").createNewFile()
+        val repo = F.repository(directory)
+        assertTrue(F.records(repo).isEmpty())
+        assertTrue(repo.append(F.event()) is ProgressWriteResult.Saved)
+        assertEquals(1, F.records(F.repository(directory)).size)
+    }
     @Test fun multipleEventsKeepAcceptanceOrderDespiteClockRollbackAndTies() {
         val times = ArrayDeque(listOf(200L, 100L, 100L))
         val repo = F.repository(directory(), ProgressClock { times.removeFirst() })

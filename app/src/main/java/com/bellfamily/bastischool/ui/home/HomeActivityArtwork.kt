@@ -24,6 +24,7 @@ import com.bellfamily.bastischool.ui.common.BundledArtwork
 internal data class HomeActivityArt(val asset:String?=null,val diagram:String?=null)
 internal object HomeActivityArtwork {
     val entries=mapOf(
+        "schoolStart" to HomeActivityArt(asset="school_actions/board/object_bag.png"),
         "nounNumber" to HomeActivityArt(diagram="one-many"),
         "lengthOrder" to HomeActivityArt(diagram="length-order"),
         "lengthComparison" to HomeActivityArt(diagram="length-comparison"),

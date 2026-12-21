@@ -1,0 +1,207 @@
+{
+  "checked": "2026-12-18",
+  "priority_state": "Brandenburg",
+  "planned_school_entry": 2027,
+  "method": "Official state/education/health sources and clearly labelled municipal authorities. Summaries are not exhaustive item lists or a comparison of passing standards. Local procedures and later rules may differ.",
+  "states": [
+    {
+      "code": "BW",
+      "state": "Baden-Württemberg",
+      "authority": "Landesgesundheitsamt Baden-Württemberg",
+      "scope": "state",
+      "url": "https://www.gesundheitsamt-bw.de/informationen-fuer-buergerinnen-und-buerger/kinder-und-jugendgesundheit-/-einschulungsuntersuchung/einschulungsuntersuchung/",
+      "published_focus": "Language, memory, motor development, drawing and early mathematical concepts.",
+      "organisation_note": "Early first stage, with a second-stage medical examination when needed.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "BY",
+      "state": "Bayern",
+      "authority": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit",
+      "scope": "state",
+      "url": "https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/schuleingangsuntersuchung/untersuchung_reformiert.htm",
+      "published_focus": "Understanding and producing language; learning prerequisites such as quantity and size concepts.",
+      "organisation_note": "Earlier reformed rSEU; statewide rollout is described as planned by 2027, not already complete everywhere.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "BE",
+      "state": "Berlin",
+      "authority": "Bezirksamt Reinickendorf, Gesundheitsamt",
+      "scope": "city-state district",
+      "url": "https://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/aemter/gesundheitsamt/artikel.113986.php",
+      "published_focus": "Language, fine/visual/gross motor skills, quantities, concentration and memory.",
+      "organisation_note": "The borough describes a common Berlin examination programme.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "BB",
+      "state": "Brandenburg",
+      "authority": "Brandenburg health ministry, September 2026 parent leaflet",
+      "scope": "state",
+      "url": "https://masgz.brandenburg.de/sixcms/media.php/9/Schuleingangsuntersuchung_2026.pdf",
+      "published_focus": "Language, movement, perception, attention and social-emotional development.",
+      "organisation_note": "Medical/developmental review; separate Kita language-assessment/support process is described by MBJS.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "HB",
+      "state": "Bremen",
+      "authority": "Gesundheitsamt Bremen",
+      "scope": "city-state health authority",
+      "url": "https://www.gesundheitsamt.bremen.de/gesundheitsvorsorge-und-unterstuetzung/fuer-kinder-und-familien/kinder-und-jugendgesundheit/schulaerztliche-untersuchung/haeufig-gestellte-fragen-zur-schuleingangsuntersuchung-faq-31210",
+      "published_focus": "Health and developmental support needs, including hearing and vision.",
+      "organisation_note": "The official FAQ explicitly explains that a child cannot fail the examination.",
+      "checked": "2026-12-18",
+      "access_note": "Official indexed extract read; full-page web opener failed. General Bremen health-service information was also located on gesundheitsamt.bremen.de."
+    },
+    {
+      "code": "HH",
+      "state": "Hamburg",
+      "authority": "Hamburg-Nord, Fachamt Gesundheit",
+      "scope": "city-state district",
+      "url": "https://www.hamburg.de/politik-und-verwaltung/bezirke/hamburg-nord/schuleingangsuntersuchungen-71918",
+      "published_focus": "Physical, motor, language and general development.",
+      "organisation_note": "A separate school/Kita discussion for four-and-a-half-year-olds considers development and language.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "HE",
+      "state": "Hessen",
+      "authority": "Kreis Offenbach, Kinder- und Jugendgesundheit",
+      "scope": "municipal health authority",
+      "url": "https://www.kreis-offenbach.de/Themen/Gesundheit-Verbraucherschutz-Tierwohl/Gesundheit/Kinder-und-Jugendgesundheit/Schuleingangsuntersuchung/",
+      "published_focus": "Standardised developmental assessment of prerequisites for learning, alongside medical checks.",
+      "organisation_note": "The county describes support recommendations, rather than a final verdict on school capability.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "MV",
+      "state": "Mecklenburg-Vorpommern",
+      "authority": "Bildung MV, Mein Kind kommt in die Schule",
+      "scope": "state education portal",
+      "url": "https://www.bildung-mv.de/kindertagesfoerderung/uebergang-in-die-schule/mein-kind-kommt-in-die-schule/index.html",
+      "published_focus": "Language, motor and cognitive development, alongside health checks.",
+      "organisation_note": "Information from Kita development documentation can support the transition to school.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "NI",
+      "state": "Niedersachsen",
+      "authority": "Niedersächsisches Landesgesundheitsamt",
+      "scope": "state",
+      "url": "https://www.nlga.niedersachsen.de/seu/schuleingangsuntersuchungen-200115.html",
+      "published_focus": "Language, movement, cognition, numbers/quantities and behaviour.",
+      "organisation_note": "State guidance describes two examination parts; local health authorities organise delivery.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "NW",
+      "state": "Nordrhein-Westfalen",
+      "authority": "Kreis Coesfeld, Kinder- und Jugendgesundheitsdienst",
+      "scope": "municipal health authority",
+      "url": "https://www.kreis-coesfeld.de/themen-projekte/gesundheit/kjgd/unsere-aufgaben/schuleingangsuntersuchungen-seu",
+      "published_focus": "Attention, quantities, fine/visual motor skills, perception, language, gross motor and social-emotional development.",
+      "organisation_note": "The local service names SOPESS as its developmental screening procedure.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "RP",
+      "state": "Rheinland-Pfalz",
+      "authority": "Öffentlicher Gesundheitsdienst Rheinland-Pfalz",
+      "scope": "state",
+      "url": "https://weilduwichtigbist.rlp.de/gesundheitsthemen/schuleingangsuntersuchung",
+      "published_focus": "Pronunciation, vocabulary, understanding language, movement and coordination.",
+      "organisation_note": "Public guidance emphasises support recommendations rather than marks.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "SL",
+      "state": "Saarland",
+      "authority": "Saarpfalz-Kreis, Schuleingangsuntersuchungen",
+      "scope": "municipal health authority",
+      "url": "https://www.saarpfalz-kreis.de/buergerservice-views/leistungen/SAL:entry:269146-VLR/einschulung-schuleingangsuntersuchungen/",
+      "published_focus": "Language, motor and cognitive skills through standardised developmental assessment.",
+      "organisation_note": "This county describes variable invitation timing; do not generalise it to every district.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "SN",
+      "state": "Sachsen",
+      "authority": "Freistaat Sachsen, Kinder- und Jugendärztlicher Dienst",
+      "scope": "state",
+      "url": "https://www.gesunde.sachsen.de/kinder-und-jugendaerztlicher-dienst-3989.html",
+      "published_focus": "Language, learning-related perception, concentration, fine/gross motor skills and psychosocial factors.",
+      "organisation_note": "Called Schulaufnahmeuntersuchung; mandatory assessment before school entry.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "ST",
+      "state": "Sachsen-Anhalt",
+      "authority": "Landkreis Wittenberg, Kinder- und Jugendgesundheit",
+      "scope": "municipal health authority",
+      "url": "https://www.landkreis-wittenberg.de/schuleingangsuntersuchung/",
+      "published_focus": "Motor skills, language, perception, cognition, understanding and behaviour.",
+      "organisation_note": "A standardised developmental review accompanies the physical examination.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "SH",
+      "state": "Schleswig-Holstein",
+      "authority": "Land Schleswig-Holstein, school-entry examination guidance",
+      "scope": "state",
+      "url": "https://www.schleswig-holstein.de/DE/fachinhalte/S/schuleingangsuntersuchungen/Ablauf",
+      "published_focus": "Language/grammar, drawing and hand-eye skills, coordination, memory, persistence and social-emotional development.",
+      "organisation_note": "Guidance explicitly includes observation and parent discussion, not only individual tasks.",
+      "checked": "2026-12-18"
+    },
+    {
+      "code": "TH",
+      "state": "Thüringen",
+      "authority": "eGesundheitsamt Thüringen",
+      "scope": "state",
+      "url": "https://e-gesundheitsamt.thueringen.de/themen/eltern-kinder/schuleingangsuntersuchung",
+      "published_focus": "Language, body movement, overall development and social behaviour.",
+      "organisation_note": "A 2026 state parent guide also describes playful family support across several developmental areas.",
+      "checked": "2026-12-18"
+    }
+  ],
+  "additional_sources": [
+    {
+      "id": "BB_enrolment_2027",
+      "authority": "MBJS Brandenburg",
+      "url": "https://mbjs.brandenburg.de/bildung/weitere-themen/anmeldung-an-schulen.html",
+      "note": "Published registration deadline 26 February 2027; first teaching day 16 August 2027."
+    },
+    {
+      "id": "BB_before_school",
+      "authority": "MBJS Brandenburg",
+      "url": "https://mbjs.brandenburg.de/bildung/allgemeinbildende-schulen/grundschule/vor-der-einschulung.html",
+      "note": "Local school-entry medical appointments should be completed by end of April; separate Kita language process and exemptions."
+    },
+    {
+      "id": "BB_language_support",
+      "authority": "MBJS Fachportal Brandenburg",
+      "url": "https://mbjs-fachportal.brandenburg.de/kindertagesbetreuung/bundes-und-landesprogramme-zur-kita-qualitaet/kompensatorische-sprachfoerderung-ksje.html",
+      "note": "Observation, conditional language screening, then support; SSV or KISTE until 31 July 2027 where indicated."
+    },
+    {
+      "id": "HH_four_and_half",
+      "authority": "Hamburg education authority",
+      "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/schulen/vorstellung-der-viereinhalbjaehrigen-590134",
+      "note": "Earlier school/Kita developmental discussion is distinct from medical school-entry examination."
+    },
+    {
+      "id": "TH_parent_guide_2026",
+      "authority": "Thüringer Ministerium für Soziales, Gesundheit, Arbeit und Familie",
+      "url": "https://soziales.thueringen.de/fileadmin/user_upload/Publikationen/Startklar_Schule_bf.pdf",
+      "note": "Parent resource for playful everyday support; not an app scoring scheme."
+    },
+    {
+      "id": "BE_parent_guidance",
+      "authority": "Berliner Familienportal",
+      "url": "https://familienportal.berlin.de/artikel/einschulungsuntersuchung-startklar-fuer-die-schule",
+      "note": "Development and support assessment; no prior subject knowledge needed and no special examination rehearsal recommended."
+    }
+  ]
+}

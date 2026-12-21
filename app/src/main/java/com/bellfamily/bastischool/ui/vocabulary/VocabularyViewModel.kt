@@ -20,7 +20,8 @@ import java.util.concurrent.Executors
 /** Activity-specific owner. Pure reducers do not load assets, write files or speak. */
 class VocabularyViewModel @JvmOverloads constructor(
     application: Application,
-    engineFactory: () -> SpeechEngine = { AndroidSystemSpeechEngine(application) }
+    engineFactory: () -> SpeechEngine = { AndroidSystemSpeechEngine(application) },
+    artworkOpen: (String) -> java.io.InputStream = { application.assets.open(it) }
 ) : AndroidViewModel(application) {
     var selection by mutableStateOf<VocabularySelection?>(null);private set
     var quiz by mutableStateOf<SessionState?>(null);private set
@@ -28,7 +29,8 @@ class VocabularyViewModel @JvmOverloads constructor(
     var saveFailed by mutableStateOf(false);private set
     var audioFailed by mutableStateOf(false);private set
     var images by mutableStateOf<Map<ContentId, ImageBitmap>>(emptyMap());private set
-    private val artworkLoader = VocabularyArtworkLoader { application.assets.open(it) }
+    var artworkBusy by mutableStateOf(false);private set
+    private val artworkLoader = VocabularyArtworkLoader(artworkOpen)
     private var artworkRequested = false
     private fun storage(name:String)=AtomicProgressStorage(File(getApplication<Application>().noBackupFilesDir,name),AndroidAtomicCommit)
     private val progress=AndroidProgressRepository.create(application)
@@ -64,15 +66,21 @@ class VocabularyViewModel @JvmOverloads constructor(
         if(visible==value)return
         visible=value;epoch++;audio.visible(value)
         if(value && !closed && !artworkRequested) {
-            artworkRequested = true
-            worker.execute {
-                val loaded = artworkLoader.load()
-                main.post { if(!closed) images = loaded }
-            }
+            retryArtwork()
         }
         if(value && selection==null && !busy)retry()
+        if(value)syncLanguage()
+    }
+    fun retryArtwork() {
+        if(closed || artworkBusy) return
+        artworkRequested = true; artworkBusy = true
+        worker.execute {
+            val loaded = artworkLoader.load(retryFailures = true)
+            main.post { if(!closed) { images = loaded; artworkBusy = false } }
+        }
     }
     private fun syncLanguage() {
+        if(!visible || closed)return
         val phase=selection?.phase ?: return
         val differs=quiz?.language?.let {it!=language}==true
         if(!busy && !saveFailed && differs) {
@@ -125,6 +133,7 @@ class VocabularyViewModel @JvmOverloads constructor(
     fun example() {if(ready() && selection?.phase==VocabularyPhase.EXPLORE){boundary();audio.example(selection!!.selected,language)}}
     fun action(action:SessionAction) {
         if(!ready())return
+        if(action is SessionAction.Answer && !VocabularyArtworkReadiness.ready(selection!!.phase,quiz,images.keys))return
         val host=host(selection!!.category,selection!!.phase) ?: return
         boundary();work {host.dispatch(action)}
     }

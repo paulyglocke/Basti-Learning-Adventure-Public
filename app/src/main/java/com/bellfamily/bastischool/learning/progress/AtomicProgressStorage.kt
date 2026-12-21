@@ -19,7 +19,10 @@ class AtomicProgressStorage(private val directory: File, private val commit: Ato
                 block(object : ProgressTransaction {
                     private val target = File(directory, "events.bin")
                     override fun read(): ByteArray? {
-                        if (!target.exists()) return null
+                        // A zero-byte checkpoint has no recoverable records. Some older
+                        // installs left this placeholder behind before the first atomic
+                        // replacement, so let the host initialize it like a new store.
+                        if (!target.exists() || target.length() == 0L) return null
                         FileInputStream(target).use { input ->
                             val result = ByteArrayOutputStream()
                             val buffer = ByteArray(8192)

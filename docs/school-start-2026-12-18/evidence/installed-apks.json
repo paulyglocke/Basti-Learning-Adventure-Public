@@ -1,0 +1,16 @@
+[
+  {
+    "package": "com.bellfamily.bastischool",
+    "local": "app/build/outputs/apk/debug/app-debug.apk",
+    "installed": "/data/app/~~DwDzKvdJMYFqqLk7atCggw==/com.bellfamily.bastischool-ogNc3hJjR2TAm1TYslrPBQ==/base.apk",
+    "sha256": "9f9aa23273b36007f7aac67997b1f32af0efc640814388b4ac4d73e468789338",
+    "device_sha256": "9f9aa23273b36007f7aac67997b1f32af0efc640814388b4ac4d73e468789338"
+  },
+  {
+    "package": "com.bellfamily.bastischool.test",
+    "local": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+    "installed": "/data/app/~~IQ3f-2vdOHy1ITXYy0a2Sg==/com.bellfamily.bastischool.test-C5VHYctD6MG1Ot92E4H9Kg==/base.apk",
+    "sha256": "0b5056dbe4523a5772916ca1792fefa3cbfb4806f7113a9309c0de9d8a5ebea3",
+    "device_sha256": "0b5056dbe4523a5772916ca1792fefa3cbfb4806f7113a9309c0de9d8a5ebea3"
+  }
+]

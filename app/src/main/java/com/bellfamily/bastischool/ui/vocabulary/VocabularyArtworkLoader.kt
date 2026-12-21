@@ -11,10 +11,11 @@ import java.io.InputStream
 internal class VocabularyArtworkLoader(private val open: (String) -> InputStream) {
     private var cached: Map<ContentId, ImageBitmap>? = null
 
-    fun load(): Map<ContentId, ImageBitmap> {
-        cached?.let { return it }
+    fun load(retryFailures: Boolean = false): Map<ContentId, ImageBitmap> {
+        val previous = cached
+        if(previous != null && (!retryFailures || previous.size == VocabularyArtwork.paths.size)) return previous
         val images = VocabularyArtwork.paths.mapNotNull { (id, path) ->
-            val image = try {
+            val image = previous?.get(id) ?: try {
                 val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
                 open(path).use { BitmapFactory.decodeStream(it, null, bounds) }
                 require(bounds.outWidth > 0 && bounds.outHeight > 0)

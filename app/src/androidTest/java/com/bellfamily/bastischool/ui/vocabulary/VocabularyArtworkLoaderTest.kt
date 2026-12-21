@@ -7,6 +7,22 @@ import java.io.ByteArrayInputStream
 import java.io.IOException
 
 class VocabularyArtworkLoaderTest {
+    @Test fun explicitRetryReopensFailuresAndKeepsSuccessfulBitmaps() {
+        val assets=InstrumentationRegistry.getInstrumentation().targetContext.assets
+        val failed=VocabularyArtwork.paths.keys.take(2).toSet();var recover=false
+        val reads=mutableMapOf<String,Int>()
+        val loader=VocabularyArtworkLoader { path ->
+            reads[path]=(reads[path]?:0)+1
+            if(!recover && path==VocabularyArtwork.paths.getValue(failed.first()))throw IOException("Missing")
+            if(!recover && path==VocabularyArtwork.paths.getValue(failed.last()))ByteArrayInputStream(byteArrayOf(1,2,3)) else assets.open(path)
+        }
+        val before=loader.load();assertTrue(failed.none {it in before})
+        assertSame(before,loader.load());val oldReads=reads.toMap()
+        recover=true;val after=loader.load(retryFailures=true)
+        assertEquals(VocabularyArtwork.paths.keys,after.keys)
+        before.forEach {(id,bitmap)->assertSame(bitmap,after[id]);assertEquals(oldReads[VocabularyArtwork.paths[id]],reads[VocabularyArtwork.paths[id]])}
+        failed.forEach {assertEquals(oldReads.getValue(VocabularyArtwork.paths.getValue(it))+2,reads[VocabularyArtwork.paths[it]])}
+    }
     @Test fun allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache() {
         val assets = InstrumentationRegistry.getInstrumentation().targetContext.assets
         var reads = 0

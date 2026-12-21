@@ -1,0 +1,1 @@
+com.bellfamily.bastischool.HomeRouteTest,com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest,com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest

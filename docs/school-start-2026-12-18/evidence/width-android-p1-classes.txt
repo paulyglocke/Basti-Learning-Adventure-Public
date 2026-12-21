@@ -1,0 +1,1 @@
+com.bellfamily.bastischool.SchoolStartOwnerTest,com.bellfamily.bastischool.SchoolStartLayoutTest,com.bellfamily.bastischool.SchoolStartRouteTest

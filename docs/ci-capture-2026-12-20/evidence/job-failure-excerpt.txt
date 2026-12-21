@@ -1,0 +1,7 @@
+2026-12-19T13:32:05.5282929Z com.bellfamily.bastischool.NativeReviewCaptureTest > repeatedTransitionsCaptureTheCurrentPixels[emulator-5554 - 15] [31mFAILED [0m
+2026-12-19T13:32:05.5363687Z 	java.lang.AssertionError: Saved display pixels must belong to capture-transition-0 expected:<-65536> but was:<-328966>
+2026-12-19T13:37:44.4054852Z Tests on emulator-5554 - 15 failed: There was 1 failure(s).
+2026-12-19T13:37:44.5055705Z Finished 121 tests on emulator-5554 - 15
+2026-12-19T13:37:45.6037085Z > Task :app:connectedDebugAndroidTest FAILED
+2026-12-19T13:37:45.7041005Z BUILD FAILED in 18m 15s
+2026-12-19T13:37:53.9958025Z Artifact download URL: https://github.com/paulyglocke/Basti-Learning-Adventure-Public/actions/runs/50492055960/artifacts/17312326468

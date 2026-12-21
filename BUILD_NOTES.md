@@ -1,3 +1,11 @@
+# School Start P0 + P1 — 2026-12-20
+
+Implemented from published `3f6f151`: Vocabulary essential-artwork assessment guard/real retry and one native bilingual school-bag journey. [Scope, gallery and complete local evidence](docs/school-start-2026-12-18/README.md). Full JVM 779/779, Android 54 distinct cases, debug app/test builds and lint pass (0 errors, 7 warnings, 2 information). Four canonical images and 14 device-hash-verified screenshots reviewed. All 89 original emulator files/settings restored; emulator closed. No assets/content/progress migration or commit/push.
+
+Owner requested investigation of hosted manual run 226. The test-only capture helper now waits for exact full-display/window pixel agreement, with the original exact assertion preserved; a nonfocusable-cover regression reproduces the stale-frame failure. Two previously blocked route tests exposed zero-byte journals in the original emulator backup and missing route visibility updates; both issues now have fixes. Final checks: 779 JVM cases plus the zero-byte regression (780 total), final app/test builds and lint; full 150-case Android selection passed with zero failures. Installed APK identities match and the original 89 emulator files/settings were restored. [Capture evidence and final local report](docs/ci-capture-2026-12-20/README.md). Hosted verification on the new commit remains pending.
+
+---
+
 # Everyday vocabulary expansion — build and QA 2026-12-18
 
 Validated checkpoint based on published `f33a7696` (base hosted run 224 passed).

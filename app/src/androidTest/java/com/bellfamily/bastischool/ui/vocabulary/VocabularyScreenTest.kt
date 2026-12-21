@@ -28,6 +28,7 @@ class VocabularyScreenTest {
         val plan=(VocabularyContent.generate(sessionPhase,SessionId("ui-vocabulary"),round,42) as GenerationResult.Generated).plan
         current=mutableStateOf(SessionReducer.start(plan,lang,VocabularyContent.repository).state)
         selected=mutableStateOf(VocabularySelection(phase=phase))
+        val images=if(phase==VocabularyPhase.EXPLORE) emptyMap() else VocabularyArtworkLoader {androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().targetContext.assets.open(it)}.load()
         compose.setContent {
             val density=LocalDensity.current
             CompositionLocalProvider(LocalDensity provides Density(density.density,if(large)1.5f else 1f)) {
@@ -35,7 +36,7 @@ class VocabularyScreenTest {
                     VocabularyScreen(selected.value,current.value,lang,false,false,false,
                         onSelect={selected.value=selected.value.copy(selected=it)},onPhase={selected.value=selected.value.copy(phase=it)},
                         onReplay={listens++},onExample={listens++},onAction={current.value=SessionReducer.reduce(current.value,it).state},
-                        onOption={listens++},onAgain={again++},onRetry={},onHome={home++},modifier=Modifier.width(if(large)320.dp else 700.dp))
+                        onOption={listens++},onAgain={again++},onRetry={},onHome={home++},modifier=Modifier.width(if(large)320.dp else 700.dp),images=images)
                 }
             }
         }
@@ -80,7 +81,7 @@ class VocabularyScreenTest {
     @Test fun germanPictureToWordTenLargeFontCompletionIsReachable() {
         show(ContentLanguage.GERMAN,VocabularyPhase.NAME,RoundLength.TEN,true)
         val target = VocabularyContent.item(current.value.task.question.correct)
-        compose.onNodeWithTag("vocabulary-art-unavailable-${target.id.value}").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithTag("vocabulary-art-${target.id.value}").performScrollTo().assertIsDisplayed()
         compose.onNodeWithContentDescription(target.text.display.de).assertExists()
         repeat(10) {
             val id=current.value.task.question.correct

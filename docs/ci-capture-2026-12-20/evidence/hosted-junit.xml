@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest" tests="121" failures="1" errors="0" skipped="0" time="876.188" timestamp="2026-12-19T13:37:44" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 15" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=false]" classname="com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest" time="19.277" />
+  <testcase name="everydayExploreBothQuizzesAndExistingFoodRoundSurviveLanguageAndRecreation[de=true]" classname="com.bellfamily.bastischool.ui.vocabulary.EverydayVocabularyRouteTest" time="14.399" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-phone]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="19.038" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-short]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="23.045" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletportrait]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="18.108" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=false-tabletlandscape]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="19.925" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-phone]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="19.476" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-short]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="22.714" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletportrait]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="18.231" />
+  <testcase name="pictureComesBeforeTheOptionalWordsAndEverythingRemainsReachable[de=true-tabletlandscape]" classname="com.bellfamily.bastischool.NounSayLayoutTest" time="20.173" />
+  <testcase name="phaseAndRevealedWordsSurviveOptionsLanguageAndFrameworkRecreationWithoutAttempts[de=false]" classname="com.bellfamily.bastischool.NounSayRouteTest" time="6.588" />
+  <testcase name="phaseAndRevealedWordsSurviveOptionsLanguageAndFrameworkRecreationWithoutAttempts[de=true]" classname="com.bellfamily.bastischool.NounSayRouteTest" time="5.623" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-phone]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="7.106" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-short]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="8.03" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-tabletPortrait]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="5.743" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=false-tabletLandscape]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="6.401" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-phone]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="6.954" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-short]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="7.466" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-tabletPortrait]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="5.314" />
+  <testcase name="everydayModelsAndPracticeStayReadableAndDoNotAssessListening[de=true-tabletLandscape]" classname="com.bellfamily.bastischool.NounNumberLayoutTest" time="7.106" />
+  <testcase name="everydayLearningAndSavedPracticeSurviveOptionsLanguageWrongAnswersAndCompletion[round=5]" classname="com.bellfamily.bastischool.NounNumberRouteTest" time="7.684" />
+  <testcase name="everydayLearningAndSavedPracticeSurviveOptionsLanguageWrongAnswersAndCompletion[round=10]" classname="com.bellfamily.bastischool.NounNumberRouteTest" time="9.811" />
+  <testcase name="exploreIsUnscoredOffIsLazyAndRestorationIsSilentInBothLanguages" classname="com.bellfamily.bastischool.NounNumberOwnerTest" time="1.259" />
+  <testcase name="everydaySentencesAndPluralModelsUseCurrentLanguageAndRespectSoundOffWithoutAssessment" classname="com.bellfamily.bastischool.NounNumberOwnerTest" time="0.052" />
+  <testcase name="sayFirstNeverSpeaksAHiddenModelOrWritesRecognitionEvidence" classname="com.bellfamily.bastischool.NounNumberOwnerTest" time="0.128" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=FIVE)-de=false-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="1.993" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=FIVE)-de=false-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.919" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=FIVE)-de=true-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.364" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=FIVE)-de=true-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.725" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=TEN)-de=false-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.032" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=TEN)-de=false-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="3.264" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=TEN)-de=true-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.073" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=MORE, range=TEN)-de=true-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.872" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=FIVE)-de=false-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.633" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=FIVE)-de=false-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.809" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=FIVE)-de=true-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.216" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=FIVE)-de=true-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.319" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=TEN)-de=false-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.032" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=TEN)-de=false-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.556" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=TEN)-de=true-short=false]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.442" />
+  <testcase name="exampleKeepsReferenceWorkUndoAndCheckIndependentAtLargeText[ChangeConfig(mode=LESS, range=TEN)-de=true-short=true]" classname="com.bellfamily.bastischool.QuantityGuidanceLayoutTest" time="2.813" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-phone]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="3.865" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-large]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="4.107" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-short]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="4.968" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=false-tablet]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="5.524" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-phone]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="4.139" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-large]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="3.853" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-short]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="4.488" />
+  <testcase name="optionsKeepReadableCopySingleSelectionAndExactCallbacksAtLargeText[de=true-tablet]" classname="com.bellfamily.bastischool.OptionsLayoutTest" time="4.646" />
+  <testcase name="optionsPersistAcrossRecreationAndRelaunchAndReturnToPartialRound" classname="com.bellfamily.bastischool.OptionsRecoveryTest" time="6.85" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=false]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.258" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=false-short=true]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="3.213" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=false]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.238" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[tray-de=true-short=true]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.501" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=false]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.304" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=false-short=true]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.351" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=false]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.0" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[five-de=true-short=true]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.797" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=false]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.179" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=false-short=true]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.725" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=false]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="1.871" />
+  <testcase name="optionalExamplePreservesWorkAndAllControlsStayReachableAtLargeText[ten-de=true-short=true]" classname="com.bellfamily.bastischool.MathsGuidanceLayoutTest" time="2.893" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-phone-font=1]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="11.346" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-phone-font=2]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="12.201" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-short-font=2]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="9.953" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-tabletPortrait-font=2]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="13.127" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=false-tabletLandscape-font=1]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="10.02" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-phone-font=1]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="9.846" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-phone-font=2]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="9.534" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-short-font=2]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="10.299" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-tabletPortrait-font=2]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="10.887" />
+  <testcase name="allCardsKeepReadableCopyArtworkAndExactSingleActivation[de=true-tabletLandscape-font=1]" classname="com.bellfamily.bastischool.HomeActivityCardLayoutTest" time="10.077" />
+  <testcase name="allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=false-font=1]" classname="com.bellfamily.bastischool.HomeMathsBrowseTest" time="4.947" />
+  <testcase name="allTwentyChoicesStayReachableUnderReadableBilingualSections[phone-de=true-font=2]" classname="com.bellfamily.bastischool.HomeMathsBrowseTest" time="5.107" />
+  <testcase name="allTwentyChoicesStayReachableUnderReadableBilingualSections[short-de=true-font=1.5]" classname="com.bellfamily.bastischool.HomeMathsBrowseTest" time="6.073" />
+  <testcase name="allTwentyChoicesStayReachableUnderReadableBilingualSections[tablet-de=true-font=2]" classname="com.bellfamily.bastischool.HomeMathsBrowseTest" time="6.787" />
+  <testcase name="groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[en]" classname="com.bellfamily.bastischool.HomeMathsNavigationTest" time="4.449" />
+  <testcase name="groupedEntryKeepsPartialRoundLanguageOptionsAndBrowsePosition[de]" classname="com.bellfamily.bastischool.HomeMathsNavigationTest" time="4.076" />
+  <testcase name="captureWaitsForDrawAfterSemanticsAlreadyChanged" classname="com.bellfamily.bastischool.NativeReviewCaptureTest" time="1.875" />
+  <testcase name="captureWaitsForTransientWindowFocusHandoff" classname="com.bellfamily.bastischool.NativeReviewCaptureTest" time="2.3" />
+  <testcase name="repeatedTransitionsCaptureTheCurrentPixels" classname="com.bellfamily.bastischool.NativeReviewCaptureTest" time="1.649">
+    <failure>java.lang.AssertionError: Saved display pixels must belong to capture-transition-0 expected:&lt;-65536&gt; but was:&lt;-328966&gt;
+at org.junit.Assert.fail(Assert.java:89)
+at org.junit.Assert.failNotEquals(Assert.java:835)
+at org.junit.Assert.assertEquals(Assert.java:120)
+at com.bellfamily.bastischool.NativeReviewCaptureTest.assertCapturedCenter(NativeReviewCaptureTest.kt:100)
+at com.bellfamily.bastischool.NativeReviewCaptureTest.repeatedTransitionsCaptureTheCurrentPixels(NativeReviewCaptureTest.kt:93)
+</failure>
+  </testcase>
+  <testcase name="supplementaryFailureCannotReplaceOriginalFailure" classname="com.bellfamily.bastischool.NativeArtworkDiagnosticsTest" time="0.62" />
+  <testcase name="missingArtworkRecordsExpectedStateBeforeTeardownAndKeepsTimeout" classname="com.bellfamily.bastischool.NativeArtworkDiagnosticsTest" time="0.959" />
+  <testcase name="cancellationWhileDecodingRejectsTheLatePicture" classname="com.bellfamily.bastischool.ArtworkPublicationTest" time="0.043" />
+  <testcase name="workerCompletionPublishesOnMainEvenForUnconfinedCaller" classname="com.bellfamily.bastischool.ArtworkPublicationTest" time="0.005" />
+  <testcase name="orderUndoRemoveRetryRestoreFiveAndTenAndKeepComparisonJournal" classname="com.bellfamily.bastischool.ui.length.LengthOrderingRouteTest" time="26.059" />
+  <testcase name="offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork" classname="com.bellfamily.bastischool.ui.length.LengthOrderingOwnerTest" time="0.54" />
+  <testcase name="alignRestoreUndoRetryAndCompleteFiveAndTenWithSharedProgress" classname="com.bellfamily.bastischool.ui.length.LengthComparisonRouteTest" time="29.512" />
+  <testcase name="offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork" classname="com.bellfamily.bastischool.ui.length.LengthComparisonOwnerTest" time="0.481" />
+  <testcase name="bothRangesMoveUndoRestoreRetryAndCompleteWithSharedProgress" classname="com.bellfamily.bastischool.ui.conservation.ConservationRouteTest" time="18.87" />
+  <testcase name="offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently" classname="com.bellfamily.bastischool.ui.conservation.ConservationOwnerTest" time="0.507" />
+  <testcase name="allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds" classname="com.bellfamily.bastischool.ui.numberstories.NumberStoriesRouteTest" time="44.104" />
+  <testcase name="offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently" classname="com.bellfamily.bastischool.ui.numberstories.NumberStoriesOwnerTest" time="0.572" />
+  <testcase name="allFourChoicesRestoreEditsUndoWrongAndSolvedWorkAndCompleteFiveAndTenRounds" classname="com.bellfamily.bastischool.ui.quantitychange.QuantityChangeRouteTest" time="36.946" />
+  <testcase name="offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently" classname="com.bellfamily.bastischool.ui.quantitychange.QuantityChangeOwnerTest" time="0.173" />
+  <testcase name="allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds" classname="com.bellfamily.bastischool.ui.patterns.PatternRouteTest" time="35.601" />
+  <testcase name="offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently" classname="com.bellfamily.bastischool.ui.patterns.PatternOwnerTest" time="0.282" />
+  <testcase name="allSixBoardsRestoreTurnsTranslateUseSupportAndCompleteWithSharedBalloons" classname="com.bellfamily.bastischool.ui.memory.MemoryPairsRouteTest" time="28.307" />
+  <testcase name="offIsLazyFreshOwnerRestoresSilentlyAndSwitchingWhileLoadingCannotPublishAnotherBoard" classname="com.bellfamily.bastischool.ui.memory.MemoryPairsOwnerTest" time="0.534" />
+  <testcase name="homeSurvivesLaunchRecreationAndBackgroundReturn" classname="com.bellfamily.bastischool.MainActivityStartupTest" time="1.944" />
+  <testcase name="matchingOptionsRecreationReturnsToBothOriginalBrowsePages" classname="com.bellfamily.bastischool.SweepRepairsRouteTest" time="2.528" />
+  <testcase name="thumbnailAndStepPicturesDecodeAtBoundedSizeAndMissingArtIsSafe" classname="com.bellfamily.bastischool.SweepRepairsRouteTest" time="0.057" />
+  <testcase name="activityThumbnailsAreVisibleThroughRealBrowsePages" classname="com.bellfamily.bastischool.SweepRepairsRouteTest" time="2.538" />
+  <testcase name="quizLessonSettingsRecreationAndCompletionPreserveExactQuestionAndChoices" classname="com.bellfamily.bastischool.ui.verbs.VerbsRouteTest" time="5.796" />
+  <testcase name="bothLevelsKeepFixedEggsRestoreAddedEggsAndCompleteWithSharedRewards" classname="com.bellfamily.bastischool.ui.bonds.NumberBondsRouteTest" time="17.831" />
+  <testcase name="listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[ENGLISH-1]" classname="com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest" time="4.661" />
+  <testcase name="listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-1]" classname="com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest" time="5.339" />
+  <testcase name="listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-0]" classname="com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest" time="5.868" />
+  <testcase name="listenKeyboardBuildCheckUndoHintAndCompletionRemainReachable[GERMAN-8]" classname="com.bellfamily.bastischool.ui.washhands.WashHandsScreenTest" time="5.988" />
+  <testcase name="editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[en]" classname="com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest" time="12.974" />
+  <testcase name="editsWrongWorkCompletionAndNewRoundSurviveLifecycleAndRepeatedDisposal[de]" classname="com.bellfamily.bastischool.ui.washhands.WashHandsLifecycleTest" time="12.993" />
+  <testcase name="allImagesDecodeOnceAtBoundedSizeAndReuseTheSameCache" classname="com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest" time="0.454" />
+  <testcase name="missingAndCorruptImagesAreIsolatedAndCachedWithoutReplacingThemWithOtherAnimals" classname="com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest" time="0.205" />
+  <testcase name="foodExploreFindNameLanguageAndCategorySwitchPreserveSavedPractice" classname="com.bellfamily.bastischool.ui.vocabulary.FoodVocabularyRouteTest" time="7.46" />
+  <testcase name="artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[ENGLISH-1]" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest" time="4.419" />
+  <testcase name="artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-1]" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest" time="4.811" />
+  <testcase name="artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-0]" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest" time="6.005" />
+  <testcase name="artworkDescriptionsChoicesActionsAndFailureStayUsableAtLargeFont[GERMAN-8]" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsArtworkScreenTest" time="5.875" />
+  <testcase name="germanGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest" time="1.807" />
+  <testcase name="englishGuidedOutlineAdvancesAndClearsAtLargeTextNarrowWidth" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest" time="1.56" />
+  <testcase name="individualListenIsSeparateFromImmediateKeyboardAnswerAndNavigationClearsOutline" classname="com.bellfamily.bastischool.ui.prepositions.PrepositionsGuidedListenScreenTest" time="2.036" />
+</testsuite>

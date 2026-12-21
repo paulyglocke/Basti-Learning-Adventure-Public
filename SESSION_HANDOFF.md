@@ -1,3 +1,92 @@
+# School Start milestone plus capture and route fixes — 2026-12-21
+
+Owner approved starting the [Brandenburg implementation plan](docs/school-readiness-2026-12-18/IMPLEMENTATION_PLAN.md). P0 + P1 are implemented and locally verified: essential Vocabulary artwork guard/real retry, plus one native School Start hub and EN/DE school-bag Listen/Say/Do-together journey using the canonical four objects. Unscored; no new art, progress schema, journal, speech engine or clinical screening content. Exact journey Bundle restoration is silent; hidden sentence models stay out of text/semantics/audio. Hidden Vocabulary language writes now wait until that activity returns.
+
+**Local checks: 779 JVM + 54 distinct Android cases pass**, debug app/test builds and lint pass (0 errors, 7 warnings, 2 informational). All 38 Home routes pass in both languages; existing Vocabulary practice passes. Four original assets and 14 device-hash-verified screenshots reviewed. All 89 original emulator file paths/bytes/settings restored; owned emulator closed and adb reports no devices. [Delivery review/gallery/evidence](docs/school-start-2026-12-18/README.md). Initial stale fixture/category counts and prompt-width overflow failures are retained with their final fixes and passing results.
+
+Latest steering: owner asked to fix everything before committing/pushing. Run 226's hosted screenshot failure was reproduced locally with a nonfocusable, nontouchable gray cover; the unchanged full-display screenshot saw gray while a current-window PixelCopy saw red. A bounded exact display-to-window pixel synchronizer now waits for genuine presentation, retaining the independent expected-pixel assertion. The final helper passed its focused tests; existing Verbs/Number Bonds route tests also exposed zero-byte journals left in original emulator data. Storage now treats a zero-byte checkpoint as an empty store and has a regression test; route changes explicitly update visibility for those screens. The two route tests pass together. Build, all JVM, assembly and lint pass. The final full Android run is in progress at 150 cases; update this section with its terminal result before commit.
+
+Keep the original 89 emulator files/settings; exact restoration archive is `/private/tmp/basti-ci226-fix-before.tar`. Preserve all uncommitted engineering-review/all-state-research/plan docs alongside the implementation/evidence. CI selection includes the new School Start, vocabulary, and capture tests. P2 German sound play and later P3–P6 curriculum remain planned; no broad framework or legacy deletion was performed. Owner authorized commit/push after the final checks; then verify the hosted workflow to completion.
+
+---
+
+# School-readiness implementation plan prepared — 2026-12-18
+
+Owner asked to plan the changes after the review/research.
+[Implementation plan](docs/school-readiness-2026-12-18/IMPLEMENTATION_PLAN.md)
+and BACKLOG now define small checkpoints; application implementation has not
+started. Preserve all earlier uncommitted audit/research files. Published baseline
+`3f6f151` now passes hosted run 225; no planned feature is validated by that run.
+
+First useful milestone is P0 Vocabulary essential-artwork gate/retry, then P1 one
+Mein Schulstart hub and a bilingual unscored bag journey using school.bag/book/
+pencil/paper. Journey reads canonical content directly and never changes the
+Vocabulary owner's selected category/phase or existing round. Three modes, not
+twelve forced screens; typed saved route state, silent restoration, optional
+model reveal/listen and adult-led application. No new art/progress schema needed.
+
+Then P2 German sound play, P3 a separate clothing set and exact frozen noun-number
+v1/v2 readers before v3, P4 hear-then-act reuse, P5 spatial copying and P6 broader
+companions. Progress recovery/export/retention, asset budgets and bounded shell/CI
+maintenance are parallel work. The exact first scope, later dependencies and
+acceptance contracts are in the plan; do not broaden the first slice into a
+navigation/game/storage framework. No commit/push/device actions in this planning
+turn; no new runtime test results claimed for documentation changes.
+
+---
+
+# School-readiness research — Brandenburg 2027 — 2026-12-18
+
+Owner requested official Einschulungsuntersuchung research for all 16 federal
+states and confirmed Brandenburg for Basti's planned 2027 school start.
+[Research and practical curriculum proposal](docs/school-readiness-2026-12-18/README.md),
+[16-state comparison](docs/school-readiness-2026-12-18/STATE_COMPARISON.md) and
+[source register](docs/school-readiness-2026-12-18/sources.json) are local and uncommitted.
+The senior engineer agent independently mapped existing app capabilities/gaps.
+No application/artwork/device changes or new screening implementation.
+
+Direction: deepen everyday German understanding/expression, add genuine German
+sound play, generalise existing instructions and quantities, and pair screen work
+with adult-led paper/copying/movement/independence. Existing three-action classroom
+sequences and five helpful phrases already exist; do not rebuild them as new areas.
+Keep clinical checks, normative screening items and admission decisions separate;
+no school-readiness percentage or inferred spoken/motor mastery. The proposed
+first context is getting dressed/packing a bag, reusing current vocabulary, verbs,
+spatial language and a real-object companion. This is a proposal, not approval of
+all new routes. Preserve the prior engineering review and its artwork/recovery
+recommendations when choosing implementation.
+
+Brandenburg official guidance distinguishes medical ESU from Kita language
+observation/screening/support. Current MBJS published dates: registration by
+26 February 2027 and first teaching day 16 August 2027; local appointment guidance
+and actual individual recommendations take precedence. Source/access limitations
+are explicit (municipal examples; Bremen FAQ indexed extract).
+
+---
+
+# Senior engineering and product review — 2026-12-18
+
+Owner requested an independent senior engineer agent and a whole-app review.
+[Consolidated review](docs/senior-review-2026-12-18/README.md),
+[independent agent notes](docs/senior-review-2026-12-18/SENIOR_ENGINEER_NOTES.md)
+and [paged all-image gallery](docs/senior-review-2026-12-18/index.html) are local,
+uncommitted review artifacts against published `3f6f151`. Application/artwork/data
+and devices were not changed. All 297 main-asset images decode, reviewed hygiene
+180/180 clean, 57 tooling tests pass; debug APK 408.81 MiB, assets dominate.
+
+Findings include eventual shared-progress capacity/recovery lockout, Vocabulary
+assessment allowed with missing required pictures, centralised 43-owner shell
+wiring, retained resource lifetime to profile, focused CI coverage and stale
+current README statements. No new runtime crash was reproduced. Safe packaging
+candidates and gated legacy retirement are distinguished; later vocabulary/action/
+communication expansion should reuse existing content. Proposed sequence begins
+with the bounded Vocabulary artwork/retry guard, then progress recovery and asset
+budgets. Recommendations are **not an approved implementation plan**. Preserve
+old readers, journals, canonical content and historical failure evidence. No new
+full-device/physical/performance or whole-curriculum semantic acceptance claimed.
+
+---
+
 # Everyday vocabulary expansion — 2026-12-18
 
 Owner approved box/brush/shoe/tooth and a deeper everyday vocabulary progression.

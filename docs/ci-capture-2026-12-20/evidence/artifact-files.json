@@ -1,0 +1,14 @@
+[
+  {
+    "artifact_id": 17312326468,
+    "archive_path": "outputs/androidTest-results/connected/debug/TEST-emulator-5554 - 15-_app-.xml",
+    "local": "hosted-junit.xml",
+    "sha256": "108a0bf4d242c0a1c8591a0a9bef4e01a4aa27cd7a070b5918bef15389c5e25e"
+  },
+  {
+    "artifact_id": 17312326468,
+    "archive_path": "outputs/androidTest-results/connected/debug/emulator-5554 - 15/logcat-com.bellfamily.bastischool.NativeReviewCaptureTest-repeatedTransitionsCaptureTheCurrentPixels.txt",
+    "local": "failed-test-logcat.txt",
+    "sha256": "73ecccf8e5a1e8a02856ee93ee4d7bf012d9f3253f7819a76c70fa5d25aba8b4"
+  }
+]

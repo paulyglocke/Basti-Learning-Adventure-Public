@@ -1,3 +1,21 @@
+## School Start plus capture, session storage and route corrections — 2026-12-21
+
+Final app/test assemblies and lint pass; JVM **780/780** and the full configured
+Android selection **150/150** pass with zero failures/errors/skips. It includes the
+School Start and Vocabulary artwork cases, the nonfocusable-cover stale-display
+reproduction, a genuine wrong-color negative assertion, exact saved full-display
+captures and failure cleanup. Capture synchronization uses public PixelCopy only
+as a current-window reference and accepts a genuine UiAutomation display screenshot
+only after its complete app region exactly matches; it has a bounded deadline and
+interrupt-safe bitmap cleanup. No expected-color oracle, crop, tolerance, painting,
+fixed transition delay or weakened assertion is used. A zero-byte checkpoint now
+initializes as empty and has a JVM regression. Verbs/Number Bonds route changes
+configure and show their owners; their two formerly timing-out route tests pass.
+Installed app/test hashes match the final local APKs and all 89 original emulator
+files/settings were restored. [Full local report and historical run 226 evidence](docs/ci-capture-2026-12-20/README.md).
+Hosted verification on the new commit is pending; no clinical, physical-device,
+assistive-technology or audible-output acceptance is inferred.
+
 ## Say it first — locally verified 2026-12-18
 
 Full JVM **768/768**, both APKs/lint pass (0 errors/7 warnings/2 informational).
@@ -1184,3 +1202,24 @@ cases join CI. Twelve device PNGs are hash-verified, eight visually reviewed;
 production and 2× text component viewport/inset limits are distinguished. Original
 89 app files/bytes/settings restored. Physical/child/assistive/audible/upgrade/OS
 process-death acceptance remains separate. [Review and evidence](docs/vocabulary-expansion-2026-12-18/README.md).
+
+
+### School Start / Vocabulary artwork guard — 2026-12-20
+
+The first school-readiness milestone adds pure restoration/stale-action checks,
+owner speech-policy tests, all four words × three modes × EN/DE × phone/short/tablet
+portrait/tablet landscape × font scales 1/2, plus genuine Options/language/
+background/framework-recreation route tests. Hidden models must be absent from
+text, accessibility and audio; reveal alone is silent. Production route checks
+compare existing Vocabulary selection, frozen checkpoint and journal/progress bytes.
+Vocabulary failure checks inject missing/corrupt target and distractor art, reject
+invalid answers at UI/owner boundaries, retry only failed loads and preserve exact
+checkpoints. Focused CI includes owner and artwork screen regressions plus School
+Start owner/layout/route classes. Results and known limits belong in the
+[dated evidence review](docs/school-start-2026-12-18/README.md).
+
+Published manual run 226 subsequently exposed an intermittent existing display-
+capture regression on the unchanged baseline: one of 121 emulator cases failed.
+The [investigation](docs/ci-capture-2026-12-20/README.md) retains the original hosted
+reports. Its exact timing cause and a focused fix remain pending; the 54 local
+School Start/Vocabulary/Home cases do not include that capture regression.

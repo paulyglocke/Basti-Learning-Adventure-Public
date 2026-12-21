@@ -17,16 +17,16 @@ class HomePrototypeModelTest {
 
     @Test fun sixCategoriesCoverTwentySixDistinctExistingIdentities() {
         val ids = HomeCategory.entries.flatMap { it.activityIds }
-        assertEquals(listOf(20, 6, 2, 5, 1, 2), HomeCategory.entries.map { it.activityIds.size })
-        assertEquals(36, ids.size)
-        assertEquals(36, ids.toSet().size)
+        assertEquals(listOf(20, 6, 2, 5, 1, 3), HomeCategory.entries.map { it.activityIds.size })
+        assertEquals(37, ids.size)
+        assertEquals(37, ids.toSet().size)
         assertEquals(homeActivities().map { it.homeId() }.toSet() - "mixed", ids.toSet())
     }
 
     @Test fun allActivitiesPreservesTwentySevenCurrentCardsWithoutFutureGames() {
         val cards = homeActivities()
-        assertEquals(37, cards.size)
-        assertEquals(37, cards.map { it.homeId() }.toSet().size)
+        assertEquals(38, cards.size)
+        assertEquals(38, cards.map { it.homeId() }.toSet().size)
         assertFalse(cards.any { it.play })
         assertEquals("Mixed Adventure", homeActivity("mixed").titleEn)
         assertNull(homeCategory("mixed"))

@@ -6,6 +6,11 @@ import android.app.Dialog
 import android.os.Handler
 import android.os.Looper
 import android.widget.TextView
+import android.widget.PopupWindow
+import android.view.View
+import android.view.Gravity
+import android.view.ViewGroup
+import android.graphics.drawable.ColorDrawable
 import android.view.ViewTreeObserver
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -25,6 +30,71 @@ import java.io.File
 
 class NativeReviewCaptureTest {
     @get:Rule val compose = createAndroidComposeRule<LayoutTestActivity>()
+
+    @Test fun captureWaitsForNonFocusableCoverToLeaveTheDisplay() {
+        compose.setContent { Box(Modifier.fillMaxSize().background(Color.Red)) }
+        awaitNativeReviewWindow("covered-red-fixture",compose)
+        lateinit var cover: PopupWindow
+        compose.runOnUiThread {
+            cover=PopupWindow(View(compose.activity).apply {setBackgroundColor(AndroidColor.rgb(250,250,250))},
+                ViewGroup.LayoutParams.MATCH_PARENT,ViewGroup.LayoutParams.MATCH_PARENT,false).apply {
+                isTouchable=false
+                setBackgroundDrawable(ColorDrawable(AndroidColor.rgb(250,250,250)))
+                showAtLocation(compose.activity.window.decorView,Gravity.TOP or Gravity.START,0,0)
+            }
+        }
+        try {
+            // Prove the obstruction is actually visible while Activity focus remains valid.
+            compose.waitUntil(5_000) {
+                val bitmap=checkNotNull(androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot())
+                try {bitmap.getPixel(bitmap.width/2,bitmap.height/2)==AndroidColor.rgb(250,250,250)}
+                finally {bitmap.recycle()}
+            }
+            compose.runOnUiThread {org.junit.Assert.assertTrue(compose.activity.window.decorView.hasWindowFocus())}
+            var observedMismatch=false
+            // Release only after a real mismatch, so renderer speed cannot bypass the regression.
+            capturePresentedNativeDisplayReview("capture-after-nonfocusable-cover",compose,onFirstMismatch={
+                observedMismatch=true
+                Handler(Looper.getMainLooper()).post {cover.dismiss()}
+            })
+            org.junit.Assert.assertTrue(observedMismatch)
+            org.junit.Assert.assertTrue(compose.mainClock.autoAdvance)
+            assertCapturedCenter("capture-after-nonfocusable-cover",AndroidColor.RED)
+        } finally {compose.runOnUiThread {cover.dismiss()}}
+    }
+
+    @Test fun genuineWrongRenderedColorStillFailsTheIndependentPixelAssertion() {
+        compose.setContent {Box(Modifier.fillMaxSize().background(Color.Blue))}
+        compose.waitForIdle()
+        compose.mainClock.autoAdvance=false
+        try {
+            captureNativeDisplayReview("capture-genuinely-blue",compose)
+            org.junit.Assert.assertFalse(compose.mainClock.autoAdvance)
+            assertCapturedCenter("capture-genuinely-blue",AndroidColor.BLUE)
+            org.junit.Assert.assertThrows(AssertionError::class.java) {
+                assertCapturedCenter("capture-genuinely-blue",AndroidColor.RED)
+            }
+        } finally {compose.mainClock.autoAdvance=true}
+    }
+
+    @Test fun callerFailurePreservesItsExceptionAndRestoresEitherClockMode() {
+        compose.setContent {Box(Modifier.fillMaxSize().background(Color.Blue))}
+        compose.waitForIdle()
+        try {
+            for(advancing in listOf(true,false)) {
+                compose.mainClock.autoAdvance=advancing
+                var checks=0
+                val expected=AssertionError("Expected caller phase failure after presentation")
+                val actual=org.junit.Assert.assertThrows(AssertionError::class.java) {
+                    captureNativeDisplayReview("capture-caller-failure-$advancing",compose) {
+                        if(++checks==2)throw expected
+                    }
+                }
+                org.junit.Assert.assertSame(expected,actual)
+                org.junit.Assert.assertEquals(advancing,compose.mainClock.autoAdvance)
+            }
+        } finally {compose.mainClock.autoAdvance=true}
+    }
 
     @Test fun captureWaitsForTransientWindowFocusHandoff() {
         compose.setContent { Box(Modifier.fillMaxSize().background(Color.Blue)) }
@@ -95,10 +165,17 @@ class NativeReviewCaptureTest {
     }
 
     private fun assertCapturedCenter(name: String, expected: Int) {
-        val bitmap = checkNotNull(BitmapFactory.decodeFile(File(compose.activity.getExternalFilesDir(null), "$name.png").path))
+        val file=File(compose.activity.getExternalFilesDir(null), "$name.png")
+        val bitmap = checkNotNull(BitmapFactory.decodeFile(file.path))
         try {
-            assertEquals("Saved display pixels must belong to $name", expected,
-                bitmap.getPixel(bitmap.width / 2, bitmap.height / 2))
+            val actual=bitmap.getPixel(bitmap.width / 2, bitmap.height / 2)
+            withNativeFailureDiagnostics({
+                val directory=nativeDiagnosticsDirectory().apply {check(isDirectory||mkdirs())}
+                file.copyTo(File(directory,"$name-pixel-assertion.png"),overwrite=true)
+                File(directory,"$name-pixel-assertion.json").writeText(org.json.JSONObject()
+                    .put("phase",name).put("expectedArgb",expected).put("actualArgb",actual)
+                    .put("screenshot","$name-pixel-assertion.png").toString(2)+"\n")
+            }) {assertEquals("Saved display pixels must belong to $name",expected,actual)}
         } finally { bitmap.recycle() }
     }
 }

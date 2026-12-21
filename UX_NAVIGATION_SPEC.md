@@ -624,3 +624,20 @@ keys or default selection. Learn offers the shared example sentence and manual
 Listen; Recall keeps the inflected target hidden until optional reveal. The
 expanded 5/10 practice pool applies only to new rounds; existing rounds retain
 their frozen identities. [Review](docs/vocabulary-expansion-2026-12-18/README.md).
+
+
+## School Start — 2026-12-20
+
+One “Getting Ready for School” / “Mein Schulstart” Home entry appends to All Activities
+and leads Everyday Skills. The catalogue has 38 live entries (35 native, three web);
+Everyday has three entries, Words six and Maths twenty. The hub shows only the
+implemented My school bag / Mein Rucksack journey.
+
+Four selectable canonical objects share Listen → Try saying → Do together modes;
+these are freely selectable, not twelve compulsory screens. Try saying starts with
+the full sentence absent from visible and accessibility text. Reveal and model
+listening are separate actions. Word/stage changes clear reveal; Options/background/
+framework restoration retain exact state silently. Next never requires speech.
+Journey Back/Finish returns to the hub; hub Back returns Home. Real-object cards
+invite adult-led practice without asserting physical success, scoring or readiness.
+[Review](docs/school-start-2026-12-18/README.md).

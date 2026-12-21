@@ -1,0 +1,1 @@
+com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkLoaderTest,com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkOwnerTest,com.bellfamily.bastischool.ui.vocabulary.VocabularyArtworkScreenTest,com.bellfamily.bastischool.ui.vocabulary.VocabularyScreenTest,com.bellfamily.bastischool.ui.vocabulary.VocabularyTextChoiceTest

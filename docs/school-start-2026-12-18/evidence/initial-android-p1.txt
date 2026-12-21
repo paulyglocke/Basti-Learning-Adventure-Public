@@ -1,0 +1,789 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartOwnerTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.SchoolStartOwnerTest:
+INSTRUMENTATION_STATUS: test=hiddenModelsStaySilentOffIsLazyAndRestoringOrChangingLanguageCancelsWithoutNarration
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartOwnerTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=hiddenModelsStaySilentOffIsLazyAndRestoringOrChangingLanguageCancelsWithoutNarration
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartOwnerTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=coldExplicitEntrySpeaksWithoutWaitingForPicturesButRestorationDoesNotReplay
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartOwnerTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=coldExplicitEntrySpeaksWithoutWaitingForPicturesButRestorationDoesNotReplay
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.SchoolStartLayoutTest:
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=12
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=13
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=14
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=15
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=16
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=17
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartLayoutTest
+INSTRUMENTATION_STATUS: current=18
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: stream=
+Error in allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest):
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+INSTRUMENTATION_STATUS: test=allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartRouteTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.SchoolStartRouteTest:
+INSTRUMENTATION_STATUS: test=optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes[de=false]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartRouteTest
+INSTRUMENTATION_STATUS: current=19
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes[de=false]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartRouteTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes[de=true]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.SchoolStartRouteTest
+INSTRUMENTATION_STATUS: current=20
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=20
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes[de=true]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 56.763
+There were 16 failures:
+1) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+2) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-phone-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+3) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+4) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-short-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+5) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+6) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletportrait-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+7) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+8) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=false-tabletlandscape-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+9) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+10) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-phone-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+11) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+12) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-short-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+13) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+14) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletportrait-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+15) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=1](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+16) allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics[de=true-tabletlandscape-font=2](com.bellfamily.bastischool.SchoolStartLayoutTest)
+java.lang.AssertionError: Action performScrollTo() failed.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'school-start-word-school.bag')
+
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+	at androidx.compose.ui.test.SemanticsNodeInteraction.fetchSemanticsNode(SemanticsNodeInteraction.kt:84)
+	at androidx.compose.ui.test.ActionsKt.performScrollTo(Actions.kt:76)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics$click(SchoolStartLayoutTest.kt:55)
+	at com.bellfamily.bastischool.SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics(SchoolStartLayoutTest.kt:58)
+
+FAILURES!!!
+Tests run: 20,  Failures: 16
+
+
+INSTRUMENTATION_CODE: -1

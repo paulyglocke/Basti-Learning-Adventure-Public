@@ -2,6 +2,7 @@ package com.bellfamily.bastischool
 
 import android.graphics.Bitmap
 import android.os.Build
+import android.os.SystemClock
 import android.view.View
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.onRoot
@@ -30,22 +31,61 @@ internal fun captureNativeReview(name:String,compose:ComposeTestRule) {
     try{saveNativeReviewBitmap(name,bitmap)}finally{bitmap.recycle()}
 }
 
-/** Semantics/idleness can precede rendering. Require real window frame commits before display capture. */
+/** Keep the existing final-lambda API: callers' phase checks must never bind to a different callback. */
 internal fun captureNativeDisplayReview(name:String,compose:ComposeTestRule,assertExpected:()->Unit = {}) {
+    capturePresentedNativeDisplayReview(name,compose,onFirstMismatch={},assertExpected=assertExpected)
+}
+
+/** Commit establishes submission; an independent window/display match establishes visible content. */
+@Suppress("DEPRECATION") // Accessibility nodes require recycling before API 33.
+internal fun capturePresentedNativeDisplayReview(name:String,compose:ComposeTestRule,
+    onFirstMismatch:()->Unit,assertExpected:()->Unit = {}) {
     compose.waitForIdle()
     assertExpected()
     val instrumentation=InstrumentationRegistry.getInstrumentation()
     instrumentation.waitForIdleSync()
-    val window=awaitNativeReviewWindow(name,compose)
-    awaitNativeReviewFrames(name,window)
-    assertExpected()
-    val bitmap=checkNotNull(instrumentation.uiAutomation.takeScreenshot()) { "Missing emulator screenshot" }
+    val advancing=compose.mainClock.autoAdvance
+    val tree=compose.onRoot(useUnmergedTree=true).printToString()
+    var bitmap:Bitmap?=null
+    var mismatches=0
+    compose.mainClock.autoAdvance=false // Hold animated Compose content while comparing two independent readers.
     try {
-        assertExpected()
-        saveNativeReviewBitmap(name,bitmap)
-    } finally { bitmap.recycle() }
+        withNativeFailureDiagnostics({failure ->
+            recordArtworkFailure(name,"display-matches-current-window",1,true,0,5_000,tree,failure)
+        }) {
+            val window=awaitNativeReviewWindow(name,compose)
+            awaitNativeReviewFrames(name,window)
+            val deadline=SystemClock.uptimeMillis()+5_000
+            compose.waitUntil(5_000) {
+                val reference=copyNativeWindowBuffer(window,deadline)
+                try {
+                    val display=checkNotNull(instrumentation.uiAutomation.takeScreenshot()) {"Missing emulator screenshot"}
+                    var accepted=false
+                    try {
+                        val active=instrumentation.uiAutomation.rootInActiveWindow
+                        try {
+                            accepted=active?.windowId==reference.region.windowId &&
+                                nativeWindowRegion(window)==reference.region && displayMatchesWindow(display,reference)
+                        } finally {active?.recycle()}
+                        if(accepted)bitmap=display else {
+                            if(mismatches++==0) {
+                                recordNativeDisplayMismatch(name,display,reference)
+                                onFirstMismatch()
+                            }
+                        }
+                    } finally {if(!accepted)display.recycle()}
+                    if(!accepted)awaitNativeReviewFrames(name,window,deadline)
+                    accepted
+                } finally {reference.bitmap.recycle()}
+            }
+            assertExpected()
+            saveNativeReviewBitmap(name,checkNotNull(bitmap)) // Entire, unchanged UiAutomation display bitmap.
+            assertExpected()
+        }
+    } finally {bitmap?.recycle();compose.mainClock.autoAdvance=advancing}
 }
 
+@Suppress("DEPRECATION") // Accessibility nodes require recycling before API 33.
 internal fun awaitNativeReviewWindow(name:String,compose:ComposeTestRule):View {
     val instrumentation=InstrumentationRegistry.getInstrumentation()
     var decor:View?=null
@@ -61,8 +101,10 @@ internal fun awaitNativeReviewWindow(name:String,compose:ComposeTestRule):View {
                     .map{it.window.decorView}.singleOrNull{it.isAttachedToWindow&&it.hasWindowFocus()}
             }
             // A previous test's EmptyActivity or splash can still cover a resumed host.
-            ready=decor!=null && instrumentation.uiAutomation.rootInActiveWindow?.packageName?.toString()==
-                instrumentation.targetContext.packageName
+            val active=instrumentation.uiAutomation.rootInActiveWindow
+            try {
+                ready=decor!=null && active?.packageName?.toString()==instrumentation.targetContext.packageName
+            } finally {active?.recycle()}
             ready
         }
         checkNotNull(decor) { "No single resumed, focused window for $name" }
@@ -70,7 +112,7 @@ internal fun awaitNativeReviewWindow(name:String,compose:ComposeTestRule):View {
 }
 
 /** API 29+ hardware-rendered review hosts only; unsupported/no-frame capture fails explicitly. */
-private fun awaitNativeReviewFrames(name:String,decor:View) {
+private fun awaitNativeReviewFrames(name:String,decor:View,deadline:Long=SystemClock.uptimeMillis()+10_000) {
     check(Build.VERSION.SDK_INT>=29) { "Frame-verified review capture requires API 29+: $name" }
     val instrumentation=InstrumentationRegistry.getInstrumentation()
     // Two submissions give the compositor a following frame as well as the first
@@ -81,13 +123,15 @@ private fun awaitNativeReviewFrames(name:String,decor:View) {
         val observer=decor.viewTreeObserver
         try {
             instrumentation.runOnMainSync {
+                check(deadline>SystemClock.uptimeMillis()) {"Frame presentation deadline expired for $name"}
                 check(decor.isAttachedToWindow&&decor.hasWindowFocus()&&decor.isHardwareAccelerated) {
                     "Review window detached, unfocused or not hardware rendered: $name"
                 }
                 observer.registerFrameCommitCallback(callback)
                 decor.invalidate()
             }
-            check(committed.await(5,TimeUnit.SECONDS)) { "No rendered frame committed for $name" }
+            val remaining=minOf(5_000,deadline-SystemClock.uptimeMillis())
+            check(remaining>0 && committed.await(remaining,TimeUnit.MILLISECONDS)) { "No rendered frame committed for $name" }
         } finally {
             instrumentation.runOnMainSync {
                 if(observer.isAlive)observer.unregisterFrameCommitCallback(callback)

@@ -1038,3 +1038,21 @@ stale/repeated events cannot change another picture. Options/recreation restore
 phase and reveal silently. The existing NounNumber owner/audio/cache serves this
 route; model audio requires an explicitly revealed state. Recognition's journal
 and frozen content remain unchanged. [Review](docs/noun-say-2026-12-17/README.md).
+
+
+### School Start and Vocabulary media boundaries — 2026-12-20
+
+`SCHOOL_START_HUB/JOURNEY` add one bounded native feature delegate. The shell owns
+versioned pack/word/stage/reveal browsing state in its Android Bundle; Options and
+framework recreation preserve it silently. Invalid saved journey combinations
+return safely Home. New School Start entries open the hub; a fresh app task retains
+the normal Home launch. SchoolStartViewModel owns only
+worker-loaded canonical art through the shared bounded cache and lazy owned audio;
+it has no journal, Vocabulary owner access or progress repository. Rendered-state
+comparison rejects stale actions. No global navigator or lesson engine is added.
+
+Vocabulary shares the essential-art rule between UI and owner: FIND requires every
+current candidate, NAME only its target. Explicit artwork retry reopens failed loads
+and retains successful bitmaps without changing the saved round. Hidden Vocabulary
+owners defer language writes until shown again, then reconcile silently.
+[Implementation and evidence](docs/school-start-2026-12-18/README.md).

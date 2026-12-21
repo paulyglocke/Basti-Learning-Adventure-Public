@@ -1,0 +1,9 @@
+{
+  "commit": "3f6f151be4369fee0de23c630d1dcbf757d168cf",
+  "checked": "2026-12-18",
+  "github_run": 225,
+  "run_id": 50287111416,
+  "status": "completed",
+  "conclusion": "success",
+  "note": "Published app baseline only. Planning changed documents, not runtime source."
+}

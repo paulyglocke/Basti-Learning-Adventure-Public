@@ -1,0 +1,156 @@
+[
+  {
+    "name": "school-start-production-en-hub",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-production-en-hub.png",
+    "sha256": "4ea5c771151db24b37da4c5845528e831532037e11d29cd20d304f36623a3978",
+    "device_sha256": "4ea5c771151db24b37da4c5845528e831532037e11d29cd20d304f36623a3978",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartRouteTest.optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes",
+    "visually_reviewed": true,
+    "scope": "Production MainActivity, current scroll viewport"
+  },
+  {
+    "name": "school-start-production-en-hidden",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-production-en-hidden.png",
+    "sha256": "27c5dba8e0616de6b056fc318a71a5d2f7cc3b7142f32df873c06f79ded8dcee",
+    "device_sha256": "27c5dba8e0616de6b056fc318a71a5d2f7cc3b7142f32df873c06f79ded8dcee",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartRouteTest.optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes",
+    "visually_reviewed": true,
+    "scope": "Production MainActivity, current scroll viewport"
+  },
+  {
+    "name": "school-start-production-en-revealed",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-production-en-revealed.png",
+    "sha256": "42580869416b452505459814fdcbe6b0f41e53e2a1dd305305764ef2c9a35bb8",
+    "device_sha256": "42580869416b452505459814fdcbe6b0f41e53e2a1dd305305764ef2c9a35bb8",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartRouteTest.optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes",
+    "visually_reviewed": true,
+    "scope": "Production MainActivity, current scroll viewport"
+  },
+  {
+    "name": "school-start-production-de-hub",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-production-de-hub.png",
+    "sha256": "f7ba5728879dee23c4836eb48796f5bb0d5a26f8ce850f280aabc431bbe6c1ca",
+    "device_sha256": "f7ba5728879dee23c4836eb48796f5bb0d5a26f8ce850f280aabc431bbe6c1ca",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartRouteTest.optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes",
+    "visually_reviewed": true,
+    "scope": "Production MainActivity, current scroll viewport"
+  },
+  {
+    "name": "school-start-production-de-hidden",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-production-de-hidden.png",
+    "sha256": "ca85b8718be96a794bbe7076249be0dc555a6188801fe122902a4339e1b362c2",
+    "device_sha256": "ca85b8718be96a794bbe7076249be0dc555a6188801fe122902a4339e1b362c2",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartRouteTest.optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes",
+    "visually_reviewed": true,
+    "scope": "Production MainActivity, current scroll viewport"
+  },
+  {
+    "name": "school-start-production-de-revealed",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-production-de-revealed.png",
+    "sha256": "c99b5e6e6e336380d4024fc7d15e16be94251b9122f6825a4ee8a39a61e46c0b",
+    "device_sha256": "c99b5e6e6e336380d4024fc7d15e16be94251b9122f6825a4ee8a39a61e46c0b",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartRouteTest.optionsLanguageBackgroundAndFrameworkRecreationKeepJourneyAndVocabularyBytes",
+    "visually_reviewed": true,
+    "scope": "Production MainActivity, current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-en-phone",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-en-phone.png",
+    "sha256": "03d5cdae5436d2630623e5e8cd1a514251210165a7212af57ebf395ca6e0dbb8",
+    "device_sha256": "03d5cdae5436d2630623e5e8cd1a514251210165a7212af57ebf395ca6e0dbb8",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-en-short",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-en-short.png",
+    "sha256": "e85d08d3af1738bb6f3b031ae2e8ad9db8438ed44cfbf0ff3d662e1a2087e392",
+    "device_sha256": "e85d08d3af1738bb6f3b031ae2e8ad9db8438ed44cfbf0ff3d662e1a2087e392",
+    "width": 1920,
+    "height": 1080,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-en-tabletportrait",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-en-tabletportrait.png",
+    "sha256": "444e3b8c79ea636c9e19c4e13e5206d3aa998083267a0012a538d69d0c4a145c",
+    "device_sha256": "444e3b8c79ea636c9e19c4e13e5206d3aa998083267a0012a538d69d0c4a145c",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-en-tabletlandscape",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-en-tabletlandscape.png",
+    "sha256": "3e8f398c34bbc18cd5197dd70ab4f6b88ba60719b95be9606a0b176a9dfb5c9a",
+    "device_sha256": "3e8f398c34bbc18cd5197dd70ab4f6b88ba60719b95be9606a0b176a9dfb5c9a",
+    "width": 1920,
+    "height": 1080,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-de-phone",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-de-phone.png",
+    "sha256": "70582dff390ad46074180ec657d5efa1e02fd894e4794aa7a498f17a6b98cb22",
+    "device_sha256": "70582dff390ad46074180ec657d5efa1e02fd894e4794aa7a498f17a6b98cb22",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-de-short",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-de-short.png",
+    "sha256": "616ce1eb3662b3006c565620e8d60f2b51e9ac875207609089f48505f7d79639",
+    "device_sha256": "616ce1eb3662b3006c565620e8d60f2b51e9ac875207609089f48505f7d79639",
+    "width": 1920,
+    "height": 1080,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-de-tabletportrait",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-de-tabletportrait.png",
+    "sha256": "9138b21fbb596916cccf185578d4177dce84ab74ecbb9992cc84e714c655cb0a",
+    "device_sha256": "9138b21fbb596916cccf185578d4177dce84ab74ecbb9992cc84e714c655cb0a",
+    "width": 1080,
+    "height": 1920,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  },
+  {
+    "name": "school-start-hidden-de-tabletlandscape",
+    "source": "/sdcard/Android/data/com.bellfamily.bastischool/files/school-start-hidden-de-tabletlandscape.png",
+    "sha256": "be995521aec8e720b837eb20fc4419b3d7b57dd81f97d3ea1cf8eef3dddedbc3",
+    "device_sha256": "be995521aec8e720b837eb20fc4419b3d7b57dd81f97d3ea1cf8eef3dddedbc3",
+    "width": 1920,
+    "height": 1080,
+    "producer": "SchoolStartLayoutTest.allWordsAndStagesStayReachableAndHiddenModelIsAbsentFromTextAndSemantics",
+    "visually_reviewed": true,
+    "scope": "Layout fixture, local Density(1f, 2f); partial physical display and current scroll viewport"
+  }
+]

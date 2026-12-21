@@ -87,6 +87,13 @@ class VocabularyArtworkScreenTest(private val german: Boolean, private val orien
         }
         showPhase(VocabularyPhase.FIND)
         val question = state.task.question
+        val savedBeforeMissing=SessionCheckpoint.encode(state)
+        compose.runOnIdle {images=images-question.choices.first {it!=question.correct}}
+        question.choices.forEach {id->
+            compose.onNodeWithTag("answer-${id.value}").assertIsNotEnabled()
+                .performSemanticsAction(SemanticsActions.OnClick) {it()}
+        }
+        compose.runOnIdle {assertArrayEquals(savedBeforeMissing,SessionCheckpoint.encode(state));images=loader.load()}
         question.choices.forEach { id ->
             val answer = compose.onNodeWithTag("answer-${id.value}").performScrollTo()
             answer.assertContentDescriptionEquals(VocabularyContent.item(id).text.display[lang])
@@ -120,6 +127,7 @@ class VocabularyArtworkScreenTest(private val german: Boolean, private val orien
         val saved = SessionCheckpoint.encode(state)
         compose.runOnIdle { images = emptyMap() }
         compose.onNodeWithTag("vocabulary-art-unavailable-${id.value}", useUnmergedTree = true).performScrollTo().assertIsDisplayed()
+        state.task.question.choices.forEach {compose.onNodeWithTag("answer-${it.value}").assertIsNotEnabled()}
         compose.runOnIdle { assertArrayEquals(saved, SessionCheckpoint.encode(state)) }
         // Returning artwork never submits or changes the task, either.
         compose.runOnIdle { images = loader.load() }

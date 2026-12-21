@@ -475,3 +475,14 @@ picture-recognition evidence stays separate; its plan/progress is not rewritten
 by recall-mode actions. The established return-to-Learn hint accounting and
 language policy still apply to that recognition journal.
 [Review](docs/noun-say-2026-12-17/README.md).
+
+
+### Unscored School Start — 2026-12-20
+
+School-bag Listen, Say/reveal/model-listen and adult companion navigation create
+no assessment attempt, completion or independent-packing claim. Bundle browsing
+state is not progress. Future assessed tasks must use shared skill evidence with
+explicit task definitions; no isolated readiness score or medical screening model.
+The journey cannot mutate Vocabulary selection or its existing journals. Hidden
+Vocabulary language reconciliation is deferred until that activity returns.
+[Review and preservation checks](docs/school-start-2026-12-18/README.md).

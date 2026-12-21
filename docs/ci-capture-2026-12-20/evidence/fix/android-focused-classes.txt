@@ -1,0 +1,1 @@
+com.bellfamily.bastischool.NativeReviewCaptureTest,com.bellfamily.bastischool.NativeArtworkDiagnosticsTest

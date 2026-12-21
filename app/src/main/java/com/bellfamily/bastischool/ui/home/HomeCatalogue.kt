@@ -17,7 +17,7 @@ internal enum class HomeCategory(
     ANIMALS("Animals & Nature", "Tiere & Natur", BastiCategoryTreatment.ANIMALS,
         listOf("verbs", "exploreHabitats", "animalGroups", "matchHabitats", "memoryPairs")),
     COLOURS("Colours", "Farben", BastiCategoryTreatment.COLOURS, listOf("colourSort")),
-    EVERYDAY("Everyday Skills", "Alltag", BastiCategoryTreatment.EVERYDAY, listOf("washHands", "follow"));
+    EVERYDAY("Everyday Skills", "Alltag", BastiCategoryTreatment.EVERYDAY, listOf("schoolStart", "washHands", "follow"));
 
     fun label(german: Boolean) = if (german) de else en
 }
@@ -41,6 +41,7 @@ internal fun HomeCard.homeDestination(): ShellNavigation {
     require(!play && this in homeActivities())
     val shell = ShellNavigation()
     return when (homeId()) {
+        "schoolStart" -> shell.openSchoolStart()
         "nounNumber" -> shell.openNounNumber()
         "lengthOrder" -> shell.openLengthOrdering()
         "lengthComparison" -> shell.openLengthComparison()

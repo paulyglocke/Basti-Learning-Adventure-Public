@@ -74,6 +74,6 @@ class HomeMathsBrowseTest(private val de:Boolean,private val scale:Float,private
         compose.runOnIdle{page="all"}
         HomeMathsSection.entries.forEach { compose.onNodeWithTag("home-maths-title-${it.name}").assertDoesNotExist() }
         compose.onNodeWithTag("home-activity-mixed").performScrollTo().assertIsDisplayed()
-        compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag("home-scroll"))).assertCountEquals(37)
+        compose.onAllNodes(hasClickAction() and hasAnyAncestor(hasTestTag("home-scroll"))).assertCountEquals(38)
     }
 }
