@@ -27,7 +27,8 @@ object VocabularyContent {
     val classroom = ContentId("category.classroom")
     val food = ContentId("category.food")
     val everyday = ContentId("category.everyday")
-    val categories = java.util.Collections.unmodifiableList(listOf(animals, classroom, food, everyday))
+    val clothing = ContentId("category.clothing")
+    val categories = java.util.Collections.unmodifiableList(listOf(animals, classroom, food, everyday, clothing))
     private fun word(visual: TemporaryAnimalVisual, en: String, de: String, exampleEn: String, exampleDe: String,
                      findEn: String, findDe: String) = VocabularyDefinition(visual.animal, ContentText.plain(en,de),
         animals, visual, ContentText.plain(exampleEn,exampleDe), ContentText.plain(findEn,findDe))
@@ -65,6 +66,15 @@ object VocabularyContent {
         everydayWord("clothing.shoe", "shoe", "Shoe", "Schuh", "I put on my shoes.", "Ich ziehe meine Schuhe an.", "Find the shoe.", "Finde den Schuh."),
         everydayWord("body.tooth", "tooth", "Tooth", "Zahn", "My teeth help me bite.", "Meine Zähne helfen mir beim Abbeißen.", "Find the tooth.", "Finde den Zahn.")
     ), listOf(VocabularyCategory(everyday, ContentText.plain("Everyday words", "Alltagswörter"))))
+    val clothingPack = VocabularyPack(listOf(
+        clothingWord("sock", "Sock", "Socke", "I put on my socks.", "Ich ziehe meine Socken an.", "Find the sock.", "Finde die Socke."),
+        clothingWord("coat", "Coat", "Mantel", "I put on my coat.", "Ich ziehe meinen Mantel an.", "Find the coat.", "Finde den Mantel."),
+        clothingWord("hat", "Hat", "Hut", "I put on my hat.", "Ich setze meinen Hut auf.", "Find the hat.", "Finde den Hut."),
+        clothingWord("glove", "Glove", "Handschuh", "I put on my gloves.", "Ich ziehe meine Handschuhe an.", "Find the glove.", "Finde den Handschuh.")
+    ), listOf(VocabularyCategory(clothing, ContentText.plain("Clothing", "Kleidung"))))
+    private fun clothingWord(key:String,en:String,de:String,exampleEn:String,exampleDe:String,findEn:String,findDe:String) =
+        VocabularyDefinition(ContentId("clothing.$key"), ContentText.plain(en,de), clothing, null,
+            ContentText.plain(exampleEn,exampleDe), ContentText.plain(findEn,findDe), "vocabulary/clothing/$key.webp")
     private fun everydayWord(id:String,asset:String,en:String,de:String,exampleEn:String,exampleDe:String,findEn:String,findDe:String) =
         VocabularyDefinition(ContentId(id), ContentText.plain(en,de), everyday, null,
             ContentText.plain(exampleEn,exampleDe), ContentText.plain(findEn,findDe), "vocabulary/everyday/$asset.png")
@@ -78,7 +88,7 @@ object VocabularyContent {
     val repository get() = pack.repository
     val items get() = pack.items
     private fun wordPack(category:ContentId) = when(category) {
-        animals -> pack; classroom -> classroomPack; food -> foodPack; everyday -> everydayPack
+        animals -> pack; classroom -> classroomPack; food -> foodPack; everyday -> everydayPack; clothing -> clothingPack
         else -> throw IllegalArgumentException("Unknown vocabulary category")
     }
     fun items(category:ContentId) = wordPack(category).items

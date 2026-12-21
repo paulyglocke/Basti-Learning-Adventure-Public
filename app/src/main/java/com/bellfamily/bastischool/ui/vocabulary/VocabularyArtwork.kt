@@ -32,5 +32,9 @@ object VocabularyArtwork {
         ContentId("home.brush") to "vocabulary/everyday/brush.png",
         ContentId("clothing.shoe") to "vocabulary/everyday/shoe.png",
         ContentId("body.tooth") to "vocabulary/everyday/tooth.png",
+        ContentId("clothing.sock") to "vocabulary/clothing/sock.webp",
+        ContentId("clothing.coat") to "vocabulary/clothing/coat.webp",
+        ContentId("clothing.hat") to "vocabulary/clothing/hat.webp",
+        ContentId("clothing.glove") to "vocabulary/clothing/glove.webp",
     ))
 }

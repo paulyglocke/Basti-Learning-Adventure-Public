@@ -22,7 +22,11 @@ class NounNumberTest {
             listOf("home.box", "one box", "two boxes", "three boxes", "eine Schachtel", "zwei Schachteln", "drei Schachteln"),
             listOf("home.brush", "one brush", "two brushes", "three brushes", "eine Bürste", "zwei Bürsten", "drei Bürsten"),
             listOf("clothing.shoe", "one shoe", "two shoes", "three shoes", "ein Schuh", "zwei Schuhe", "drei Schuhe"),
-            listOf("body.tooth", "one tooth", "two teeth", "three teeth", "ein Zahn", "zwei Zähne", "drei Zähne"))
+            listOf("body.tooth", "one tooth", "two teeth", "three teeth", "ein Zahn", "zwei Zähne", "drei Zähne"),
+            listOf("clothing.sock", "one sock", "two socks", "three socks", "eine Socke", "zwei Socken", "drei Socken"),
+            listOf("clothing.coat", "one coat", "two coats", "three coats", "ein Mantel", "zwei Mäntel", "drei Mäntel"),
+            listOf("clothing.hat", "one hat", "two hats", "three hats", "ein Hut", "zwei Hüte", "drei Hüte"),
+            listOf("clothing.glove", "one glove", "two gloves", "three gloves", "ein Handschuh", "zwei Handschuhe", "drei Handschuhe"))
         assertEquals(expected.map { it[0] }, NounNumberContent.words.map { it.vocabulary.value })
         expected.forEach { forms ->
             val word = NounNumberContent.word(ContentId(forms[0]))
@@ -34,9 +38,12 @@ class NounNumberTest {
             val bytes = File("src/main/assets", word.item.artwork!!).readBytes()
             assertTrue(bytes.size > 100)
             if(word.item.artwork!!.endsWith(".png")) assertArrayEquals(byteArrayOf(-119,80,78,71),bytes.take(4).toByteArray())
-            else assertArrayEquals(byteArrayOf(-1,-40),bytes.take(2).toByteArray())
+            else if (word.item.artwork!!.endsWith(".webp")) {
+                assertEquals("RIFF", bytes.copyOfRange(0, 4).toString(Charsets.US_ASCII))
+                assertEquals("WEBP", bytes.copyOfRange(8, 12).toString(Charsets.US_ASCII))
+            } else assertArrayEquals(byteArrayOf(-1,-40),bytes.take(2).toByteArray())
         }
-        assertEquals(30, NounNumberContent.groups.map { it.id }.distinct().size)
+        assertEquals(42, NounNumberContent.groups.map { it.id }.distinct().size)
         assertThrows(IllegalArgumentException::class.java) { NounNumberContent.words.first().group(0) }
         assertThrows(IllegalArgumentException::class.java) { NounNumberContent.contrast(ContentId("food.banana"), 1) }
     }

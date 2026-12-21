@@ -19,6 +19,22 @@ class NounNumberNavigationTest {
         }
         assertEquals(BackAction.NOUN_NUMBER_LEARN, entry.copy(screen=ShellScreen.NOUN_NUMBER_PRACTICE).backAction)
     }
+    @Test fun gettingDressedSelectionAndOptionsRestoreOnlyKnownVocabularyIds() {
+        val route = ShellNavigation().openSchoolDressing()
+        assertEquals(ShellScreen.SCHOOL_DRESSING, route.screen)
+        assertEquals(BackAction.SCHOOL_START_HUB, route.backAction)
+        for (id in com.bellfamily.bastischool.learning.schoolstart.DressingContent.words) {
+            val selected = route.selectSchoolDressingWord(id.value)
+            assertEquals(id.value, selected.dressingWord)
+            for (saved in listOf(selected, selected.openOptions())) assertEquals(saved,
+                ShellNavigation.restore(saved.screen.name, saved.optionsOrigin.name, saved.mode, null,
+                    dressingWord = saved.dressingWord))
+        }
+        assertEquals(route, route.selectSchoolDressingWord("food.water"))
+        assertTrue(ShellNavigation.restore("SCHOOL_DRESSING", "HOME", "verbs", null,
+            dressingWord = "food.water").recoveryFailed)
+    }
+
     @Test fun invalidNounsAndCountsRecoverHomeWithoutInventingAGroup() {
         for(word in listOf(null, "food.water", "animal.dinosaur", "", "x".repeat(500)))
             assertTrue(ShellNavigation.restore("NOUN_NUMBER_LEARN", "HOME", "verbs", null, nounNumberWord=word).recoveryFailed)

@@ -49,8 +49,8 @@ class NounNumberCompatibilityTest {
             assertArrayEquals(completed,SessionCheckpoint.encode(host.state!!))
             assertEquals(events,ProgressFixtures.records(progress).map {it.event})
             host.newRound(SessionId("expanded-$name"),round,173L,ContentLanguage.ENGLISH)
-            assertEquals(2,host.state!!.plan.activityRevision)
-            assertEquals(ContentVersion(1,2),host.state!!.plan.contentVersion)
+            assertEquals(3,host.state!!.plan.activityRevision)
+            assertEquals(ContentVersion(1,3),host.state!!.plan.contentVersion)
             NounNumberContent.validate(host.state!!)
         }
     }
@@ -67,4 +67,48 @@ class NounNumberCompatibilityTest {
         assertTrue(NounNumberContent.restore(SessionCheckpoint.encode(state)) is SessionRestoreResult.Rejected)
         assertTrue(NounNumberContent.restore(byteArrayOf(1,2,3)) is SessionRestoreResult.Rejected)
     }
+    @Test fun publishedV2WrongSolvedAndCompletedJournalsKeepExactPlansAndContinueBeforeV3() {
+        fun legacyFixture(name:String)=checkNotNull(javaClass.getResourceAsStream("/noun-number-v2/$name")).use { it.readBytes() }
+        for(round in RoundLength.entries) for(phase in listOf("wrong","solved","completed")) {
+            val name="${round.count}-$phase"
+            val original=legacyFixture("$name.bin")
+            val checkpoint=legacyFixture("$name.checkpoint")
+            val disk=AtomicProgressStorage(temp.newFolder(),JvmAtomicCommit).also { it.access { tx->tx.replace(original) } }
+            val progress=ProgressFixtures.repository(temp.newFolder())
+            fun open():DurableSessionHost=NounNumberContent.host(disk,progress).also {
+                assertTrue(it.open(SessionId("ignored-v3-settings"),RoundLength.TEN,999,ContentLanguage.ENGLISH).isEmpty())
+            }
+            var host=open()
+            assertArrayEquals(checkpoint,SessionCheckpoint.encode(host.state!!))
+            assertArrayEquals(original,disk.access {it.read()!!})
+            assertEquals(2,host.state!!.plan.activityRevision)
+            assertEquals(ContentVersion(1,2),host.state!!.plan.contentVersion)
+            assertEquals(ContentLanguage.GERMAN,host.state!!.language)
+            assertTrue(ProgressFixtures.records(progress).isEmpty())
+            while(host.state!!.phase!=SessionPhase.COMPLETED) {
+                var state=host.state!!
+                if(state.current.answer==AnswerState.RETRY_AVAILABLE) {
+                    host.dispatch(SessionAction.Retry(AttemptId(state.task.id,state.current.attempts)))
+                    state=host.state!!
+                }
+                if(!state.current.locked) host.dispatch(SessionAction.Answer(state.nextAttempt!!,state.task.question.correct))
+                val solved=SessionCheckpoint.encode(host.state!!)
+                host=open();assertArrayEquals(solved,SessionCheckpoint.encode(host.state!!))
+                host.dispatch(SessionAction.Next(host.state!!.task.id))
+            }
+            val events=ProgressFixtures.records(progress).map {it.event}
+            val expectedAttempts=when(phase) {"wrong"->round.count;"solved"->round.count-1;else->0}
+            assertEquals(expectedAttempts,events.filterIsInstance<AttemptEvent>().size)
+            assertTrue(events.all {it.origin.activityRevision==2 && it.origin.contentVersion==ContentVersion(1,2)})
+            val completed=SessionCheckpoint.encode(host.state!!)
+            host=open();host.retryWrites()
+            assertArrayEquals(completed,SessionCheckpoint.encode(host.state!!))
+            assertEquals(events,ProgressFixtures.records(progress).map {it.event})
+            host.newRound(SessionId("clothing-v3-$name"),round,173L,ContentLanguage.ENGLISH)
+            assertEquals(3,host.state!!.plan.activityRevision)
+            assertEquals(ContentVersion(1,3),host.state!!.plan.contentVersion)
+            NounNumberContent.validate(host.state!!)
+        }
+    }
+
 }

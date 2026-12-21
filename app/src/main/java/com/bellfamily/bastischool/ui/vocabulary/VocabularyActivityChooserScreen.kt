@@ -70,6 +70,7 @@ fun VocabularyActivityChooserScreen(
                             VocabularyContent.classroom -> t("Classroom things", "Klassenzimmer")
                             VocabularyContent.food -> t("Food & Drink", "Essen & Trinken")
                             VocabularyContent.everyday -> t("Everyday words", "Alltagswörter")
+                            VocabularyContent.clothing -> t("Clothing", "Kleidung")
                             else -> t("Animals", "Tiere")
                         }
                         Surface(onClick = { onCategory(set) }, enabled = ready && !busy && !saveFailed,
@@ -124,6 +125,7 @@ fun VocabularyActivityChooserScreen(
                 VocabularyContent.classroom -> t("Listen and choose the classroom picture.","Höre zu und wähle das Klassenraumbild.")
                 VocabularyContent.food -> t("Listen and choose the matching food or drink.","Höre zu und wähle das passende Essen oder Getränk.")
                 VocabularyContent.everyday -> t("Listen and choose the matching picture.","Höre zu und wähle das passende Bild.")
+                VocabularyContent.clothing -> t("Listen and choose the clothing picture.","Höre zu und wähle das Kleidungsstück aus.")
                 else -> t("Listen and choose the animal picture.", "Höre zu und wähle das Tierbild.")
             },
             ready && !busy && !saveFailed, onChoose)
@@ -156,6 +158,7 @@ private fun ExploreCopy(language: ContentLanguage, category: ContentId, modifier
             VocabularyContent.classroom -> if(german) "Sieh einen Gegenstand, lerne seinen Namen und höre zu." else "See a classroom thing, learn its name and listen."
             VocabularyContent.food -> if(german) "Sieh ein Essen oder Getränk, lerne den Namen und höre zu." else "See a food or drink, learn its name and listen."
             VocabularyContent.everyday -> if(german) "Lerne Wörter aus deinem Alltag. Höre die Namen und Sätze." else "Learn words from your day. Listen to names and sentences."
+            VocabularyContent.clothing -> if(german) "Entdecke Kleidung und höre, wie sie heißt." else "Explore clothing and listen to each name."
             else -> if(german) "Sieh ein Tier, lerne seinen Namen und höre zu." else "See an animal, learn its name and listen."
         },
             Modifier.fillMaxWidth(), style = BastiTypography.parentInformation, color = BastiPalette.ink)

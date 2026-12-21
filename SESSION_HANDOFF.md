@@ -1,3 +1,21 @@
+# Current task — P3 clothing vocabulary — 2026-12-21
+
+P2 German syllable sound play was committed and pushed as `06d85f4`. The local
+P3 clothing slice is underway: four canonical clothing records and images, a
+separate Clothing category, revision 3/content 1.3 One and Many phrases with a
+4/6 (ten) or 2/3 (five) clothing/established mix, and a non-assessed Getting
+Dressed screen. The local app debug build passes. See
+[clothing implementation record](docs/clothing-vocabulary-2026-12-21/README.md).
+
+Actual v2 5/10 wrong/solved/completed journals are captured from `06d85f4`; exact
+restore/continuation checks pass alongside the v1 fixtures. The focused JVM
+selection passed, as did debug app and Android test-APK builds. No emulator was
+attached, so Compose screen instrumentation has compiled but not run. Manual/
+physical speech and child-picture review remains outstanding. Current P3 working
+tree is uncommitted; do not include it in any commit for P2 (already pushed).
+
+---
+
 # School Start milestone plus capture and route fixes — 2026-12-21
 
 Owner approved starting the [Brandenburg implementation plan](docs/school-readiness-2026-12-18/IMPLEMENTATION_PLAN.md). P0 + P1 are implemented and locally verified: essential Vocabulary artwork guard/real retry, plus one native School Start hub and EN/DE school-bag Listen/Say/Do-together journey using the canonical four objects. Unscored; no new art, progress schema, journal, speech engine or clinical screening content. Exact journey Bundle restoration is silent; hidden sentence models stay out of text/semantics/audio. Hidden Vocabulary language writes now wait until that activity returns.

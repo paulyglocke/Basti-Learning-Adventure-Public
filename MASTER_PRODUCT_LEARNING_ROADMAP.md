@@ -447,8 +447,12 @@ School Start/bag journey. Its [delivery review](docs/school-start-2026-12-18/REA
 records scope, verification and acceptance checks. The first unscored German word
 sound-play slice now uses six existing illustrated words; its [content and review
 record](docs/german-sound-play-2026-12-21/README.md) documents the Duden word divisions
-and outstanding offline voice listening review. Clothing/transfer/spatial/companion
-checkpoints remain planned.
+and outstanding offline voice listening review. P3 clothing content, its first
+adult-led dressing activity and original artwork are now in progress; the [P3
+record](docs/clothing-vocabulary-2026-12-21/README.md) tracks the new v3 round mix,
+captured v2 journals and focused JVM/build evidence. Compose screen instrumentation
+still needs an emulator run. Transfer/spatial/companion checkpoints
+remain planned.
 
 
 ---

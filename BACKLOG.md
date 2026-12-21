@@ -19,8 +19,11 @@ passed build, browser and Android instrumentation; distribution was skipped by i
 workflow gate. Keep the independent exact-pixel assertion. See the
 [complete local and hosted evidence](docs/ci-capture-2026-12-20/README.md).
 
-Then: P2 German syllable/rhyme work; P3 a separate four-word clothing pack with
-explicit Vocabulary and noun-number v1/v2 compatibility; P4 hear-then-act using
+P2 German word sound play is committed as `06d85f4`; acoustic offline voice review
+remains separate. P3 clothing, v3 noun-number mix and adult-led dressing screen are
+implemented locally and have passed focused JVM tests and app/test-APK builds.
+Actual v2 5/10 journal fixtures are captured and compatibility-tested. Compose
+screen tests still need an emulator run. P4 hear-then-act using
 existing instruction content; P5 spatial copying/paper companion; P6 broader
 movement/independence/turn-taking companions. The plan defines dependencies,
 acceptance, saved-state/audio semantics and a bounded first release.

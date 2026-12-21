@@ -16,7 +16,7 @@ class EverydayVocabularyTest {
         val expected=mapOf("home.box" to ("Box" to "Schachtel"),"home.brush" to ("Brush" to "Bürste"),
             "clothing.shoe" to ("Shoe" to "Schuh"),"body.tooth" to ("Tooth" to "Zahn"))
         assertEquals(expected.keys,VocabularyContent.everydayPack.items.map {it.id.value}.toSet())
-        assertEquals(26,VocabularyContent.categories.flatMap(VocabularyContent::items).map {it.id}.distinct().size)
+        assertEquals(30,VocabularyContent.categories.flatMap(VocabularyContent::items).map {it.id}.distinct().size)
         for(item in VocabularyContent.everydayPack.items) {
             val label=expected.getValue(item.id.value)
             assertEquals(label.first,item.text.speech.en);assertEquals(label.second,item.text.speech.de)
@@ -26,7 +26,7 @@ class EverydayVocabularyTest {
         }
         assertEquals("I brush my hair.",VocabularyContent.item(ContentId("home.brush")).example.speech.en)
         assertEquals("Ich ziehe meine Schuhe an.",VocabularyContent.item(ContentId("clothing.shoe")).example.speech.de)
-        assertEquals(4,VocabularyContent.categories.size)
+        assertEquals(5,VocabularyContent.categories.size)
     }
     @Test fun bothDirectionsCoverFourWordsBeforeRepeatingAndRestoreExactFiveAndTenRounds() {
         for(phase in listOf(VocabularyPhase.FIND,VocabularyPhase.NAME)) for(round in RoundLength.entries) for(seed in 0L..40L) {
