@@ -1,5 +1,15 @@
 # Current task — P3 clothing vocabulary — 2026-12-21
 
+## P4 continuation — Hear and try together — 2026-12-21
+
+P4 has begun locally after P3 commit `d556f7c` was pushed. The School Start hub
+now opens an unscored companion using the existing five classroom action cues and
+illustrations: visible cue, manual replay, optional picture model and a bilingual
+adult-led real-object suggestion. There is no physical success check or progress
+event. `./gradlew assembleDebug` passes. Focused route/layout verification and
+adult review of the real-object prompts remain. See
+[P4 implementation record](docs/hear-act-2026-12-21/README.md).
+
 P2 German syllable sound play was committed and pushed as `06d85f4`. The local
 P3 clothing slice is underway: four canonical clothing records and images, a
 separate Clothing category, revision 3/content 1.3 One and Many phrases with a

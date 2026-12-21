@@ -13,7 +13,7 @@ import com.bellfamily.bastischool.learning.schoolstart.SchoolStartContent
 import com.bellfamily.bastischool.ui.common.*
 
 @Composable
-fun SchoolStartHubScreen(language: ContentLanguage, onBag: () -> Unit, onHome: () -> Unit, onSoundPlay: () -> Unit = {}, onDressing: () -> Unit = {}, modifier: Modifier = Modifier) {
+fun SchoolStartHubScreen(language: ContentLanguage, onBag: () -> Unit, onHome: () -> Unit, onSoundPlay: () -> Unit = {}, onDressing: () -> Unit = {}, onHearAct: () -> Unit = {}, modifier: Modifier = Modifier) {
     val de=language==ContentLanguage.GERMAN
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp).testTag("school-start-hub"),
         verticalArrangement=Arrangement.spacedBy(16.dp)) {
@@ -26,6 +26,8 @@ fun SchoolStartHubScreen(language: ContentLanguage, onBag: () -> Unit, onHome: (
             Modifier.testTag("school-start-sound-play"))
         NativeActionButton(if(de) "Anziehen und Kleidung" else "Getting dressed", NativeActionRole.SECONDARY, onDressing,
             Modifier.testTag("school-start-dressing"))
+        NativeActionButton(if(de) "Hören und gemeinsam ausprobieren" else "Hear and try together", NativeActionRole.SECONDARY, onHearAct,
+            Modifier.testTag("school-start-hear-act"))
         NativeActionButton(if(de) "Zurück zum Start" else "Back home", NativeActionRole.NAVIGATION, onHome,
             Modifier.testTag("school-start-home"))
     }

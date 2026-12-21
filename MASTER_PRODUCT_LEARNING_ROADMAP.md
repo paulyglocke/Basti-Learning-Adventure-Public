@@ -451,7 +451,10 @@ and outstanding offline voice listening review. P3 clothing content, its first
 adult-led dressing activity and original artwork are now in progress; the [P3
 record](docs/clothing-vocabulary-2026-12-21/README.md) tracks the new v3 round mix,
 captured v2 journals and focused JVM/build evidence. Compose screen instrumentation
-still needs an emulator run. Transfer/spatial/companion checkpoints
+still needs an emulator run. P4 has started with the [Hear and try together
+companion](docs/hear-act-2026-12-21/README.md), reusing existing classroom cues,
+offering replay/picture models and leaving physical action unscored. Transfer/
+spatial/companion checkpoints
 remain planned.
 
 

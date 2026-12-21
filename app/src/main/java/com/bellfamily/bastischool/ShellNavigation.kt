@@ -7,7 +7,7 @@ import com.bellfamily.bastischool.learning.grammar.NounSay
 import com.bellfamily.bastischool.learning.grammar.NounSayPhase
 import com.bellfamily.bastischool.learning.grammar.NounSayState
 
-internal enum class ShellScreen { SCHOOL_START_HUB, SCHOOL_START_JOURNEY, SCHOOL_SOUND_PLAY, SCHOOL_DRESSING, HOME, OPTIONS, WEB, NOUN_NUMBER_LEARN, NOUN_NUMBER_PRACTICE, NOUN_NUMBER_SAY, LENGTH_ORDER, LENGTH_COMPARE, CONSERVATION_CHOOSER, CONSERVATION_GAME, NUMBER_STORIES_CHOOSER, NUMBER_STORIES_GAME, QUANTITY_CHANGE_CHOOSER, QUANTITY_CHANGE_GAME, PATTERN_CHOOSER, PATTERN_GAME, MEMORY_CHOOSER, MEMORY_GAME, VERB_LIBRARY, VERB_QUIZ, VERB_LESSON, BUILD_FIVE, BUILD_TEN, PREPOSITIONS, LETTERS, DAYS_SEASONS, SEASONS_CHOOSER, SEASONS, WILMA_CHOOSER, WILMA, VOCABULARY_CHOOSER, VOCABULARY, TELL_ME, FOLLOW_LEVELS, FOLLOW_INSTRUCTIONS, FOLLOW_TWO, FOLLOW_SCHOOL, FOLLOW_SCHOOL_ACTIONS, FOLLOW_SCHOOL_ACTION_SEQUENCE, FOLLOW_SCHOOL_ACTION_TRIPLE, FOLLOW_CLASSROOM_HELPER_BOARD, COLOURS_CHOOSER, COLOURS_EXPLORE, COLOURS_FIND, COLOURS_MATCH, COLOUR_SORT_FROM_CHOOSER, FOUR_COLOUR_SORT, COLOUR_SORT, RAINBOW_EXPLORE, RAINBOW_ORDER, HABITATS_CHOOSER, OCEAN_EXPLORE, WOODLAND_EXPLORE, UNDERGROUND_EXPLORE, FRESHWATER_EXPLORE, HABITAT_MATCH, ANIMAL_GROUPS, WASH_HANDS, SUBITISING, QUANTITY_MATCH, COMPARE_QUANTITY, NUMBER_ORDER, ADD_TOGETHER, ADD_CHALLENGE, SUBTRACTION, MIXED_ADDITION, MAKE_FIVE, COUNTING_TRAY, CLOCK, CLOCK_MAKE, MONTHS_CHOOSER, MONTHS, MONTHS_FIND, MONTHS_RELATIONS, MONTHS_MISSING, MONTHS_BETWEEN, MONTHS_BETWEEN_WHEEL, MONTHS_BUILD_YEAR_LEVELS, MONTHS_BUILD_YEAR, MONTHS_BUILD_YEAR_FOUR, MONTHS_SEASONS, MONTHS_SEASONS_WHEEL }
+internal enum class ShellScreen { SCHOOL_START_HUB, SCHOOL_START_JOURNEY, SCHOOL_SOUND_PLAY, SCHOOL_DRESSING, SCHOOL_HEAR_ACT, HOME, OPTIONS, WEB, NOUN_NUMBER_LEARN, NOUN_NUMBER_PRACTICE, NOUN_NUMBER_SAY, LENGTH_ORDER, LENGTH_COMPARE, CONSERVATION_CHOOSER, CONSERVATION_GAME, NUMBER_STORIES_CHOOSER, NUMBER_STORIES_GAME, QUANTITY_CHANGE_CHOOSER, QUANTITY_CHANGE_GAME, PATTERN_CHOOSER, PATTERN_GAME, MEMORY_CHOOSER, MEMORY_GAME, VERB_LIBRARY, VERB_QUIZ, VERB_LESSON, BUILD_FIVE, BUILD_TEN, PREPOSITIONS, LETTERS, DAYS_SEASONS, SEASONS_CHOOSER, SEASONS, WILMA_CHOOSER, WILMA, VOCABULARY_CHOOSER, VOCABULARY, TELL_ME, FOLLOW_LEVELS, FOLLOW_INSTRUCTIONS, FOLLOW_TWO, FOLLOW_SCHOOL, FOLLOW_SCHOOL_ACTIONS, FOLLOW_SCHOOL_ACTION_SEQUENCE, FOLLOW_SCHOOL_ACTION_TRIPLE, FOLLOW_CLASSROOM_HELPER_BOARD, COLOURS_CHOOSER, COLOURS_EXPLORE, COLOURS_FIND, COLOURS_MATCH, COLOUR_SORT_FROM_CHOOSER, FOUR_COLOUR_SORT, COLOUR_SORT, RAINBOW_EXPLORE, RAINBOW_ORDER, HABITATS_CHOOSER, OCEAN_EXPLORE, WOODLAND_EXPLORE, UNDERGROUND_EXPLORE, FRESHWATER_EXPLORE, HABITAT_MATCH, ANIMAL_GROUPS, WASH_HANDS, SUBITISING, QUANTITY_MATCH, COMPARE_QUANTITY, NUMBER_ORDER, ADD_TOGETHER, ADD_CHALLENGE, SUBTRACTION, MIXED_ADDITION, MAKE_FIVE, COUNTING_TRAY, CLOCK, CLOCK_MAKE, MONTHS_CHOOSER, MONTHS, MONTHS_FIND, MONTHS_RELATIONS, MONTHS_MISSING, MONTHS_BETWEEN, MONTHS_BETWEEN_WHEEL, MONTHS_BUILD_YEAR_LEVELS, MONTHS_BUILD_YEAR, MONTHS_BUILD_YEAR_FOUR, MONTHS_SEASONS, MONTHS_SEASONS_WHEEL }
 internal enum class BackAction { SCHOOL_START_HUB, EXIT, HOME_ROOT, CLOSE_OPTIONS, LEGACY, NOUN_NUMBER_LEARN, VERB_RETURN, CONSERVATION_CHOOSER, NUMBER_STORIES_CHOOSER, QUANTITY_CHANGE_CHOOSER, PATTERN_CHOOSER, MEMORY_CHOOSER, NATIVE_HOME, DAYS_HUB, SEASONS_CHOOSER, WILMA_CHOOSER, VOCABULARY_CHOOSER, COLOURS_CHOOSER, HABITATS_CHOOSER, ANIMALS_CATEGORY, CLOCK_AREA, MONTHS_AREA, FOLLOW_LEVELS }
 
 /** Options is an overlay on one destination, never another entry in a growing stack. */
@@ -32,11 +32,12 @@ internal data class ShellNavigation(
     val nounSayRevealed: Boolean = false,
     val schoolStart: SchoolStartState = SchoolStartState(),
     val soundPlayWord: String = "school.book",
-    val dressingWord: String = "clothing.sock"
+    val dressingWord: String = "clothing.sock",
+    val hearActAction: String = "school_action.book_desk"
 ) {
     val backAction: BackAction get() = when (screen) {
         ShellScreen.SCHOOL_START_HUB -> BackAction.NATIVE_HOME
-        ShellScreen.SCHOOL_START_JOURNEY, ShellScreen.SCHOOL_SOUND_PLAY, ShellScreen.SCHOOL_DRESSING -> BackAction.SCHOOL_START_HUB
+        ShellScreen.SCHOOL_START_JOURNEY, ShellScreen.SCHOOL_SOUND_PLAY, ShellScreen.SCHOOL_DRESSING, ShellScreen.SCHOOL_HEAR_ACT -> BackAction.SCHOOL_START_HUB
         ShellScreen.HOME -> if (homePage == "home") BackAction.EXIT else BackAction.HOME_ROOT
         ShellScreen.OPTIONS -> BackAction.CLOSE_OPTIONS
         ShellScreen.WEB -> BackAction.LEGACY
@@ -179,6 +180,8 @@ internal data class ShellNavigation(
     fun openSchoolBag() = ShellNavigation(ShellScreen.SCHOOL_START_JOURNEY)
     fun openSchoolSoundPlay() = ShellNavigation(ShellScreen.SCHOOL_SOUND_PLAY)
     fun openSchoolDressing() = ShellNavigation(ShellScreen.SCHOOL_DRESSING)
+    fun openSchoolHearAct() = ShellNavigation(ShellScreen.SCHOOL_HEAR_ACT)
+    fun selectHearActAction(id: String) = if (screen == ShellScreen.SCHOOL_HEAR_ACT && com.bellfamily.bastischool.learning.schoolstart.HearActContent.ids.any { it.value == id }) copy(hearActAction = id) else this
     fun selectSchoolDressingWord(id: String) = if (screen == ShellScreen.SCHOOL_DRESSING &&
         com.bellfamily.bastischool.learning.schoolstart.DressingContent.words.any { it.value == id }) copy(dressingWord = id) else this
     fun selectSchoolSoundWord(id: String) = if (screen == ShellScreen.SCHOOL_SOUND_PLAY &&
@@ -205,7 +208,7 @@ internal data class ShellNavigation(
 
     companion object {
         val modes = setOf("verbs", "count", "math", "positions", "letters", "time", "mixed", "verbExplorer")
-        fun restore(screen: String?, origin: String?, mode: String?, session: String?, homePage: String? = null, verbId: String? = null, memoryMode: String? = null, memoryPairs: Int = 2, patternLevel: String? = null, quantityMode: String? = null, quantityLimit: Int = 5, storyMode: String? = null, storyLimit: Int = 5, conservationLimit: Int = 5, nounNumberWord: String? = null, nounNumberCount: Int = 2, nounSayPhase: String? = null, nounSayRevealed: Boolean = false, schoolStartVersion: Int = 0, schoolStartPack: String? = null, schoolStartWord: String? = null, schoolStartStage: String? = null, schoolStartRevealed: Boolean = false, soundPlayWord: String? = null, dressingWord: String? = null): ShellNavigation {
+        fun restore(screen: String?, origin: String?, mode: String?, session: String?, homePage: String? = null, verbId: String? = null, memoryMode: String? = null, memoryPairs: Int = 2, patternLevel: String? = null, quantityMode: String? = null, quantityLimit: Int = 5, storyMode: String? = null, storyLimit: Int = 5, conservationLimit: Int = 5, nounNumberWord: String? = null, nounNumberCount: Int = 2, nounSayPhase: String? = null, nounSayRevealed: Boolean = false, schoolStartVersion: Int = 0, schoolStartPack: String? = null, schoolStartWord: String? = null, schoolStartStage: String? = null, schoolStartRevealed: Boolean = false, soundPlayWord: String? = null, dressingWord: String? = null, hearActAction: String? = null): ShellNavigation {
             if (screen == null) return ShellNavigation()
             val destination = ShellScreen.entries.firstOrNull { it.name == screen }
                 ?: return ShellNavigation(recoveryFailed = true)
@@ -238,10 +241,13 @@ internal data class ShellNavigation(
             val dressingRoute = destination == ShellScreen.SCHOOL_DRESSING || destination == ShellScreen.OPTIONS && parent == ShellScreen.SCHOOL_DRESSING
             val selectedDressingWord = dressingWord ?: "clothing.sock"
             if (dressingRoute && com.bellfamily.bastischool.learning.schoolstart.DressingContent.words.none { it.value == selectedDressingWord }) return ShellNavigation(recoveryFailed=true)
+            val hearActRoute = destination == ShellScreen.SCHOOL_HEAR_ACT || destination == ShellScreen.OPTIONS && parent == ShellScreen.SCHOOL_HEAR_ACT
+            val selectedHearAct = hearActAction ?: "school_action.book_desk"
+            if (hearActRoute && com.bellfamily.bastischool.learning.schoolstart.HearActContent.ids.none { it.value == selectedHearAct }) return ShellNavigation(recoveryFailed=true)
             val schoolJourney = destination == ShellScreen.SCHOOL_START_JOURNEY || destination == ShellScreen.OPTIONS && parent == ShellScreen.SCHOOL_START_JOURNEY
             val school = if(schoolJourney) SchoolStartFlow.restore(schoolStartVersion,schoolStartPack,schoolStartWord,schoolStartStage,schoolStartRevealed)
                 ?: return ShellNavigation(recoveryFailed=true) else SchoolStartState()
-            val route = ShellNavigation(destination, parent, mode ?: "verbs", verbId=verbId, schoolStart=school, soundPlayWord=if(soundPlayRoute)soundWord else "school.book", dressingWord=if(dressingRoute)selectedDressingWord else "clothing.sock",
+            val route = ShellNavigation(destination, parent, mode ?: "verbs", verbId=verbId, schoolStart=school, soundPlayWord=if(soundPlayRoute)soundWord else "school.book", dressingWord=if(dressingRoute)selectedDressingWord else "clothing.sock", hearActAction=if(hearActRoute)selectedHearAct else "school_action.book_desk",
                 nounSayPhase=if(sayRoute)NounSayPhase.entries.single { it.key == nounSayPhase }else NounSayPhase.ONE,
                 nounSayRevealed=sayRoute && nounSayRevealed,
                 nounNumberWord=if(nounNumberRoute)requireNotNull(nounNumberWord)else "food.banana", nounNumberCount=if(nounNumberRoute)nounNumberCount else 2,
