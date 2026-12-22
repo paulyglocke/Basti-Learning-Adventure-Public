@@ -1236,3 +1236,13 @@ short/large-text keyboard controls and equal source/work geometry. Existing Patt
 Builder IDs/journals remain compatible after sharing the shape renderer. Current
 results and remaining physical/assistive/audio checks are recorded in the
 [implementation review](docs/spatial-copy-2026-12-22/README.md).
+
+## Adult-led companions — P6 — 2026-12-22
+
+Check all five canonical-art ideas and five reused phrases, hidden model semantics,
+silent Reveal/restore, chosen pause/resume, stale state/language callbacks and lazy
+Off audio. Assert exact saved task fields through actual Options/background/
+recreation and preserve existing Vocabulary/journal/progress bytes. Exercise EN/DE,
+large text, keyboard/56dp actions and the shared bag Do together presenter. Final
+scope/results and separate physical/child/assistive/voice acceptance live in the
+[implementation review](docs/together-companions-2026-12-22/README.md).

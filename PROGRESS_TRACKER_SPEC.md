@@ -497,3 +497,11 @@ The separate journal durably retains pending events and deduplicates attempt and
 5/10 completion identities. Opening the companion does not infer parent-help use
 or successful motor/physical execution. No handwriting/readiness/recall score is
 introduced. [Implementation and evidence](docs/spatial-copy-2026-12-22/README.md).
+
+## Try together is unscored — P6 — 2026-12-22
+
+Companion navigation, model reveal, phrase listening, pause/resume and Finish are
+browsing actions. They emit no attempts, completion, parent observation, readiness
+or motor/attention evidence. Android saved-task state retains visible choices only.
+Existing Helpful Phrases recognition evidence keeps its prior meaning/identity;
+role-play does not change it. [Review](docs/together-companions-2026-12-22/README.md).

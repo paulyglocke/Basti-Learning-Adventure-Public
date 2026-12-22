@@ -456,7 +456,10 @@ companion](docs/hear-act-2026-12-21/README.md) reuses existing classroom cues,
 offers replay/picture models and leaves physical action unscored. P5 now adds
 [spatial copying](docs/spatial-copy-2026-12-22/README.md): small two-/three-shape
 2×2 models, reversible on-screen construction, checked arrangement evidence and
-an unscored adult-led paper/block invitation. Broader P6 companions remain planned.
+an unscored adult-led paper/block invitation. P6 now adds
+[adult-led companions](docs/together-companions-2026-12-22/README.md) for comfortable
+movement, dressing, packing, tidying, turn-taking and a chosen quiet break/return,
+with canonical helpful-phrase role-play and no inferred physical success.
 
 
 ---

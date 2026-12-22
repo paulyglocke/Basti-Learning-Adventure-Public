@@ -653,3 +653,13 @@ and explicit Next control assessment/continuation. Both labelled 2×2 grids stay
 aligned at equal scale, with a scrolling page for short/large-text windows.
 A separate unscored adult-led paper/block invitation never requires confirmation
 of physical performance. [Scope and acceptance](docs/spatial-copy-2026-12-22/README.md).
+
+## Try together — P6 — 2026-12-22
+
+School Start → Try together offers five optional real-world ideas, helpful-phrase
+role-play and separately revealed/listened adult examples. A chosen quiet break
+has no timer; Resume restores exact idea/phrase/model visibility. Finish/system
+Back return to the hub. Options/language/recreation restore silently. Next idea
+cycles without checking physical participation or creating a completion. The
+scrolling layout retains full labels and keyboard controls. Bag Do together shares
+the small invitation/listen presenter. [Review](docs/together-companions-2026-12-22/README.md).

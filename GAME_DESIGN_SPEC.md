@@ -1708,3 +1708,12 @@ spatial arrangement, including empty cells. Wrong work stays intact; solved work
 waits for Next. Deterministic short/long rounds have separate durable evidence from
 Pattern Builder. Off-screen paper/block play is adult-led and unscored.
 [Scope and review](docs/spatial-copy-2026-12-22/README.md).
+
+## Adult-led companions — P6 — 2026-12-22
+
+Try together offers optional movement/practical-life/turn-taking ideas and helpful
+phrase role-play. Different speech/gestures, watching, passing and stopping remain
+valid. A chosen quiet break returns to the same idea without a timer. Navigation
+and model use do not imply observed performance or completion. The bag journey
+and new companion share an invitation/listen card rather than an assessment engine.
+[Review](docs/together-companions-2026-12-22/README.md).

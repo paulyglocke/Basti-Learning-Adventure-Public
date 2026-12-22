@@ -1035,3 +1035,13 @@ Leaving, backgrounding and language changes cancel ownership; a late worker resu
 cannot speak into a different visibility/language epoch. Off never constructs the
 engine. Position/shape semantics and visible models retain a usable visual/shared
 fallback. [Review and voice-acceptance limits](docs/spatial-copy-2026-12-22/README.md).
+
+## Try together — P6 — 2026-12-22
+
+Companion invitations, optional adult models and canonical helpful phrases use
+manual owned requests under All/Questions/Off. Entry, Reveal and break Resume stay
+silent. Requests validate the complete displayed state and expected language;
+paused work can speak only the pause invitation. Card/phrase/reveal/visibility/
+language changes cancel prior ownership and reject late results. Off stays lazy;
+voice failure retains read-together content. The shared bag companion presenter
+keeps the existing bag speech policy. [Review](docs/together-companions-2026-12-22/README.md).

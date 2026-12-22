@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bellfamily.bastischool.SchoolStartTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-22T11:07:17" hostname="Paul-Bell.local" time="0.051">
+  <properties/>
+  <testcase name="flowNeverRequiresSpeakingAndResetsModelsOnWordAndStageChanges" classname="com.bellfamily.bastischool.SchoolStartTest" time="0.021"/>
+  <testcase name="allFourWordsUseCanonicalRecordsAndReviewedIndependentBilingualLanguage" classname="com.bellfamily.bastischool.SchoolStartTest" time="0.017"/>
+  <testcase name="staleAndDoubleActionsCannotAdvanceAnotherDisplayedStageOrOptions" classname="com.bellfamily.bastischool.SchoolStartTest" time="0.01"/>
+  <testcase name="exactBoundedJourneyRestorationIncludesOptionsAndRejectsInvalidCombinations" classname="com.bellfamily.bastischool.SchoolStartTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

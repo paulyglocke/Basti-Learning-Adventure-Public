@@ -1,3 +1,31 @@
+# Current task — P6 adult-led companions — 2026-12-22
+
+Started from clean `main` at pushed P5 commit `c9744a1`. P6 now has a local
+Try together / Gemeinsam ausprobieren route under School Start: five optional
+movement/dressing/packing/tidying/turn-taking ideas, canonical helpful phrases,
+hidden optional adult models, and a chosen quiet break returning to the exact idea.
+No assessment, observations or progress events. Bag Do together and P6 share the
+small `CompanionCard` presenter; existing canonical artwork/content are reused.
+
+Versioned typed Android task state retains idea/phrase/reveal/pause through Options,
+language and recreation. Manual owned audio is lazy, silent on restoration/reveal,
+and guards current state/language; all existing assessed journals stay separate.
+[Implementation and evidence](docs/together-companions-2026-12-22/README.md).
+
+Validation complete: focused JVM 26/26; full JVM 802/802; targeted API 35 30/30
+(nine new companion, twenty existing bag owner/route/layout and startup); both debug
+APKs and lint pass (0 errors, 8 existing warnings, 2 informational). Eighteen genuine
+PNGs match device hashes; five visually reviewed. Installed APKs match recorded
+builds, and source/APKs remained unchanged during runtime checks. Only owned
+`Basti_Spatial_20261222` from P5 was used; it is now closed. Exact existing
+Vocabulary/progress bytes are preserved in both language route cases. Owner
+authorized committing and pushing P6 with its validation artifacts; Git history
+and remote status record delivery. Keep physical/child/assistive/audible and
+signed-upgrade acceptance separate. Parallel progress recovery/history/resource
+maintenance and the earlier P2–P5 acceptance gaps remain distinct follow-ups.
+
+---
+
 # Current task — P5 Spatial Copying — 2026-12-22
 
 Resumed from clean, fetched `main` at `cf0a1bf`. P2/P3/P4 are pushed as

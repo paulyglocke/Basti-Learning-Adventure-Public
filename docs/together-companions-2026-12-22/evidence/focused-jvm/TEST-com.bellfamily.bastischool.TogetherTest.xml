@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bellfamily.bastischool.TogetherTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-22T11:07:17" hostname="Paul-Bell.local" time="0.022">
+  <properties/>
+  <testcase name="breakAndReturnKeepExactCardPhraseAndModelAndDoNotRequireFinishingOrSpeaking" classname="com.bellfamily.bastischool.TogetherTest" time="0.001"/>
+  <testcase name="fiveBoundedCardsReuseCanonicalArtWordsAndAllFiveHelpfulPhrases" classname="com.bellfamily.bastischool.TogetherTest" time="0.001"/>
+  <testcase name="audioIsManualHiddenModelsNeverSpeakAndOffNeverAllocatesAnEngine" classname="com.bellfamily.bastischool.TogetherTest" time="0.013"/>
+  <testcase name="everySavedCombinationRestoresInTheActivityAndOptionsAndInvalidNewDataFailsSafely" classname="com.bellfamily.bastischool.TogetherTest" time="0.005"/>
+  <testcase name="staleOrRepeatedActionsCannotRevealAnotherCardOrAdvanceFromOptions" classname="com.bellfamily.bastischool.TogetherTest" time="0.0"/>
+  <testcase name="changedLanguageVisibilityAndLateSpeechResultsCannotLeakAcrossCards" classname="com.bellfamily.bastischool.TogetherTest" time="0.001"/>
+  <testcase name="changingIdeasResetsOnlyTheNewIdeasModelAndDefaultPhraseWhileNextIsOptionalAndCyclic" classname="com.bellfamily.bastischool.TogetherTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

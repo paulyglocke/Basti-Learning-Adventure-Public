@@ -292,6 +292,10 @@ No camera, medical screening, readiness percentage or inferred motor/attention
 diagnosis is in scope. Parent observations, if later saved, need a separate clearly
 typed meaning and must not be imported into scored attempts.
 
+The local [P6 starter review](../together-companions-2026-12-22/README.md) records
+five optional ideas, canonical phrase role-play, chosen pause/resume and the shared
+bag/P6 companion presenter, with validation and remaining real-world acceptance.
+
 ## Parallel maintenance needed for sustainable delivery
 
 | Work | Planned change | Boundary / proof |

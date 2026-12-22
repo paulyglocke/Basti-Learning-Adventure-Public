@@ -704,3 +704,12 @@ Both 5/10 plans alternate counts, use unique layouts and freeze exact targets.
 An answer identifies all four cells, including empties; this is spatial copying,
 not a pattern-rule or colour-label alias. Canonical shape identities and bilingual
 names are shared with Pattern Builder. [Implementation record](docs/spatial-copy-2026-12-22/README.md).
+
+## Adult-led companions — P6 — 2026-12-22
+
+Five stable companion keys (`move`, `dress`, `pack`, `tidy`, `turns`) reference
+existing parrot/sock/bag/book/action illustrations and canonical language models.
+All five `school_phrase.*` records are reused directly. Authored EN/DE invitations
+accept different spoken/gestured responses and optional participation. They have
+no correct-answer map or inferred physical success. Versioned saved-task fields
+validate idea/phrase membership. [Review](docs/together-companions-2026-12-22/README.md).

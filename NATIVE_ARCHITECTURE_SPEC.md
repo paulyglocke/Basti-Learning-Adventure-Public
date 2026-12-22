@@ -1068,3 +1068,12 @@ waits for child-controlled continuation and shared event acknowledgement. The
 support and visible helper state. `LearningShape`/`ShapePicture` are now shared with
 Pattern Builder through its compatible `PatternShape` alias. Existing journals
 and progress schema stay unchanged. [Scope and validation](docs/spatial-copy-2026-12-22/README.md).
+
+## Adult-led companions — P6 — 2026-12-22
+
+`TogetherContent` references existing art, bag/dressing models and canonical School
+Skills phrases. A bounded pure flow retains idea/phrase/model visibility/pause in
+versioned shell Bundle state. `TogetherViewModel` owns manual lazy speech only;
+there is no journal/progress/observation dependency. `CompanionCard` is shared with
+the existing bag Do together stage without changing its tags/readiness/audio policy.
+[Scope and verification](docs/together-companions-2026-12-22/README.md).

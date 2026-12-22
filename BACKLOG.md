@@ -24,11 +24,13 @@ remains separate. P3 clothing, v3 noun-number mix and adult-led dressing screen 
 committed as `d556f7c`; focused JVM tests and app/test-APK builds passed. Actual v2
 5/10 journal fixtures are captured and compatibility-tested. Compose screen tests
 still need an emulator run. P4 is committed as `cf0a1bf`; layout/route checks and adult prompt review remain.
-P5 spatial copying now has a local implementation with a separate durable checked-
+P5 spatial copying is pushed as `c9744a1`, with a separate durable checked-
 arrangement activity and an unscored paper/block companion; its
 [review](docs/spatial-copy-2026-12-22/README.md) records current verification.
-P6 broader movement/independence/turn-taking companions remains planned. The plan
-defines dependencies, acceptance and saved-state/audio semantics.
+P6 now has a local five-idea Try together companion with role-play/helpful phrases
+and chosen break/return. Its [review](docs/together-companions-2026-12-22/README.md)
+tracks verification and remaining acceptance. The plan defines dependencies,
+acceptance and saved-state/audio semantics.
 
 Run typed progress recovery/history lifetime/export design, asset budgets and
 small shell/CI/documentation improvements alongside learning delivery. They are

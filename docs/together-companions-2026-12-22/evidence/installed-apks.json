@@ -1,0 +1,14 @@
+[
+  {
+    "package": "com.bellfamily.bastischool",
+    "path": "/data/app/~~YFPH7PBEYoX9vt1mN-Ns4w==/com.bellfamily.bastischool-7fnSXBJYKzgiewpiK-E2pA==/base.apk",
+    "sha256": "2a685c921197acfbd6086ece571ee1d607459f20a984cc8ae9e39149791fa902",
+    "matchesLocal": true
+  },
+  {
+    "package": "com.bellfamily.bastischool.test",
+    "path": "/data/app/~~i43Oqcb4V52z5W7XUTNfXA==/com.bellfamily.bastischool.test-u4LXw7qnmBnMPJ9WpSad9g==/base.apk",
+    "sha256": "505fff5c14ecf80b9b63a1bb90b2703e5902c7f01fcba2d5b627ac6f1821062e",
+    "matchesLocal": true
+  }
+]

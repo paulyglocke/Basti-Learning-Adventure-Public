@@ -1,0 +1,24 @@
+{
+  "matchesDevice": true,
+  "count": 18,
+  "sha256": {
+    "together-layout-en-tabletlandscape-10.png": "6ba9925fb63dce12b2e2bca79a8480f3fb868c29b6e5ca21eade8b996cb6870f",
+    "together-production-de-model.png": "7b4934c64c358821c430aed46b03b5e21b712af0a88a1c71f0e6117ed405967a",
+    "together-production-de-idea.png": "c7b6e23bcc1307d3da5c44e8b126d588f2a60329da4c5eec0a93724041b7ef8f",
+    "together-production-en-pause.png": "12ff1eb26a2943ff0fe963e6b960b8715c7b8e0cd145e8a2e4fade34a750d097",
+    "together-layout-de-phone-20-idea.png": "cd9532dfeb72ae948d7ffa86cdee3247200b5740293748957801a651fc6997ae",
+    "together-layout-en-short-10-idea.png": "f85d0919db08ef401fb9d611a639d4f74f717faa62ab56597a6b3099e594e623",
+    "together-layout-de-tabletportrait-20-idea.png": "5a6d5c0f6bad0058d4a96d267fe6b9d072f1a9ad7b1c2f98fd9e351b36b3e64f",
+    "together-production-en-idea.png": "ee44527aed7d9a9cdcc1873235480eecce6034fee56a62098f28f021851e3233",
+    "together-layout-de-short-20.png": "d0c4458759d867819c5371003798400c6de71a858a2f75097a0cb7b80f38d995",
+    "together-layout-de-phone-20.png": "88f6bba4b0b2679fa2bc3d9f2b0fd577b4946b764e37d5556db1acb0698f0dbc",
+    "together-layout-en-tabletlandscape-10-idea.png": "4403a48376f56dc15c862ac1eac0e7fa78d25d0eff674dd950a70abdbf795c56",
+    "together-production-en-model.png": "f9d1da05486e8fe430a26896e1b127224ef5c4a3be37ef0aebb065ea7d867e64",
+    "together-layout-de-tabletportrait-20.png": "1a44c7c891bcd62066e8130caf3e9b502b5750e0bc0e4ac5a4289e87a48843b5",
+    "together-layout-en-short-10.png": "874a5344e1da7b49d8bffd0a08252af2ad947c49e6612d49a342f96ca5edf3ff",
+    "together-layout-en-phone-10.png": "d5d438561ba55435e347efc76897f65c9815f6026dba151eef68534ecc1c122b",
+    "together-production-de-pause.png": "7225b8f60c3d8ab1b1f83168f7ac23ad55ece252d5a8e812734108bd9e1b140c",
+    "together-layout-en-phone-10-idea.png": "cc12bbb5fd7c849013fa26621227d78473a366609b64e42b8eeabafbecf22d47",
+    "together-layout-de-short-20-idea.png": "87dbce8e782b2e17df200c04899186c386180695abeca1323807d6cbd2ea5f11"
+  }
+}

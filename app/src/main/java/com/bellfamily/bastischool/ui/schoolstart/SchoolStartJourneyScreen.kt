@@ -50,9 +50,13 @@ fun SchoolStartJourneyScreen(state: SchoolStartState, language: ContentLanguage,
         }
         if(audioFailed) NativeSupportMessage(t("Speech is unavailable. You can keep exploring. Check installed offline voices.",
             "Die Sprachausgabe ist nicht verfügbar. Du kannst weiter entdecken. Prüfe installierte Offline-Stimmen."))
-        Text(SchoolStartContent.instruction(state).display[language], Modifier.fillMaxWidth().testTag("school-start-prompt"), style=MaterialTheme.typography.titleMedium)
-        NativeActionButton(t("Listen again", "Noch einmal anhören"), NativeActionRole.SECONDARY, {if(ready)onInstruction()},
-            Modifier.testTag("school-start-listen"), ready)
+        if(state.stage==SchoolStartStage.TOGETHER) CompanionCard(SchoolStartContent.instruction(state).display[language], language,
+            {if(ready)onInstruction()}, enabled=ready, promptTag="school-start-prompt", listenTag="school-start-listen")
+        else {
+            Text(SchoolStartContent.instruction(state).display[language], Modifier.fillMaxWidth().testTag("school-start-prompt"), style=MaterialTheme.typography.titleMedium)
+            NativeActionButton(t("Listen again", "Noch einmal anhören"), NativeActionRole.SECONDARY, {if(ready)onInstruction()},
+                Modifier.testTag("school-start-listen"), ready)
+        }
         if(state.stage==SchoolStartStage.LISTEN || state.stage==SchoolStartStage.SAY && state.revealed) {
             NativeSupportMessage(word.model.display[language], Modifier.fillMaxWidth().testTag("school-start-model"))
             NativeActionButton(t("Hear the sentence", "Satz anhören"), NativeActionRole.SECONDARY, {if(ready)onModel()},

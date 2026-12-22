@@ -237,3 +237,10 @@ outline through the shared native `ShapePicture` renderer. Source and work cells
 have equal dimensions; each shape retains the same fixed 48dp drawing bounds when
 moved. Labels/selection borders supplement geometry without colour discrimination,
 emoji or new raster artwork. [Review](docs/spatial-copy-2026-12-22/README.md).
+
+## Adult-led companions — P6 — 2026-12-22
+
+Reuse the existing parrot action thumbnail, canonical sock/bag/book pictures and
+book/shelf action illustration. They are passive cues for the adult-led invitation,
+with canonical labels and text/audio alternatives; no new raster art or countable
+objects were added. [Review](docs/together-companions-2026-12-22/README.md).

@@ -1,0 +1,17 @@
+{
+  "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "505fff5c14ecf80b9b63a1bb90b2703e5902c7f01fcba2d5b627ac6f1821062e",
+  "app/build/outputs/apk/debug/app-debug.apk": "2a685c921197acfbd6086ece571ee1d607459f20a984cc8ae9e39149791fa902",
+  "app/src/androidTest/java/com/bellfamily/bastischool/TogetherLayoutTest.kt": "34012ceb009cc882d9a378996ba124ad69c9eb05f8ae4aa0a53df927cf984a1e",
+  "app/src/androidTest/java/com/bellfamily/bastischool/TogetherOwnerTest.kt": "d8cd0c7d36434a8cb059799f8b0d9587552974c719eb5f4958628b3c618b7b50",
+  "app/src/androidTest/java/com/bellfamily/bastischool/TogetherRouteTest.kt": "680ea8f93a5088531bbb627f65ebfe75a736610a93da9c15911e82384bd3e388",
+  "app/src/main/java/com/bellfamily/bastischool/MainActivity.kt": "86550b4ed1847bca827385def3ad06c41b5c3e96e20291e3c4cb598ff6f8a26e",
+  "app/src/main/java/com/bellfamily/bastischool/ShellNavigation.kt": "253726cb2d9f6db60c4599c5db9fd59ca3730017878f7ea2f15b1be3afcbe7c0",
+  "app/src/main/java/com/bellfamily/bastischool/learning/schoolstart/TogetherAudio.kt": "d5ae5ed84239820d6e1ed5acd7882fc897e72bd53332864c1e2026d495796878",
+  "app/src/main/java/com/bellfamily/bastischool/learning/schoolstart/TogetherContent.kt": "14897dea1c367dd24dad26a05417709fa52f896d81fd3cee9203cf439884874a",
+  "app/src/main/java/com/bellfamily/bastischool/ui/common/CompanionCard.kt": "a8f166298f099b78acfd4320a08afd59673bf057c6c3bd751d6cd088b914d0b0",
+  "app/src/main/java/com/bellfamily/bastischool/ui/schoolstart/SchoolStartHubScreen.kt": "8237e02e6035be4261c08d6df7b66fe1f71149ce12030a98227cd705984ef776",
+  "app/src/main/java/com/bellfamily/bastischool/ui/schoolstart/SchoolStartJourneyScreen.kt": "31e3be1bbe7ebaa212940393986467d55a833c9b15527e4af6ba85ca8019c2ea",
+  "app/src/main/java/com/bellfamily/bastischool/ui/schoolstart/TogetherScreen.kt": "68aea1ef90167ce778aef246205684f5071df0e5d9bc8d02c7eb1e70c121a30f",
+  "app/src/main/java/com/bellfamily/bastischool/ui/schoolstart/TogetherViewModel.kt": "6b39058cf2b1b7e6f6335f545bcc570e62af38c9a685531208ff2eccd48ce3ec",
+  "app/src/test/java/com/bellfamily/bastischool/TogetherTest.kt": "332b73a5fb178e45a70f85799cf0c58931c8ddd0f855fa1c70cacea6c7eeb48f"
+}
