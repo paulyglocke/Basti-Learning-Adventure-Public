@@ -1024,3 +1024,14 @@ essential artwork. OFF never allocates its engine. Options, hiding, background,
 word/stage/reveal/language changes and disposal cancel pending/active audio.
 Restoration and return are silent. No speech recording or grading is introduced.
 [Review](docs/school-start-2026-12-18/README.md).
+
+## Spatial Copying — 2026-12-22
+
+The independent copying owner uses the shared lazy controller with normal
+All/Questions/Off behavior. Fresh rounds may narrate the authored EN/DE interaction
+prompt; restored work is silent. Replay reads the current task/solved/completed
+phase or an explicitly opened companion. Help and companion listening are manual.
+Leaving, backgrounding and language changes cancel ownership; a late worker result
+cannot speak into a different visibility/language epoch. Off never constructs the
+engine. Position/shape semantics and visible models retain a usable visual/shared
+fallback. [Review and voice-acceptance limits](docs/spatial-copy-2026-12-22/README.md).

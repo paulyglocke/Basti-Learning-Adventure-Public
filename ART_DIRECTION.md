@@ -229,3 +229,11 @@ baked into the images. Full built-in imagegen prompt set, intended senses and
 source paths: [artwork provenance](docs/vocabulary-expansion-2026-12-18/artwork/README.md).
 All four originals were visually reviewed; child/physical recognition remains a
 separate check. [App review](docs/vocabulary-expansion-2026-12-18/README.md).
+
+## Spatial Copying — 2026-12-22
+
+Reuse Pattern Builder's circle, square and triangle in the same blue fill/dark
+outline through the shared native `ShapePicture` renderer. Source and work cells
+have equal dimensions; each shape retains the same fixed 48dp drawing bounds when
+moved. Labels/selection borders supplement geometry without colour discrimination,
+emoji or new raster artwork. [Review](docs/spatial-copy-2026-12-22/README.md).

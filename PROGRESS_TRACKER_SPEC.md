@@ -486,3 +486,14 @@ explicit task definitions; no isolated readiness score or medical screening mode
 The journey cannot mutate Vocabulary selection or its existing journals. Hidden
 Vocabulary language reconciliation is deferred until that activity returns.
 [Review and preservation checks](docs/school-start-2026-12-18/README.md).
+
+## Spatial Copying evidence — 2026-12-22
+
+`activity.reasoning.spatial_copy` revision 1/content 1.1 writes only explicit checked
+arrangements to `skill.reasoning.spatial.copy_2x2` in `context.spatial_copy.shapes`.
+The full model remains visible, so evidence conservatively carries `hint=true`.
+Moving, selection, Undo and Help/companion navigation do not create attempts.
+The separate journal durably retains pending events and deduplicates attempt and
+5/10 completion identities. Opening the companion does not infer parent-help use
+or successful motor/physical execution. No handwriting/readiness/recall score is
+introduced. [Implementation and evidence](docs/spatial-copy-2026-12-22/README.md).

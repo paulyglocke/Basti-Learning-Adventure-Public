@@ -1224,3 +1224,15 @@ capture regression on the unchanged baseline: one of 121 emulator cases failed.
 The [investigation](docs/ci-capture-2026-12-20/README.md) retains the original hosted
 reports. Its exact timing cause and a focused fix remain pending; the 54 local
 School Start/Vocabulary/Home cases do not include that capture regression.
+
+## Spatial Copying — 2026-12-22
+
+Protect deterministic balanced 5/10 targets, intentional empty positions, reversible
+placement/movement/swap/removal/Undo, changed explicit checks and stale-action
+rejection. Verify exact board/selection/helper/history restoration, uncertain and
+concurrent journal writes, corruption preservation and idempotent progress delivery.
+Exercise lazy Off audio ownership, hidden-result silence, EN/DE Options/recreation,
+short/large-text keyboard controls and equal source/work geometry. Existing Pattern
+Builder IDs/journals remain compatible after sharing the shape renderer. Current
+results and remaining physical/assistive/audio checks are recorded in the
+[implementation review](docs/spatial-copy-2026-12-22/README.md).

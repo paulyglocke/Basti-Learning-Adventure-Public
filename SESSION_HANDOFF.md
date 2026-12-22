@@ -1,3 +1,32 @@
+# Current task — P5 Spatial Copying — 2026-12-22
+
+Resumed from clean, fetched `main` at `cf0a1bf`. P2/P3/P4 are pushed as
+`06d85f4` / `d556f7c` / `cf0a1bf`. Earlier P3/P4 "uncommitted" paragraphs below
+are historical notes, superseded by those commits.
+
+P5 is now implemented locally: School Start hub entry, authored 2×2 circle/square/
+triangle models, reversible selection/place/move/swap/remove/Undo, explicit Check,
+5/10 rounds and independent durable shared-progress evidence. The paper/block
+companion remains adult-led/unscored. Exact work survives language, Options and
+restoration; rendered-state guards reject obsolete taps. Shape identities/drawing
+are shared compatibly with Pattern Builder. See
+[scope, checks and remaining review](docs/spatial-copy-2026-12-22/README.md).
+
+Verification complete: focused JVM 39/39, full JVM 795/795, final API 35 selection
+11/11 (six layouts, copying owner/route, Pattern Builder owner/route and startup),
+both debug APKs, lint (0 errors, 8 existing warnings, 2 informational) and whitespace
+checks pass. Initial artwork-fixture/WebP and four intrinsic-width prompt failures
+are retained with their corrections and successful reruns. Nine genuine final PNGs
+match device hashes; five visually reviewed. Installed APK identities match local
+builds. Only new owned `Basti_Spatial_20261222` was used; it is now closed. Physical,
+child-use, actual assistive access, audible offline voices and signed upgrade remain
+separate. Owner authorized committing and pushing P5 with its validation artifacts;
+Git history and remote status record delivery. Next planned curriculum checkpoint
+is P6, broader adult-led companions; P3/P4 manual/device gaps remain in their own
+review records.
+
+---
+
 # Current task — P3 clothing vocabulary — 2026-12-21
 
 ## P4 continuation — Hear and try together — 2026-12-21

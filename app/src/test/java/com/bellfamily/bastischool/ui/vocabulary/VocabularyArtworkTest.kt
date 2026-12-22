@@ -6,6 +6,7 @@ import org.junit.Assert.*
 import org.junit.Test
 import java.io.File
 import java.nio.ByteBuffer
+import java.nio.ByteOrder
 
 class VocabularyArtworkTest {
     @Test fun allSixSemanticItemsResolveToDistinctCanonicalPngs() {
@@ -32,6 +33,11 @@ class VocabularyArtworkTest {
             if (path.endsWith(".png")) {
                 assertArrayEquals(byteArrayOf(-119,80,78,71,13,10,26,10), bytes.copyOfRange(0,8))
                 assertTrue(ByteBuffer.wrap(bytes,16,4).int > 0 && ByteBuffer.wrap(bytes,20,4).int > 0)
+            } else if (path.endsWith(".webp")) {
+                assertEquals("RIFF", String(bytes.copyOfRange(0, 4), Charsets.US_ASCII))
+                assertEquals("WEBP", String(bytes.copyOfRange(8, 12), Charsets.US_ASCII))
+                assertEquals(bytes.size - 8, ByteBuffer.wrap(bytes, 4, 4).order(ByteOrder.LITTLE_ENDIAN).int)
+                assertTrue(String(bytes.copyOfRange(12, 16), Charsets.US_ASCII) in setOf("VP8 ", "VP8L", "VP8X"))
             } else {
                 assertTrue("Unsupported artwork: $path", path.endsWith(".jpg"))
                 assertArrayEquals(byteArrayOf(-1,-40), bytes.copyOfRange(0,2))

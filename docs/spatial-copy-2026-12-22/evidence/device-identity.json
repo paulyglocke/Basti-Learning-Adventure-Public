@@ -1,0 +1,29 @@
+{
+  "installedApks": [
+    {
+      "package": "com.bellfamily.bastischool",
+      "path": "/data/app/~~9P4U3BStOWHoCc17Gpa-Tg==/com.bellfamily.bastischool-tmhgc3UvEskGPbEHacTEdg==/base.apk",
+      "sha256": "9f011b1d765ed9063e15737f5f7dcba5c45eec96d6f81b30a028fe611c0603f9",
+      "matchesLocal": true
+    },
+    {
+      "package": "com.bellfamily.bastischool.test",
+      "path": "/data/app/~~xjRqDgsm60VH41GVienAVQ==/com.bellfamily.bastischool.test-49W5cWTlQ52TnFiypqduSw==/base.apk",
+      "sha256": "83566ef9a8e814a8df1273823afbb9fe6e10ac2229160c76617126f2ccda12a4",
+      "matchesLocal": true
+    }
+  ],
+  "screenshotSha256": {
+    "spatial-copy-production-en-start.png": "86bbbfc154ccfcd1d7dd9a405486192cf28d18cfdf073575d94fad11d7383b85",
+    "spatial-copy-layout-en-short-10.png": "c086276ac8e437965b172262b80c8b2295046db6f4590e4c5e9e32bf7db4c24c",
+    "spatial-copy-layout-en-phone-10.png": "7909597e82c090e414d87d6ac13c2f7439f2f8633c02eab261102b6bbf074b2d",
+    "spatial-copy-layout-en-tabletlandscape-10.png": "f4fc2767c451a72c5d958edefca8816b26b0cda08d8f688079e2117cadc51ba5",
+    "spatial-copy-layout-de-tabletportrait-20.png": "9d37540a26ce4300208a654e3f86a7ce4371584b556d0e04118135d6df9d9e54",
+    "spatial-copy-layout-de-short-20.png": "f83aba770da6e931522e99d401b6c18e84c3078ab243ab9974fef83f920136d7",
+    "spatial-copy-layout-de-phone-20.png": "78ef3c05c6910711e646054a630bb2a5d0f863c6d769f5ccf235f2b61b70ebc7",
+    "spatial-copy-production-de-10-retry.png": "ecf3e529fbd3220a7427e72dfaa4d5a5eeaea1b428b7bb95ce85c36f781e3509",
+    "spatial-copy-production-de-5-retry.png": "ccdedf53d34527922457ab0a119161a6bb6e0018986345b50a5c550e8309109e"
+  },
+  "screenshotCount": 9,
+  "screenshotsMatchDevice": true
+}

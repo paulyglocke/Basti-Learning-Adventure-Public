@@ -641,3 +641,15 @@ framework restoration retain exact state silently. Next never requires speech.
 Journey Back/Finish returns to the hub; hub Back returns Home. Real-object cards
 invite adult-led practice without asserting physical success, scoring or readiness.
 [Review](docs/school-start-2026-12-18/README.md).
+
+## Spatial Copying — 2026-12-22
+
+School Start → Copy the shapes opens its independent saved 5/10 round. Back and
+the explicit School Start action return to the hub; the shared completion Home
+action returns Home. Options, language and recreation retain exact work silently.
+Select a tray shape, then tap a cell to place/move/swap; Remove and Undo are
+reversible until successful Check. Wrong work remains editable; changed Check
+and explicit Next control assessment/continuation. Both labelled 2×2 grids stay
+aligned at equal scale, with a scrolling page for short/large-text windows.
+A separate unscored adult-led paper/block invitation never requires confirmation
+of physical performance. [Scope and acceptance](docs/spatial-copy-2026-12-22/README.md).

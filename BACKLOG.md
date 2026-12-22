@@ -23,12 +23,12 @@ P2 German word sound play is committed as `06d85f4`; acoustic offline voice revi
 remains separate. P3 clothing, v3 noun-number mix and adult-led dressing screen are
 committed as `d556f7c`; focused JVM tests and app/test-APK builds passed. Actual v2
 5/10 journal fixtures are captured and compatibility-tested. Compose screen tests
-still need an emulator run. P4 is now implemented locally as an unscored hear/try/
-replay companion using existing classroom instructions; its app build passes and
-layout/route checks remain. P4 uses
-existing instruction content; P5 spatial copying/paper companion; P6 broader
-movement/independence/turn-taking companions. The plan defines dependencies,
-acceptance, saved-state/audio semantics and a bounded first release.
+still need an emulator run. P4 is committed as `cf0a1bf`; layout/route checks and adult prompt review remain.
+P5 spatial copying now has a local implementation with a separate durable checked-
+arrangement activity and an unscored paper/block companion; its
+[review](docs/spatial-copy-2026-12-22/README.md) records current verification.
+P6 broader movement/independence/turn-taking companions remains planned. The plan
+defines dependencies, acceptance and saved-state/audio semantics.
 
 Run typed progress recovery/history lifetime/export design, asset budgets and
 small shell/CI/documentation improvements alongside learning delivery. They are

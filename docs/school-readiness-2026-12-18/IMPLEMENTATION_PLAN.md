@@ -272,6 +272,10 @@ construction success must not become a handwriting, pencil-grip or graphomotor s
 and language; incomplete/wrong/correct/Undo/retry/restore are meaningful; progress
 requires explicit checked work; the board remains usable by touch and keyboard.
 
+Local P5 implementation and validation are now recorded in the
+[22 December review](../spatial-copy-2026-12-22/README.md), including exact progress
+meaning and remaining physical/assistive/audio acceptance.
+
 ## P6 — movement, independence and being together
 
 Grow small companion packs for comfortable movement play, dressing, packing,

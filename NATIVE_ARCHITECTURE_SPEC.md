@@ -1056,3 +1056,15 @@ current candidate, NAME only its target. Explicit artwork retry reopens failed l
 and retains successful bitmaps without changing the saved round. Hidden Vocabulary
 owners defer language writes until shown again, then reconcile silently.
 [Implementation and evidence](docs/school-start-2026-12-18/README.md).
+
+## Spatial Copying — 2026-12-22
+
+School Start's bounded 2×2 copying activity uses a task-specific pure reducer,
+`SpatialCopyHost` atomic journal/outbox and `SpatialCopyViewModel` worker/audio owner.
+A full rendered state accompanies gestures, rejecting stale edits at both owner and
+host boundaries. Explicit checked arrangements alone create attempts; completion
+waits for child-controlled continuation and shared event acknowledgement. The
+`SPC1` journal retains frozen models, board/selection/history, last checked work,
+support and visible helper state. `LearningShape`/`ShapePicture` are now shared with
+Pattern Builder through its compatible `PatternShape` alias. Existing journals
+and progress schema stay unchanged. [Scope and validation](docs/spatial-copy-2026-12-22/README.md).

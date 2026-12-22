@@ -1,0 +1,66 @@
+{
+  "source": "android-instrumentation.txt",
+  "tests": [
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyOwnerTest",
+      "test": "offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest",
+      "test": "stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-phone-font=1]",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest",
+      "test": "stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-phone-font=2]",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest",
+      "test": "stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-short-font=1]",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest",
+      "test": "stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-short-font=2]",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest",
+      "test": "stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-tabletportrait-font=2]",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest",
+      "test": "stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-tabletlandscape-font=1]",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyRouteTest",
+      "test": "fiveAndTenRoundsKeepExactWorkAcrossOptionsLanguageBackgroundAndRecreation",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.patterns.PatternOwnerTest",
+      "test": "offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.ui.patterns.PatternRouteTest",
+      "test": "allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds",
+      "statusCode": 0
+    },
+    {
+      "class": "com.bellfamily.bastischool.MainActivityStartupTest",
+      "test": "homeSurvivesLaunchRecreationAndBackgroundReturn",
+      "statusCode": 0
+    }
+  ],
+  "totals": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

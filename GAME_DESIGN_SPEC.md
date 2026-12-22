@@ -1698,3 +1698,13 @@ Advance/skip remains child-controlled, with no required spoken acknowledgement,
 recording, timing, correctness judgement or automatic speech grading. Reuse the
 same six everyday words/art and repeatable one-to-many cycle.
 [Review](docs/noun-say-2026-12-17/README.md).
+
+## Spatial Copying — 2026-12-22
+
+The School Start copying activity keeps a 2×2 source visible beside editable work.
+Select/place/move/swap/remove and Undo allow free correction before explicit Check;
+there is no immediate rejection of a wrong placement. Equal shape styling isolates
+spatial arrangement, including empty cells. Wrong work stays intact; solved work
+waits for Next. Deterministic short/long rounds have separate durable evidence from
+Pattern Builder. Off-screen paper/block play is adult-led and unscored.
+[Scope and review](docs/spatial-copy-2026-12-22/README.md).

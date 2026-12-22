@@ -1,0 +1,270 @@
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyOwnerTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyOwnerTest:
+INSTRUMENTATION_STATUS: test=offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyOwnerTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offStaysLazyHiddenResultsStaySilentAndFreshOwnersRestoreExactWork
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest:
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-phone-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-phone-font=1]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-phone-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-phone-font=2]
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-short-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=4
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: stream=
+Error in stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-short-font=1](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-short-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-short-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=5
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: stream=
+Error in stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-short-font=2](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-short-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-tabletportrait-font=2]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=6
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: stream=
+Error in stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-tabletportrait-font=2](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-tabletportrait-font=2]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-tabletlandscape-font=1]
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest
+INSTRUMENTATION_STATUS: current=7
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: stream=
+Error in stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-tabletlandscape-font=1](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest):
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+INSTRUMENTATION_STATUS: test=stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-tabletlandscape-font=1]
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyRouteTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyRouteTest:
+INSTRUMENTATION_STATUS: test=fiveAndTenRoundsKeepExactWorkAcrossOptionsLanguageBackgroundAndRecreation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyRouteTest
+INSTRUMENTATION_STATUS: current=8
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=fiveAndTenRoundsKeepExactWorkAcrossOptionsLanguageBackgroundAndRecreation
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.patterns.PatternOwnerTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.patterns.PatternOwnerTest:
+INSTRUMENTATION_STATUS: test=offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.patterns.PatternOwnerTest
+INSTRUMENTATION_STATUS: current=9
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=offIsLazyLateLevelResultsAreRejectedAndFreshOwnersRestoreSilently
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.patterns.PatternRouteTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.ui.patterns.PatternRouteTest:
+INSTRUMENTATION_STATUS: test=allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.ui.patterns.PatternRouteTest
+INSTRUMENTATION_STATUS: current=10
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=allThreeRulesKeepTheirExamplesRestoreEditedAndCheckedWorkAndCompleteFiveAndTenRounds
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=
+com.bellfamily.bastischool.MainActivityStartupTest:
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.bellfamily.bastischool.MainActivityStartupTest
+INSTRUMENTATION_STATUS: current=11
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=11
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=homeSurvivesLaunchRecreationAndBackgroundReturn
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 114.226
+There were 4 failures:
+1) stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-short-font=1](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+2) stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-short-font=2](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+3) stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=true-tabletportrait-font=2](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+4) stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable[de=false-tabletlandscape-font=1](com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest)
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at org.junit.Assert.assertFalse(Assert.java:75)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable$readable(SpatialCopyLayoutTest.kt:71)
+	at com.bellfamily.bastischool.ui.spatialcopy.SpatialCopyLayoutTest.stableBoardsKeyboardMovesCorrectionUndoAndCompanionStayReachable(SpatialCopyLayoutTest.kt:78)
+
+FAILURES!!!
+Tests run: 11,  Failures: 4
+
+
+INSTRUMENTATION_CODE: -1

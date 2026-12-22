@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-22T10:24:34" hostname="Paul-Bell.local" time="2.137">
+  <properties/>
+  <testcase name="changedExplicitChecksPreserveWrongWorkAndEmptyPositionsUntilTheChildCorrectsIt" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.003"/>
+  <testcase name="speechUsesSharedModesAndCancellationAndCompanionIsManual" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.002"/>
+  <testcase name="seededAuthoredPlansBalanceTwoAndThreeShapesAndDoNotRepeatAtRoundBoundaries" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.018"/>
+  <testcase name="selectionMovementSwapReplacementRemovalAndUndoAreReversibleAndUnscored" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.0"/>
+  <testcase name="uncertainCheckpointWritesConcurrentOwnersAndCorruptionNeverEraseAcceptedWork" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.061"/>
+  <testcase name="snapshotsRetainSelectionHistoryLanguageAndFrozenTargetsAndRejectInvalidData" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.002"/>
+  <testcase name="acceptedButUncertainProgressRetriesTheSameAttemptAndCompletionKeys" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.418"/>
+  <testcase name="companionAndHelpAreUnscoredAndDoNotInferParentParticipationOrPhysicalSuccess" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.04"/>
+  <testcase name="fiveAndTenRoundsRestorePartialWrongSolvedAndCompletedPhasesAndDeliverExactlyOnce" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="1.506"/>
+  <testcase name="obsoleteRenderedStatesCannotSelectPlaceCheckOrAdvanceLaterWork" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.083"/>
+  <testcase name="undoHistoryIsBoundedAndNeverErasesAttemptsOrSupport" classname="com.bellfamily.bastischool.learning.spatialcopy.SpatialCopyTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

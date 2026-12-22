@@ -15,11 +15,7 @@ enum class PatternLevel(val key:String,val rule:List<Int>,val title:ContentText)
     val difficulty get()=when(this){AB->1;AAB->2;ABC->3}
 }
 enum class PatternContext(val key:String) { ANIMALS("animals"),SHAPES("shapes") }
-enum class PatternShape(val id:ContentId,val label:ContentText) {
-    CIRCLE(ContentId("shape.circle"),ContentText.plain("Circle","Kreis")),
-    SQUARE(ContentId("shape.square"),ContentText.plain("Square","Quadrat")),
-    TRIANGLE(ContentId("shape.triangle"),ContentText.plain("Triangle","Dreieck"))
-}
+typealias PatternShape = com.bellfamily.bastischool.learning.shapes.LearningShape
 /** Frozen semantic rule; repeated symbols are intentional and never matched by label/colour. */
 data class PatternTask(val level:PatternLevel,val context:PatternContext,val symbols:List<ContentId>,val choices:List<ContentId>) {
     val unit get()=level.rule.map{symbols[it]}

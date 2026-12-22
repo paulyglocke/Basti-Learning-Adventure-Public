@@ -1,0 +1,19 @@
+{
+  "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk": "b3c4b464bd05dcdbb8f411ca86625aee87cbd43c020fb00d4b737876bdd5d4a9",
+  "app/build/outputs/apk/debug/app-debug.apk": "22ee57d1d29afd986153a58b2c1451aa95767c519eaede95415af46399fd73fa",
+  "app/src/androidTest/java/com/bellfamily/bastischool/ui/spatialcopy/SpatialCopyLayoutTest.kt": "7c24c35666cc3d7716ae72d9a8367b540e6cc54398f4cbba327a84a485e9deed",
+  "app/src/androidTest/java/com/bellfamily/bastischool/ui/spatialcopy/SpatialCopyOwnerTest.kt": "18e683dbcf881daa42faaa54c7d7ed927cb5f9e37c1379fcd1028ce594cfb38e",
+  "app/src/androidTest/java/com/bellfamily/bastischool/ui/spatialcopy/SpatialCopyRouteTest.kt": "dc59e1cf859100542811fbea57806435617db6028b2f665066acb3f13d3bb1ac",
+  "app/src/main/java/com/bellfamily/bastischool/MainActivity.kt": "8a0418c0f53c450ac18275c9aefd0a014a929f0cb6f2d9853f0c9bc9adae0d96",
+  "app/src/main/java/com/bellfamily/bastischool/ShellNavigation.kt": "66d98aad326a6ccbbc915742ea99569dbb8a9d6c0328b3169fc5215a2e778347",
+  "app/src/main/java/com/bellfamily/bastischool/learning/patterns/PatternBuilder.kt": "9c12844511a2a37e3e617ca5297605339013a5f9dd1d28a9b835f3f687fdae36",
+  "app/src/main/java/com/bellfamily/bastischool/learning/shapes/LearningShape.kt": "7c4005c78387e5147471cce05ec43854b3c7650e1cfd45df3225f67e87b0f8cb",
+  "app/src/main/java/com/bellfamily/bastischool/learning/spatialcopy/SpatialCopy.kt": "a87bbb005fd80e3c8733b2f757530db68fcc9d35c64a4960cead9ed9eed5e7a2",
+  "app/src/main/java/com/bellfamily/bastischool/learning/spatialcopy/SpatialCopyAudio.kt": "6318d905b9e433ff4c98f69162db2389b8f09a82153bc98cfe7ad002cde5004f",
+  "app/src/main/java/com/bellfamily/bastischool/learning/spatialcopy/SpatialCopyHost.kt": "e2ed295d5fed1e252207d935f080eaa820c3dbde49358c855f5f089e58734a7a",
+  "app/src/main/java/com/bellfamily/bastischool/ui/common/ShapePicture.kt": "0dd054969ba89c11ba9629c8236882d0c8924d4cf14e321b48074d4f609ceef7",
+  "app/src/main/java/com/bellfamily/bastischool/ui/patterns/PatternBuilderScreen.kt": "b5de47b96cd249f13f9d61f1c5952154cd47d8becda117b54dce85a864dee826",
+  "app/src/main/java/com/bellfamily/bastischool/ui/schoolstart/SchoolStartHubScreen.kt": "cd6c904937df371824298876da7b37cac9c1877c7fc3064682fb0fceff611273",
+  "app/src/main/java/com/bellfamily/bastischool/ui/spatialcopy/SpatialCopyScreen.kt": "d220a459a1aa32593eab538c7a28e8a8052e73d177fd5223d2e4b9ce6484750c",
+  "app/src/main/java/com/bellfamily/bastischool/ui/spatialcopy/SpatialCopyViewModel.kt": "08d8a623bef29121abc0c21269d6830959562bf4ba25830adb2cd91cb0e6b719"
+}

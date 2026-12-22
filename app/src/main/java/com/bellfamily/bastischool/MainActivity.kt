@@ -7,6 +7,7 @@ import com.bellfamily.bastischool.ui.grammar.NounNumberViewModel
 import com.bellfamily.bastischool.ui.grammar.NounNumberScreen
 import com.bellfamily.bastischool.ui.grammar.NounSayScreen
 import com.bellfamily.bastischool.ui.schoolstart.*
+import com.bellfamily.bastischool.ui.spatialcopy.*
 import com.bellfamily.bastischool.ui.soundplay.*
 import com.bellfamily.bastischool.ui.dressing.*
 import com.bellfamily.bastischool.learning.soundplay.GermanSoundPlayContent
@@ -238,6 +239,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var nativeVerbs: VerbsQuizViewModel
     private lateinit var nativeVerbExplorer: VerbExplorerViewModel
     private lateinit var nativeBuildFive: BuildFiveViewModel
+    private lateinit var nativeSpatialCopy: SpatialCopyViewModel
     private lateinit var nativeLengthOrder: LengthOrderingViewModel
     private lateinit var nativeLength: LengthComparisonViewModel
     private lateinit var nativeConservation: ConservationViewModel
@@ -324,6 +326,7 @@ class MainActivity : ComponentActivity() {
         nativeBuildFive = ViewModelProvider(this)[BuildFiveViewModel::class.java]
         nativeBuildTen = ViewModelProvider(this)[BuildTenViewModel::class.java]
         nativeMemory = ViewModelProvider(this)[MemoryPairsViewModel::class.java]
+        nativeSpatialCopy = ViewModelProvider(this)[SpatialCopyViewModel::class.java]
         nativeLengthOrder = ViewModelProvider(this)[LengthOrderingViewModel::class.java]
         nativeLength = ViewModelProvider(this)[LengthComparisonViewModel::class.java]
         nativeConservation = ViewModelProvider(this)[ConservationViewModel::class.java]
@@ -377,6 +380,7 @@ class MainActivity : ComponentActivity() {
         val contentOwnsTitle = when (screen) {
             ShellScreen.SCHOOL_START_HUB, ShellScreen.SCHOOL_START_JOURNEY, ShellScreen.SCHOOL_SOUND_PLAY, ShellScreen.SCHOOL_DRESSING, ShellScreen.SCHOOL_HEAR_ACT, ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_SAY -> true
             ShellScreen.NOUN_NUMBER_PRACTICE -> nativeNounNumber.state?.phase != SessionPhase.COMPLETED
+            ShellScreen.SCHOOL_SPATIAL_COPY -> nativeSpatialCopy.state?.completed != true
             ShellScreen.LENGTH_ORDER -> nativeLengthOrder.state?.completed != true
             ShellScreen.LENGTH_COMPARE -> nativeLength.state?.completed != true
             ShellScreen.CONSERVATION_CHOOSER -> true
@@ -446,6 +450,7 @@ class MainActivity : ComponentActivity() {
                                     ShellScreen.SCHOOL_HEAR_ACT -> if(language=="de") "Hören und gemeinsam ausprobieren" else "Hear and try together"
                                     ShellScreen.OPTIONS -> if (language == "de") "Optionen" else "Options"
                                     ShellScreen.NOUN_NUMBER_LEARN, ShellScreen.NOUN_NUMBER_PRACTICE, ShellScreen.NOUN_NUMBER_SAY -> if(language == "de") "Einzahl und Mehrzahl" else "One and Many"
+                                    ShellScreen.SCHOOL_SPATIAL_COPY -> if(language=="de") "Formen nachlegen" else "Copy the shapes"
                                     ShellScreen.LENGTH_ORDER -> if(language=="de") "Nach Länge ordnen" else "Order by Length"
                                     ShellScreen.LENGTH_COMPARE -> if(language=="de") "Länger / kürzer" else "Longer / Shorter"
                                     ShellScreen.CONSERVATION_CHOOSER, ShellScreen.CONSERVATION_GAME -> if(language=="de") "Gleich viele" else "Same Amount"
@@ -536,7 +541,7 @@ class MainActivity : ComponentActivity() {
                             HomeBrowseScreen(navigation.homePage, language == "de", ::openHomePage,
                                 ::launchHomeActivity, Modifier.padding(padding), navigation.recoveryFailed)
                         }
-                        ShellScreen.LENGTH_ORDER, ShellScreen.LENGTH_COMPARE, ShellScreen.CONSERVATION_CHOOSER, ShellScreen.CONSERVATION_GAME,
+                        ShellScreen.SCHOOL_SPATIAL_COPY, ShellScreen.LENGTH_ORDER, ShellScreen.LENGTH_COMPARE, ShellScreen.CONSERVATION_CHOOSER, ShellScreen.CONSERVATION_GAME,
                         ShellScreen.NUMBER_STORIES_CHOOSER, ShellScreen.NUMBER_STORIES_GAME,
                         ShellScreen.QUANTITY_CHANGE_CHOOSER, ShellScreen.QUANTITY_CHANGE_GAME,
                         ShellScreen.PATTERN_CHOOSER, ShellScreen.PATTERN_GAME,
@@ -942,6 +947,8 @@ class MainActivity : ComponentActivity() {
     @Composable
     private fun ConstructionActivities(screen: ShellScreen, padding: PaddingValues, language: String) {
         when(screen) {
+            ShellScreen.SCHOOL_SPATIAL_COPY -> SpatialCopyScreen(nativeSpatialCopy,if(language=="de")ContentLanguage.GERMAN else ContentLanguage.ENGLISH,
+                {changeRoute(navigation.openSchoolStart())},{changeRoute(navigation.home())},Modifier.padding(padding),::popCelebration,{celebrationSound.cancel()})
             ShellScreen.LENGTH_ORDER -> LengthOrderingScreen(nativeLengthOrder,if(language=="de")ContentLanguage.GERMAN else ContentLanguage.ENGLISH,
                 {changeRoute(navigation.home())},Modifier.padding(padding),::popCelebration,{celebrationSound.cancel()})
             ShellScreen.LENGTH_COMPARE -> LengthComparisonScreen(nativeLength,if(language=="de")ContentLanguage.GERMAN else ContentLanguage.ENGLISH,
@@ -992,7 +999,8 @@ class MainActivity : ComponentActivity() {
             SchoolStartHubScreen(lang, onBag={changeRoute(navigation.openSchoolBag()); nativeSchoolStart.instruction(navigation.schoolStart, automatic=true)},
                 onHome={changeRoute(navigation.home())}, onSoundPlay={changeRoute(navigation.openSchoolSoundPlay())},
                 onDressing={changeRoute(navigation.openSchoolDressing())},
-                onHearAct={changeRoute(navigation.openSchoolHearAct())}, modifier=Modifier.padding(padding))
+                onHearAct={changeRoute(navigation.openSchoolHearAct())},
+                onSpatialCopy={changeRoute(navigation.openSchoolSpatialCopy())}, modifier=Modifier.padding(padding))
         } else {
             val displayed=navigation.schoolStart
             SchoolStartJourneyScreen(displayed,lang,nativeSchoolStart.images,nativeSchoolStart.artworkBusy,nativeSchoolStart.artworkFailed,nativeSchoolStart.audioFailed,
@@ -1132,6 +1140,7 @@ class MainActivity : ComponentActivity() {
             ShellScreen.VERB_QUIZ -> nativeVerbs.busy || nativeVerbs.saveFailed
             ShellScreen.BUILD_FIVE -> nativeBuildFive.busy || nativeBuildFive.saveFailed
             ShellScreen.BUILD_TEN -> nativeBuildTen.busy || nativeBuildTen.saveFailed
+            ShellScreen.SCHOOL_SPATIAL_COPY -> nativeSpatialCopy.busy || nativeSpatialCopy.saveFailed
             ShellScreen.LENGTH_ORDER -> nativeLengthOrder.busy || nativeLengthOrder.saveFailed
             ShellScreen.LENGTH_COMPARE -> nativeLength.busy || nativeLength.saveFailed
             ShellScreen.CONSERVATION_GAME -> nativeConservation.busy || nativeConservation.saveFailed
@@ -1181,6 +1190,7 @@ class MainActivity : ComponentActivity() {
             ShellScreen.VERB_QUIZ -> nativeVerbs.state?.takeIf { it.phase == SessionPhase.COMPLETED && it.completion == CompletionState.ACKNOWLEDGED }?.plan?.id?.value
             ShellScreen.BUILD_FIVE -> nativeBuildFive.state?.takeIf { it.completed && it.acknowledged }?.id?.value
             ShellScreen.BUILD_TEN -> nativeBuildTen.state?.takeIf { it.completed && it.acknowledged }?.id?.value
+            ShellScreen.SCHOOL_SPATIAL_COPY -> nativeSpatialCopy.state?.takeIf { it.completed && it.acknowledged }?.id?.value
             ShellScreen.LENGTH_ORDER -> nativeLengthOrder.state?.takeIf { it.completed && it.acknowledged }?.id?.value
             ShellScreen.LENGTH_COMPARE -> nativeLength.state?.takeIf { it.completed && it.acknowledged }?.id?.value
             ShellScreen.CONSERVATION_GAME -> nativeConservation.state?.takeIf { it.completed && it.acknowledged }?.id?.value
@@ -1513,6 +1523,8 @@ class MainActivity : ComponentActivity() {
                 else -> null
             })
         val nativeAudioMode=shellAudioMode(prefs.getString("audioMode",null),prefs.getBoolean("sound",true))
+        nativeSpatialCopy.configure(prefs.getString("lang","en")?:"en",nativeAudioMode,prefs.getInt("round",5))
+        nativeSpatialCopy.setVisible(foreground && navigation.screen==ShellScreen.SCHOOL_SPATIAL_COPY)
         nativeLengthOrder.configure(prefs.getString("lang","en")?:"en",nativeAudioMode,prefs.getInt("round",5))
         nativeLengthOrder.setVisible(foreground && navigation.screen==ShellScreen.LENGTH_ORDER)
         nativeLength.configure(prefs.getString("lang","en")?:"en",nativeAudioMode,prefs.getInt("round",5))

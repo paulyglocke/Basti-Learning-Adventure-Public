@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-22T10:24:30" hostname="Paul-Bell.local" time="3.854">
+  <properties/>
+  <testcase name="audioUsesBothLanguagesSharedPolicyCancellationAndCurrentCompletionReplay" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.056"/>
+  <testcase name="placementRemovalUndoAndListenContentNeverFabricateAnAttemptOrChangeTheExample" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.003"/>
+  <testcase name="onlyChangedCompleteChecksRecordAttemptsAndSuccessLocksUntilExplicitNext" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.004"/>
+  <testcase name="acceptedCompletionRecoversExactlyOnceAndBlocksPrematureNewRound" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.562"/>
+  <testcase name="acceptedProgressWithLostAcknowledgementRecoversWithoutAnotherAttempt" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.122"/>
+  <testcase name="helpAndLanguageRetainTheExactTaskChoicesPlacementsAndAnswerLock" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.001"/>
+  <testcase name="seededPlansBalanceBothContextsAndNeverRepeatQuestionsOrAnimalCombinations" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.399"/>
+  <testcase name="partialWrongSolvedAndCompletedBoardsHaveExactBoundedJournalRoundTrips" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.005"/>
+  <testcase name="wrongLevelAndCorruptJournalCannotOverwriteSavedWork" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.06"/>
+  <testcase name="uncertainJournalCommitRestoresTheDurablePlacementWithoutProgress" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.048"/>
+  <testcase name="aabRepeatsTheSameSemanticSymbolAndLegacyUniqueSequenceRulesStayStrict" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="0.002"/>
+  <testcase name="allLevelsAndRoundLengthsRestoreFrozenPlansAndDeduplicateSharedCompletion" classname="com.bellfamily.bastischool.learning.patterns.PatternBuilderTest" time="2.591"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

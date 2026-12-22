@@ -448,14 +448,15 @@ records scope, verification and acceptance checks. The first unscored German wor
 sound-play slice now uses six existing illustrated words; its [content and review
 record](docs/german-sound-play-2026-12-21/README.md) documents the Duden word divisions
 and outstanding offline voice listening review. P3 clothing content, its first
-adult-led dressing activity and original artwork are now in progress; the [P3
+adult-led dressing activity and original artwork are committed; the [P3
 record](docs/clothing-vocabulary-2026-12-21/README.md) tracks the new v3 round mix,
 captured v2 journals and focused JVM/build evidence. Compose screen instrumentation
-still needs an emulator run. P4 has started with the [Hear and try together
-companion](docs/hear-act-2026-12-21/README.md), reusing existing classroom cues,
-offering replay/picture models and leaving physical action unscored. Transfer/
-spatial/companion checkpoints
-remain planned.
+still needs an emulator run. P4's committed [Hear and try together
+companion](docs/hear-act-2026-12-21/README.md) reuses existing classroom cues,
+offers replay/picture models and leaves physical action unscored. P5 now adds
+[spatial copying](docs/spatial-copy-2026-12-22/README.md): small two-/three-shape
+2×2 models, reversible on-screen construction, checked arrangement evidence and
+an unscored adult-led paper/block invitation. Broader P6 companions remain planned.
 
 
 ---

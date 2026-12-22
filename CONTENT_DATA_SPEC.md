@@ -695,3 +695,12 @@ count-noun form or assessed bank is introduced. Pack key `school-bag`, browsing
 version 1 and stable listen/say/together stage keys are task-restoration data only.
 Vocabulary/noun-number content revisions, historical questions and progress origins
 are unchanged. [Review](docs/school-start-2026-12-18/README.md).
+
+## Spatial Copying — 2026-12-22
+
+Sixteen authored row-major 2×2 models reference `shape.circle`, `shape.square` and
+`shape.triangle`, with two or three distinct shapes and intentional empty cells.
+Both 5/10 plans alternate counts, use unique layouts and freeze exact targets.
+An answer identifies all four cells, including empties; this is spatial copying,
+not a pattern-rule or colour-label alias. Canonical shape identities and bilingual
+names are shared with Pattern Builder. [Implementation record](docs/spatial-copy-2026-12-22/README.md).

@@ -1,0 +1,9 @@
+{
+  "source": "full-jvm-results.zip",
+  "totals": {
+    "tests": 795,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}
